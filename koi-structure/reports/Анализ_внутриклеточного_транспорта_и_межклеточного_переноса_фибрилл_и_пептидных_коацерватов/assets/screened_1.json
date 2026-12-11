@@ -1,0 +1,521 @@
+{
+ "chunk": 1,
+ "included": [
+  {
+   "pmid": "42975275",
+   "title": "Peptide Coacervates with Cathepsin B-Triggered Intracellular Cargo Release.",
+   "journal": "ACS Nano",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "пептидные коацерваты, несущие мотивы распознавания катепсина B (GFLG, EVCit, де novo мотив FRFV)",
+   "cell_model": "раковые клетки (конкретная линия в аннотации не указана)",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "другие описанные процессы"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "катепсин B (лизосомальная протеаза); мотивы распознавания GFLG, EVCit, FRFV",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "the lysosomal protease cathepsin B (CatB)... acts on coacervates assembled from phase-separating peptides encoding CatB-recognition motifs to enable intracellular cargo release in cancer cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "41451635",
+   "title": "Redox-Responsive Peptide Coacervates for Enhanced mRNA Delivery and Intracellular Release.",
+   "journal": "ACS Nano",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "коацерват HBpep-SS4 (однокомпонентный редокс-чувствительный пептидный коацерват с mRNA)",
+   "cell_model": "несколько клеточных линий (названия в аннотации не указаны)",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "HBpep-SS4 enters cells via phagocytosis and bypasses endosomal trafficking, disassembling in reductive environments without toxic byproducts",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "41738074",
+   "title": "Coacervate-Mediated Lysosome-Targeting Antibody Delivery for Protein Degradation.",
+   "journal": "Adv Sci (Weinh)",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "лизосом-таргетинговые пептидные коацерваты LSP-Coa (тетрапептид, микрокапли LLPS)",
+   "cell_model": "раковые клетки (линия не указана); опухоли у мышей (in vivo)",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "chloroquine, dynasore, amiloride, 2-deoxy-D-glucose, cytochalasin B; мишень деградации: HER2, EGFR",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "the peptide derivative forms microdroplets, or coacervates, through liquid-liquid phase separation (LLPS), which spontaneously enter cells and colocalize with the lysosome",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "42288302",
+   "title": "Peptide-amphiphile complex coacervates for high-capacity genetic material delivery under physiological conditions.",
+   "journal": "Acta Biomater",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "гибридные пептидные комплексные коацерваты с модулятором деоксихолатом натрия",
+   "cell_model": "монолой эпителия пигмента сетчатки человека (в барьерной модели)",
+   "processes": [
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "they remain structurally robust... yet undergo controlled disassembly in response to intracellular cues, enabling efficient cytosolic release of cargo without reliance on endosomal acidification",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "41616891",
+   "title": "Sulfatase-responsive phase-separating peptide coacervates target stress granules to reverse sorafenib resistance in hepatocellular carcinoma.",
+   "journal": "Acta Biomater",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "пептидные коацерваты YsF-LSG (сульфатаза-чувствительные капли, LLPS in situ)",
+   "cell_model": "клетки гепатоцеллюлярной карциномы со стойкостью к сорафенибу (HCC-SFR); ксеноигры CDX",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "арилсульфатаза A (ARSA); G3BP2/стресс-гранулы (мишень); клатрин-опосредованная эндоцитоз",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "YsF-LSG mixtures are efficiently internalized via clathrin-mediated endocytosis, experience ARSA-responsive hydrolysis in lysosomes and lysosomal escape, and undergo in situ LLPS into droplets",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "39572548",
+   "title": "Phase-separating peptide coacervates with programmable material properties for universal intracellular delivery of macromolecules.",
+   "journal": "Nat Commun",
+   "year": "2024",
+   "object_type": "коацерват",
+   "object_detail": "коацерватные микрокапли (CMs) из фазоразделяющихся пептидов (PSP)",
+   "cell_model": "первичные фибробласты и иммунные клетки («hard-to-transfect»)",
+   "processes": [
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "EIPA, wortmannin, chlorpromazine (без эффекта), methyl-β-циклодекстрин, 4 °C; контроль специфичности — трансферрин; контроля живости под ингибиторами нет",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "a few amino acid alterations are sufficient to modulate the viscoelastic properties of CMs... collectively enabling to tune the kinetics of intracellular cargo release",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "41886264",
+   "title": "Facile synthesis of redox-responsive peptide coacervates for cytosolic protein delivery.",
+   "journal": "Org Biomol Chem",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "пептидные коацерваты HBpep с дисульфидной связью, встроенной в каркас фазоразделяющегося пептида",
+   "cell_model": "несколько клеточных линий (названия в аннотации не указаны)",
+   "processes": [
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны (мишень — восстановительная среда цитозоля)",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "This disulfide bond is cleaved in the reducing cytosol, producing two short peptide fragments that trigger coacervate disassembly and cargo release",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "42126794",
+   "title": "Oligopeptides/DNA Coacervate Droplets as Macromolecular Delivery Microcarriers.",
+   "journal": "Adv Sci (Weinh)",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "коацерватные капли олигопептид/ДНК (LLPS)",
+   "cell_model": "в аннотации не указано",
+   "processes": [
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "chlorpromazine, methyl-β-циклодекстрин (липидные рафты/клатрин)",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "Upon reaching the cytoplasm, the DNA component of the coacervates is degraded by intracellular DNA-processing enzymes, leading to coacervate disassembly and subsequent release of the therapeutic macromolecules",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "41629306",
+   "title": "Delivery of peptide coacervates to form stable interaction hubs in cells.",
+   "journal": "Nat Commun",
+   "year": "2026",
+   "object_type": "коацерват",
+   "object_detail": "микронные пептидные коацерваты — «синтетические органеллы» с нанотелами и бипротаками",
+   "cell_model": "человеческие клетки (тип в аннотации не указан)",
+   "processes": [
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны (мишень груза — GFP)",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "we demonstrate successful target sequestration of natively expressed GFP to our synthetic hubs, and function as bioreactors to selectively degrade GFP inside human cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "39596274",
+   "title": "Manganese Exposure Enhances the Release of Misfolded α-Synuclein via Exosomes by Impairing Endosomal Trafficking and Protein Degradation Mechanisms.",
+   "journal": "Int J Mol Sci",
+   "year": "2024",
+   "object_type": "фибрилла",
+   "object_detail": "агрегированный/неправильно свёрнутый α-синуклеин (форма в аннотации не уточнена)",
+   "cell_model": "дофаминергические нейроны MN9D со стабильной экспрессией WT α-синуклеина человека; in vivo часть",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "другие описанные процессы"
+   ],
+   "confirmation": [
+    "Г"
+   ],
+   "inhibitors_targets": "Rab11a (включая доминантно-негативный мутант S25N), Rab27a, Beclin-1, p62, LAMP2",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "Mn promotes the exosomal release of misfolded αSyn by impairing endosomal trafficking and protein degradation",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "29198173",
+   "title": "Autophagy inhibition promotes SNCA/alpha-synuclein release and transfer via extracellular vesicles with a hybrid autophagosome-exosome-like phenotype.",
+   "journal": "Autophagy",
+   "year": "2018",
+   "object_type": "фибрилла",
+   "object_detail": "α-синуклеин (SNCA), ассоциированный с внеклеточными везикулами; включая инклюзии SNCA in vivo",
+   "cell_model": "нейроны (линия не указана); EV из ликвора (CSF); мыши (интрекортикальная инъекция EV)",
+   "processes": [
+    "межклеточный перенос другими путями",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "ингибирование аутофагии-лизосомального пути (ALP); маркеры LC3-II, SQSTM1/p62",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "ALP inhibition increased the ratio of extra- to intracellular SNCA and upregulated SNCA association with EVs in neuronal cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "27550960",
+   "title": "Tunneling nanotubes spread fibrillar α-synuclein by intercellular trafficking of lysosomes.",
+   "journal": "EMBO J",
+   "year": "2016",
+   "object_type": "фибрилла",
+   "object_detail": "фибриллы α-синуклеина",
+   "cell_model": "ко-культура нейронов (доноры и реципиенты)",
+   "processes": [
+    "межклеточный перенос через TNT",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [
+    "В"
+   ],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "α-synuclein fibrils efficiently transfer from donor to acceptor cells through tunneling nanotubes (TNTs) inside lysosomal vesicles",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "34283825",
+   "title": "α-Synuclein fibrils subvert lysosome structure and function for the propagation of protein misfolding between cells through tunneling nanotubes.",
+   "journal": "PLoS Biol",
+   "year": "2021",
+   "object_type": "фибрилла",
+   "object_detail": "фибриллы α-синуклеина",
+   "cell_model": "нейроны (модель не уточнена); гетеротипическая ко-культура донор/реципиент",
+   "processes": [
+    "межклеточный перенос через TNT",
+    "эндосомально-лизосомальная маршрутизация",
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [
+    "В"
+   ],
+   "inhibitors_targets": "TFEB (предполагаемый посредник); лизосомальная мембранная пермеабилизация (LMP)",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "α-syn fibrils induce peripheral redistribution of lysosomes, likely mediated by transcription factor EB (TFEB), increasing the efficiency of α-syn fibrils' transfer to neighboring cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "26769968",
+   "title": "Stimulating the Release of Exosomes Increases the Intercellular Transfer of Prions.",
+   "journal": "J Biol Chem",
+   "year": "2016",
+   "object_type": "фибрилла",
+   "object_detail": "прион PrPSc (инфекционность прионов как показатель переноса)",
+   "cell_model": "в аннотации не указано",
+   "processes": [
+    "межклеточный перенос другими путями"
+   ],
+   "confirmation": [
+    "И"
+   ],
+   "inhibitors_targets": "GW4869 (нейтральная сфингомиелиназа); монензин (стимулятор экзоцитоза)",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "не указано",
+   "quote": "inhibition of exosome release using GW4869 to target the neutral sphingomyelinase pathway induced a decrease in intercellular prion transmission",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "21303699",
+   "title": "Lysosomal dysfunction increases exosome-mediated alpha-synuclein release and transmission.",
+   "journal": "Neurobiol Dis",
+   "year": "2011",
+   "object_type": "фибрилла",
+   "object_detail": "α-синуклеин, содержащийся в переносящихся экзосомах",
+   "cell_model": "SH-SY5Y с надэкспрессией α-syn (доноры) и нормальные SH-SY5Y (реципиенты)",
+   "processes": [
+    "межклеточный перенос другими путями",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [
+    "И"
+   ],
+   "inhibitors_targets": "хлорид аммония; бafilomycin A1 (дисфункция лизосом)",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано (доноры и реципиенты — одна линия SH-SY5Y)",
+   "quote": "the incubation of cells with ammonium chloride or bafilomycin A1... led to an increase in the release of alpha-synuclein in exosomes and a concomitant increase in alpha-synuclein transmission to recipient cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "23592792",
+   "title": "Mutant copper-zinc superoxide dismutase (SOD1) induces protein secretion pathway alterations and exosome release in astrocytes: implications for disease spreading and motor neuron pathology in amyotrophic lateral sclerosis.",
+   "journal": "J Biol Chem",
+   "year": "2013",
+   "object_type": "фибрилла",
+   "object_detail": "мутантный Cu/Zn SOD1 (форма агрегата в аннотации не уточнена)",
+   "cell_model": "первичные культуры астроцитов (доноры); спинальные нейроны (реципиенты)",
+   "processes": [
+    "межклеточный перенос другими путями",
+    "другие описанные процессы"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "VCP/p97; компоненты секреторного пути (уровни снижены)",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "другая линия клеток: астроциты-доноры против спинальных нейронов-реципиентов; независимой группы не указано",
+   "quote": "astrocyte-derived exosomes efficiently transfer mutant SOD1 to spinal neurons and induce selective motor neuron death",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "30288631",
+   "title": "Secretion and Uptake of α-Synuclein Via Extracellular Vesicles in Cultured Cells.",
+   "journal": "Cell Mol Neurobiol",
+   "year": "2018",
+   "object_type": "фибрилла",
+   "object_detail": "варианты α-синуклеина (N-терминальный fusion hemi-Venus, мутанты, включая A53T), ассоциированные с EV",
+   "cell_model": "человеческие нейробластомы (конкретная линия в аннотации не указана)",
+   "processes": [
+    "межклеточный перенос другими путями",
+    "другие описанные процессы"
+   ],
+   "confirmation": [
+    "В"
+   ],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "EV-associated α-syn:hemi-Venus species were internalized in recipient cells to a higher degree than the corresponding free-floating forms",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "28086931",
+   "title": "The release and trans-synaptic transmission of Tau via exosomes.",
+   "journal": "Mol Neurodegener",
+   "year": "2017",
+   "object_type": "фибрилла",
+   "object_detail": "тау-белок (включая асембли тау), переносимый экзосомами",
+   "cell_model": "первичные нейроны и клетки N2a; органотипические срезы гиппокампа; микролифтиковые устройства",
+   "processes": [
+    "межклеточный перенос другими путями",
+    "другие описанные процессы"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "несколько независимых модельных систем (первичные нейроны, N2a, органотипические срезы, EV ликвора)",
+   "quote": "we show that exosomes mediate trans-neuronal transfer of Tau depending on synaptic connectivity",
+   "exclude_reason": null
+  }
+ ],
+ "excluded": [
+  {
+   "pmid": "41303497",
+   "title": "Intracellular Transport of Monomeric Peptides, (Poly)Peptide-Based Coacervates and Fibrils: Mechanisms and Prospects for Drug Delivery.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "4550608",
+   "title": "Cholesterol metabolism in the macrophage. 3. Ingestion and intracellular fate of cholesterol and cholesterol esters.",
+   "reason": "объект — холестерин в альбуминовом коацервате, не пептидный коацерват и не амилоид"
+  },
+  {
+   "pmid": "40642324",
+   "title": "Peptide coacervates as intracellular delivery vehicles for synergistic cancer photothermal- and chemo-therapies.",
+   "reason": "только поглощение и внешнетриггерное (NIR) высвобождение груза, маршрутизация не изучена"
+  },
+  {
+   "pmid": "39214144",
+   "title": "Cellular Uptake of Phase-Separating Peptide Coacervates.",
+   "reason": "только механизм входа в клетку, дальнейшая судьба не прослеживается"
+  },
+  {
+   "pmid": "39651133",
+   "title": "Delivery of Peptide Coacervates to Form Stable Interaction Hubs in Cells.",
+   "reason": "прецринт-дубликат опубликованной работы PMID 41629306 (Nat Commun)"
+  },
+  {
+   "pmid": "40304302",
+   "title": "Engineered Peptide Coacervates Enable Efficient Intracellular Delivery of the MYC Inhibitor omoMYC.",
+   "reason": "только поглощение и клеточный эффект, судьба коацервата не прослеживается"
+  },
+  {
+   "pmid": "40401326",
+   "title": "Biomimetic Coacervates Protocells for Dual Delivery Pathways and Apoptosis/Pyroptosis Based Drug-Free Therapeutics.",
+   "reason": "только вход в клетку и последствия для клетки, судьба коацервата не прослеживается"
+  },
+  {
+   "pmid": "40587246",
+   "title": "Polyethylene-Glycol-Conjugated Peptide Coacervates with Tunable Size for Intracellular mRNA Delivery.",
+   "reason": "только поглощение и эффективность трансфекции, маршрутизация не изучена"
+  },
+  {
+   "pmid": "41311961",
+   "title": "Phase-Separated Coacervates of Low-Molecular-Weight Compounds for Cytosolic Delivery and Disease Treatment.",
+   "reason": "перспектива (обзор)"
+  },
+  {
+   "pmid": "42687065",
+   "title": "αB-crystallin elastin-like polypeptides for sustained ocular drug delivery.",
+   "reason": "показана локализация полипептида cry-ELP, судьба коацервата в клетке не прослеживается"
+  },
+  {
+   "pmid": "3348959",
+   "title": "Ceroid accumulation by murine peritoneal macrophages exposed to artificial lipoproteins: ultrastructural observations.",
+   "reason": "объект — липид-альбуминовые «коацерваты», не пептидный коацерват и не амилоид"
+  },
+  {
+   "pmid": "39832748",
+   "title": "Phase-separating Pt(IV)-graft-glycopeptides sequentially sensing pH and redox for deep tumor penetration and targeting chemotherapy.",
+   "reason": "коацерват диссоцирует вне клетки, объект входит в клетку мономером"
+  },
+  {
+   "pmid": "38905721",
+   "title": "Finding ways into the cytosol: Peptide-mediated approaches for delivering proteins into cells.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "32329496",
+   "title": "Self-assembly and intracellular delivery of DNA by a truncated fragment derived from the Trojan peptide Penetratin.",
+   "reason": "только вход/доставка ДНК, судьба объекта в клетке не прослеживается"
+  },
+  {
+   "pmid": "37027309",
+   "title": "Enzymatic Regulation of Protein-Protein Interactions in Artificial Cells.",
+   "reason": "искусственные клетки (in vitro compartments), не клеточная модель"
+  },
+  {
+   "pmid": "14154484",
+   "title": "THE FATE OF DNA-CONTAINING PARTICLES PHAGOCYTIZED BY MAMMALIAN CELLS.",
+   "reason": "объект — нуклеопротеиновый коацерват, не пептидный коацерват и не амилоид"
+  },
+  {
+   "pmid": "24225533",
+   "title": "Lysosomal NEU1 deficiency affects amyloid precursor protein levels and amyloid-β secretion via deregulated lysosomal exocytosis.",
+   "reason": "объект — эндогенные Aβ-пептиды/APP (не фибриллы), работа преимущественно на мышах"
+  },
+  {
+   "pmid": "28124989",
+   "title": "Prelysosomal Compartments in the Unconventional Secretion of Amyloidogenic Seeds.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "33404982",
+   "title": "Exosome Release Is Modulated by the Mitochondrial-Lysosomal Crosstalk in Parkinson's Disease Stress Conditions.",
+   "reason": "судьба α-синуклеина не прослеживается, изучается только секреция экзосом"
+  },
+  {
+   "pmid": "36092812",
+   "title": "Slingshot homolog-1 mediates the secretion of small extracellular vesicles containing misfolded proteins by regulating autophagy cargo receptors and actin dynamics.",
+   "reason": "объект — олигомеры Aβ42 без фибрилл; акцент на регуляции секреции sEV"
+  },
+  {
+   "pmid": "31225476",
+   "title": "Endolysosomal dysfunction and exosome secretion: implications for neurodegenerative disorders.",
+   "reason": "обзор («we summarize our recent findings»)"
+  },
+  {
+   "pmid": "33161049",
+   "title": "From inflammasome to Parkinson's disease: Does the NLRP3 inflammasome facilitate exosome secretion and exosomal alpha-synuclein transmission in Parkinson's disease?",
+   "reason": "обзор с предлагаемой моделью"
+  },
+  {
+   "pmid": "30481490",
+   "title": "Intracellular metalloprotease activity controls intraneuronal Aβ aggregation and limits secretion of Aβ via exosomes.",
+   "reason": "Aβ образуется эндогенно (не поглощён клеткой), представлен преимущественно олигомерами"
+  },
+  {
+   "pmid": "31891813",
+   "title": "Endosomal dysfunction impacts extracellular vesicle release: Central role in Aβ pathology.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "32061493",
+   "title": "Melatonin affects the release of exosomes and tau-content in in vitro amyloid-beta toxicity model.",
+   "reason": "изучается влияние мелатонина на секрецию экзосом, маршрут/судьба tau в клетке не прослеживается"
+  },
+  {
+   "pmid": "28724527",
+   "title": "The spread of prion-like proteins by lysosomes and tunneling nanotubes: Implications for neurodegenerative diseases.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "22610588",
+   "title": "Exosomes: vesicular carriers for intercellular communication in neurodegenerative disorders.",
+   "reason": "обзор"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+[
+ {
+  "pmid": "41820341",
+  "title": "Impaired α -Synuclein aggregate clearance in neuronal cells drive their spread to microglia through tunneling nanotubes.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Tunneling nanotubes (TNTs) play a crucial role in intercellular communication, enabling transfer of molecular cargoes over long distances between connected cells. Previous studies have demonstrated efficient, directional transfer of α -Synuclein ( α -Syn) aggregates from neurons to microglia, with endosomal trafficking and lysosomal processing identified as the primary events following α -Syn internalization. Using human neuronal and microglial cell lines, we show that microglia exhibit higher lysosomal turnover, particularly through lysophagy, whereas neuronal lysosomes display compromised degradative capacity and impaired autophagic flux upon α -Syn exposure, resulting in compromised aggregate clearance. Such a response to α -Syn aggregates is also conserved in human iPSC-derived neurons and microglia. Moreover, perturbing aggregate clearance via autophagy inhibition enhances TNT-mediated transfer of α -Syn from neuronal cells to microglia. Microglia co-cultured with α -Syn-containing neurons upregulate autophagy flux, enabling efficient degradation of the transferred aggregates. These results highlight dysfunctional autophagy in neurons as a key driver outsourcing α -Syn aggregates to microglia.",
+  "source_queries": [
+   "tunneling nanotube prion transfer"
+  ],
+  "source": "europe_pmc",
+  "score": 9.8
+ },
+ {
+  "pmid": "29904030",
+  "title": "Unconventional Secretion and Intercellular Transfer of Mutant Huntingtin.",
+  "journal": "",
+  "year": "2018",
+  "abstract": "The mechanism of intercellular transmission of pathological agents in neurodegenerative diseases has received much recent attention. Huntington's disease (HD) is caused by a monogenic mutation in the gene encoding Huntingtin (HTT). Mutant HTT (mHTT) harbors a CAG repeat extension which encodes an abnormally long polyglutamine (polyQ) repeat at HTT's N-terminus. Neuronal pathology in HD is largely due to the toxic gain-of-function by mHTT and its proteolytic products, which forms both nuclear and cytoplasmic aggregates that perturb nuclear gene transcription, RNA splicing and transport as well cellular membrane dynamics. The neuropathological effects of mHTT have been conventionally thought to be cell-autonomous in nature. Recent findings have, however, indicated that mHTT could be secreted by neurons, or transmitted from one neuronal cell to another via different modes of unconventional secretion, as well as via tunneling nanotubes (TNTs). These modes of transmission allow the intercellular spread of mHTT and its aggregates, thus plausibly promoting neuropathology within proximal neuronal populations and between neurons that are connected within neural circuits. Here, the various possible modes for mHTT's neuronal cell exit and intercellular transmission are discussed.",
+  "source_queries": [
+   "tunneling nanotube prion transfer"
+  ],
+  "source": "europe_pmc",
+  "score": 9.6
+ },
+ {
+  "pmid": "42973848",
+  "title": "Nanomaterial modulation of lysosomal homeostasis in neurodegenerative proteinopathies: from pathological-protein degradation to re-release and seeding.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Misfolded and aggregated proteins are central to neurodegenerative proteinopathies, yet a reduction in intracellular protein burden does not necessarily indicate productive clearance, because incompletely processed cargo may be re-released and retain seeding competence. This review examines how nanomaterials targeting lysosomal homeostasis may promote complete degradation of pathological proteins while limiting the re-release of incompletely processed species and their residual seeding activity. PubMed records published from July 2021 to July 2026 were prioritised, with earlier foundational studies included selectively, and evidence was classified as direct disease-model evidence, mechanistic support, or platform extrapolation. Across Aβ, tau, α-synuclein, polyglutamine-expanded proteins, and SOD1-related pathology, effective clearance depends on protein conformation, cell type, lysosomal acidification and hydrolase activity, autophagic transport, lipid processing, membrane integrity, and cellular bioenergetics. Current evidence is strongest for restoration of lysosomal acidity, hydrolase function, and autophagic processing; support for durable lipid and membrane correction is less complete, and direct evidence for reduced re-release and seed inactivation remains scarce. No reviewed study simultaneously demonstrated lysosomal restoration, complete degradation of a defined pathological substrate, reduced extracellular release, and direct seed inactivation. Future evaluation should therefore integrate brain, cell-specific and organelle delivery, substrate turnover, extracellular cargo, direct seeding assays, and repeated-dose lysosomal safety.",
+  "source_queries": [
+   "amyloid fibril transcytosis"
+  ],
+  "source": "europe_pmc",
+  "score": 9.5
+ },
+ {
+  "pmid": "42093006",
+  "title": "The emerging role and therapeutic targeting of autophagy-lysosome pathway in the pathogenesis of Parkinson's disease.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by dopaminergic neuron loss and the accumulation of misfolded α-synuclein, yet the underlying mechanisms remain incompletely understood. Over the past two decades, genetic discoveries have highlighted the convergence of multiple familial PD genes on the autophagy-lysosome pathway (ALP), a key cellular system responsible for the degradation and recycling of intracellular components. Recent studies have further revealed that components of the ALP not only mediate the clearance of α-synuclein aggregates but also, under certain pathological conditions, contribute to their propagation via lysosomal exocytosis or secretory autophagy. The precise functions of autophagy are highly context-dependent, with neuronal and glial cells exhibiting distinct ALP dynamics that shift with development, stress, and aging. In this review, we summarize current knowledge on the physiological regulation of autophagy in the brain and critically examine its involvement in PD pathogenesis, incorporating mechanistic insights from familial models and emerging evidence from sporadic PD. We also explore translational implications, focusing on efforts to identify ALP-related biomarkers in cerebrospinal fluid and urine, and on the therapeutic potential of modulating ALP activity. Although the causality between ALP dysfunction and PD remains elusive, mounting evidence supports its contribution to disease progression, particularly through impaired lysosomal homeostasis and disrupted intracellular trafficking. Future research should aim to define cell type-specific ALP alterations, clarify the bidirectional interactions between α-synuclein and autophagic machinery, and develop in vivo tools to monitor autophagy activity and secretory signatures. A deeper understanding of these processes will be crucial for refining PD models, discovering robust fluid biomarkers, and designing targeted therapies capable of modifying disease trajectory.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 9.4
+ },
+ {
+  "pmid": "42293142",
+  "title": "Intracerebroventricular infusion of exercise donor plasma exosomes induces molecular changes indicating exercise-like adaptations in basal ganglia cells of older male rats.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Chronic moderate aerobic exercise promotes health in older adults and provides neuroprotection to patients with neurodegenerative diseases, most notably Parkinson's disease (PD). Exosomes are small extracellular vesicles that facilitate interorgan communication. During exercise, they are selectively packaged with bioactive molecules termed \"exerkines\" and released into the blood. Exosomes protect their exerkine cargo, including DNA, RNA, and proteins, and facilitate their interorgan transit. Since aging is the primary risk factor for common neurodegenerative disorders, including PD, in this study, we explored the potential to transfer exercise-induced adaptive changes from active donors to sedentary recipients via exosomal factors in aged rats. We hypothesized that infusing exosomes from exercised donors could induce exercise-like changes in the brains of sedentary recipients. Aged sedentary rats fitted with an intracerebroventricular cannula were infused with plasma exosomes from exercised or sedentary donors. The basal ganglia were removed for single-nuclei RNA sequencing and immunoblotting. When compared to controls, rats that received exosomes from exercised donors had lower gene expression associated with activated microglia, as evidenced by decreased mTOR signaling and oxidative phosphorylation. Parkinson's disease signaling pathways were most significantly downregulated in astrocytes, while calcium, cyclic adenosine monophosphate (cAMP), and mitogen-activated protein kinase (MAPK) signaling pathways were downregulated in microglia. Neuronal activity was mixed; for example, in dopaminergic neurons of the substantia nigra, neuroactive ligand-receptor interaction and calcium signaling pathways were upregulated, while oxidative phosphorylation was downregulated. The levels of exercise-associated peptides brain-derived neurotrophic factor (BDNF) and irisin were also elevated. This proof of concept study demonstrates that the infusion of exosomes from the plasma of exercised donors elicits cell-specific molecular changes consistent with exercise-induced adaptations in the brains of sedentary recipients.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 9.0
+ },
+ {
+  "pmid": "41406219",
+  "title": "GPNMB, LRRK2, and lysosome exocytosis in Parkinson's.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "When two genes linked to increased Parkinson's risk converge on a lysosome, LRRK2 mutation enhances lysosomal release of soluble GPNMB potentially contributing to synuclein pathology.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 8.3
+ },
+ {
+  "pmid": "42504872",
+  "title": "Unconventional Protein Secretion in the Central Nervous System: Mechanisms and Roles in Physiology and Disease.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Extracellular secretion of neurotransmitters, proteins, and peptides by cells of the central nervous system underpins neurological function and homeostasis. Decades of elegant research have illuminated the molecular mechanisms and machinery that support the release of neurotransmitters via synaptic vesicle exocytosis, as well as the secretion of signal-peptide bearing proteins through the endoplasmic reticulum (ER)-Golgi based secretory pathways. However, it is now increasingly appreciated that signal-peptide lacking \"leaderless\" proteins can also be secreted via ER-Golgi-independent mechanisms collectively termed unconventional protein secretion (UcPS). In this review, we highlight the physiological and pathological consequences of UcPS in the central nervous system. UcPS supports the secretion of aggregation-prone proteins such as α-synuclein and mutant huntingtin, pro-inflammatory mediators including interleukin-1β and high mobility group box protein 1, and neuroprotective or angiogenic factors such as fibroblast growth factor 2. Furthermore, several retroelement-derived proteins, encoded by ancient genomic elements with structural homology to retroviruses, are also secreted via unconventional pathways, and are thought to regulate essential CNS processes such as synaptic plasticity. These diverse cargoes underscore the functional range of UcPS in neuronal and glial biology. We summarize current understanding of the major UcPS pathways used by CNS cells. These mechanisms include plasma-membrane pore-mediated release facilitated by proteins such as gasdermin-D, as well as vesicular routes in which UcPS cargoes enter organelles of the autophagic and endolysosomal systems that subsequently fuse with the plasma membrane to enable extracellular release. Finally, we discuss key unresolved questionRecent evidence from HeLa cells suggests regarding the regulation of UcPS, including the molecular features that target select leaderless cargoes toward UcPS, how the balance between conventional secretion and UcPS shifts under cellular stress, and the current understanding of the diverse molecular machinery that mediates the vesicular form of UcPS.",
+  "source_queries": [
+   "intercellular transfer amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 8.2
+ },
+ {
+  "pmid": "40873013",
+  "title": "Impaired MAPT/tau-secretory lysosomes are linked to cognitive vulnerability in Alzheimer patients.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "MAPT/tau proteins propagate between brain regions in a prion-like manner, driving the onset and progression of dementia in Alzheimer disease (AD). However, the basis for variability in dementia progression among AD patients remains poorly understood. Here, we demonstrate that cognitively resilient AD patients, characterized by reduced MAPT/tau pathology, maintain lysosomal integrity, whereas cognitively vulnerable patients, exhibiting greater MAPT/tau burden, display lysosomal dysfunction. Lysosomes in cognitively vulnerable AD brains contain partially digested, seed-competent MAPT/tau species composed mainly of the amyloidogenic core with degraded peripheral regions. These pathogenic MAPT/tau forms are secreted via lysosomal exocytosis, facilitating MAPT/tau propagation and contributing to cognitive decline. Cognitively vulnerable female AD patients show increased lysosome-mediated MAPT/tau secretion relative to their male counterparts. Our findings suggest that lysosomal dysfunction, marked by altered protein expression, pH dysregulation, and MAPT/tau accumulation, underlies the heterogeneity in dementia severity. Targeting lysosomal exocytosis and the amyloidogenic core of MAPT/tau fibrils offer a promising therapeutic avenue to mitigate MAPT/tau pathology and promote cognitive resilience in AD and related dementias.<b>Abbreviation:</b> AD: Alzheimer disease, LAMP1; lysosomal associated membrane protein 1, NFT: neurofibrillary tangles; MAPT: microtubule associated protein tau; PHF: paired helical filaments; TIRF: total internal reflection fluorescence; TARDBP/TDP-43:TAR DNA binding protein.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 8.2
+ },
+ {
+  "pmid": "37935871",
+  "title": "Redox-responsive peptide-based complex coacervates as delivery vehicles with controlled release of proteinous drugs.",
+  "journal": "",
+  "year": "2023",
+  "abstract": "Proteinous drugs are highly promising therapeutics to treat various diseases. However, they suffer from limited circulation times and severe off-target side effects. Inspired by active membraneless organelles capable of dynamic recruitment and releasing of specific proteins, here, we present the design of coacervates as therapeutic protocells, made from small metabolites (anionic molecules) and simple arginine-rich peptides (cationic motif) through liquid-liquid phase separation. These complex coacervates demonstrate that their assembly and disassembly can be regulated by redox chemistry, which helps to control the release of the therapeutic protein. A model proteinous drugs, tissue plasminogen activator (tPA), can rapidly compartmentalize inside the complex coacervates, and the coacervates formed from peptides conjugated with arginine-glycine-aspartic acid (RGD) motif (a fibrinogen-derived peptide sequence), show selective binding to the thrombus site and thus enhance on-target efficacy of tPA. Furthermore, the burst release of tPA can be controlled by the redox-induced dissolution of the coacervates. Our proof-of-principle complex coacervate system provides insights into the sequestration and release of proteinous drugs from advanced drug delivery systems and represents a step toward the construction of synthetic therapeutic protocells for biomedical applications.",
+  "source_queries": [
+   "peptide coacervate intracellular trafficking"
+  ],
+  "source": "europe_pmc",
+  "score": 8.0
+ },
+ {
+  "pmid": "42277898",
+  "title": "Tunneling nanotubes: a new dimension of intercellular communication and recent progress.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Communication between cells can occur over long distances through the diffusion of soluble mediators and the delivery of extracellular vesicles (EVs), and over short distances through contact-dependent junctional structures formed between adjacent cells. Recent studies on tunneling nanotubes (TNTs) suggest that, in certain systems, cells may engage in relatively direct material exchange that does not rely on diffusion or stochastic uptake. TNTs typically appear as thin, bridge-like membranous protrusions spanning intercellular gaps. They are supported by F-actin and may incorporate microtubules, thereby enabling intercellular transfer ranging from ions and small signaling molecules to RNA, protein complexes, and even organelles. A major challenge in the field, however, is the lack of unified definitions and evidentiary standards. The absence of universal specific markers, the fragility of these structures, and the limitations of static two-dimensional imaging make TNTs prone to confusion with filopodia or cytonemes, cytokinetic bridges, apparent transfer arising from EV deposition or uptake, and tumor microtubes (TMs), which undermines functional attribution and cross-study comparability. Guided by a minimum evidence set, this review proposes a reproducible identification workflow, systematically summarizes TNT structural heterogeneity, including thin versus thick TNTs and open versus closed termini or gap junction-like contacts, and relates these features to transport capacity and transport modalities. We also stratify disease-associated findings by strength of evidence to distinguish areas of consensus from ongoing controversies. We further highlight the double-edged nature of TNTs: they may support metabolic rescue and tissue repair through organelle sharing, yet they can also be exploited by pathogens, tumors, and pathogenic aggregates to facilitate stealthy spread, therapeutic tolerance, and pathological propagation. Finally, we summarize current intervention entry points and their limitations, and argue that future work should build on in vivo dynamic evidence, incorporate controls that distinguish TNT-mediated transfer from vesicle-based routes, and pursue cell-type-specific mechanistic dissection to establish a more robust chain of evidence. Such efforts may enable the identification and mitigation of disease-associated detrimental TNT activities while preserving physiological roles, thereby informing feasibility assessment and early validation for clinical translation.",
+  "source_queries": [
+   "tunneling nanotube prion transfer"
+  ],
+  "source": "europe_pmc",
+  "score": 7.6
+ },
+ {
+  "pmid": "28241427",
+  "title": "Potential Modes of Intercellular α-Synuclein Transmission.",
+  "journal": "",
+  "year": "2017",
+  "abstract": "Intracellular aggregates of the α-synuclein protein result in cell loss and dysfunction in Parkinson's disease and atypical Parkinsonism, such as multiple system atrophy and dementia with Lewy bodies. Each of these neurodegenerative conditions, known collectively as α-synucleinopathies, may be characterized by a different suite of molecular triggers that initiate pathogenesis. The mechanisms whereby α-synuclein aggregates mediate cytotoxicity also remain to be fully elucidated. However, recent studies have implicated the cell-to-cell spread of α-synuclein as the major mode of disease propagation between brain regions during disease progression. Here, we review the current evidence for different modes of α-synuclein cellular release, movement and uptake, including exocytosis, exosomes, tunneling nanotubes, glymphatic flow and endocytosis. A more detailed understanding of the major modes by which α-synuclein pathology spreads throughout the brain may provide new targets for therapies that halt the progression of disease.",
+  "source_queries": [
+   "prion intercellular spread nanotube"
+  ],
+  "source": "europe_pmc",
+  "score": 7.2
+ },
+ {
+  "pmid": "43031886",
+  "title": "Glial handling of alpha-synuclein seeds: uptake, degradation and redistribution in pathological propagation.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "α-synuclein (αS) aggregation and propagation are central features of Parkinson's disease pathology. Preformed fibril (PFF) models have shown that extracellular αS aggregates can enter neurons and seed aggregation of endogenous αS. Within the brain, these seeds also encounter microglia and astrocytes, which efficiently internalise fibrillar αS and can influence its subsequent fate. This review examines the mechanisms through which glial cells take up, process, degrade and redistribute extracellular αS seeds. When lysosomal trafficking and degradation are effective, glia can act as a sink for seed-competent αS and restrict neuronal seeding and propagation. In contrast, lysosomal dysfunction, incomplete proteolysis or excessive aggregate burden can promote persistence, modification and redistribution of seed-competent αS, including through extracellular vesicles and intercellular transfer. Evidence from microglial and astrocytic models therefore indicates that the outcome of glial uptake depends on the balance between internalisation, intracellular processing and subsequent release. Differences in αS conformation, fibril preparation, inflammatory state, genetic background and experimental model may further explain the apparently protective and pathogenic effects of glia reported across different studies. Understanding the factors that determine whether glial uptake results in productive clearance or continued propagation may identify therapeutic strategies that enhance the removal of pathogenic αS without broadly suppressing glial function.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 7.1
+ },
+ {
+  "pmid": "42959301",
+  "title": "Coacervate protocells-mediated mitochondrial transplantation restores gut epithelial energetic homeostasis in ulcerative colitis.",
+  "journal": "",
+  "year": "2027",
+  "abstract": "Ulcerative colitis (UC) is closely linked to mitochondrial dysfunction in intestinal epithelial cells, yet current therapies fail to correct underlying energy metabolism defects. While exogenous mitochondrial transplantation offers a promising strategy, its clinical translation is hindered by rapid loss of mitochondrial bioactivity <i>ex vivo</i>, poor delivery efficiency, and lysosomal degradation following cellular uptake. Here, we developed a biomimetic coacervate-based protocell system (HTP) via liquid-liquid phase separation of polyethylene glycol, tannic acid, and sodium hyaluronate for efficient encapsulation and delivery of functional mitochondria (HTP@Mito). HTP protocells preserved mitochondrial membrane potential and ATP synthesis capacity for up to 72 h in HBSS buffer at 37°C, far exceeding the viability of free mitochondria. Notably, HTP markedly enhanced intracellular delivery of isolated mitochondria via lipid-raft-mediated endocytosis. In a dextran sulfate sodium (DSS)-induced murine UC model, rectally administrating HTP@Mito achieved superior therapeutic efficacy via restoring ATP levels and mitochondrial membrane potential, scavenging reactive oxygen species (ROS). Furthermore, by reducing oxidative stress, HTP@Mito rescued lysosomal function and restored impaired autophagic flux, thereby promoting mitophagy to clear damaged mitochondria. HTP@Mito treatment also repaired intestinal epithelial tight junctions, restored goblet cell-derived mucus secretion, and rebalanced gut microbiota by increasing beneficial <i>Lachnospiraceae</i> while reducing pathogenic <i>Escherichia-Shigella</i>. Collectively, this work established a versatile, biomimetic organelle delivery platform that could correct mitochondrial energy deficiency in the intestinal epithelium, providing a framework for mitochondrial transplantation in ulcerative colitis.",
+  "source_queries": [
+   "peptide coacervate intracellular trafficking"
+  ],
+  "source": "europe_pmc",
+  "score": 6.8
+ },
+ {
+  "pmid": "34290084",
+  "title": "Monoamine Oxidase-B Inhibition Facilitates α-Synuclein Secretion <i>In Vitro</i> and Delays Its Aggregation in rAAV-Based Rat Models of Parkinson's Disease.",
+  "journal": "",
+  "year": "2021",
+  "abstract": "Cell-to-cell transmission of α-synuclein (α-syn) pathology is considered to underlie the spread of neurodegeneration in Parkinson's disease (PD). Previous studies have demonstrated that α-syn is secreted under physiological conditions in neuronal cell lines and primary neurons. However, the molecular mechanisms that regulate extracellular α-syn secretion remain unclear. In this study, we found that inhibition of monoamine oxidase-B (MAO-B) enzymatic activity facilitated α-syn secretion in human neuroblastoma SH-SY5Y cells. Both inhibition of MAO-B by selegiline or rasagiline and siRNA-mediated knock-down of MAO-B facilitated α-syn secretion. However, TVP-1022, the S-isomer of rasagiline that is 1000 times less active, failed to facilitate α-syn secretion. Additionally, the MAO-B inhibition-induced increase in α-syn secretion was unaffected by brefeldin A, which inhibits endoplasmic reticulum (ER)/Golgi transport, but was blocked by probenecid and glyburide, which inhibit ATP-binding cassette (ABC) transporter function. MAO-B inhibition preferentially facilitated the secretion of detergent-insoluble α-syn protein and decreased its intracellular accumulation under chloroquine-induced lysosomal dysfunction. Moreover, in a rat model (male Sprague Dawley rats) generated by injecting recombinant adeno-associated virus (rAAV)-A53T α-syn, subcutaneous administration of selegiline delayed the striatal formation of Ser129-phosphorylated α-syn aggregates, and mitigated loss of nigrostriatal dopaminergic neurons. Selegiline also delayed α-syn aggregation and dopaminergic neuronal loss in a cell-to-cell transmission rat model (male Sprague Dawley rats) generated by injecting rAAV-wild-type α-syn and externally inoculating α-syn fibrils into the striatum. These findings suggest that MAO-B inhibition modulates the intracellular clearance of detergent-insoluble α-syn via the ABC transporter-mediated non-classical secretion pathway, and temporarily suppresses the formation and transmission of α-syn aggregates.<b>SIGNIFICANCE STATEMENT</b> The identification of a neuroprotective agent that slows or stops the progression of motor impairments is required to treat Parkinson's disease (PD). The process of α-synuclein (α-syn) aggregation is thought to underlie neurodegeneration in PD. Here, we demonstrated that pharmacological inhibition or knock-down of monoamine oxidase-B (MAO-B) in SH-SY5Y cells facilitated α-syn secretion via a non-classical pathway involving an ATP-binding cassette (ABC) transporter. MAO-B inhibition preferentially facilitated secretion of detergent-insoluble α-syn protein and reduced its intracellular accumulation under chloroquine-induced lysosomal dysfunction. Additionally, MAO-B inhibition by selegiline protected A53T α-syn-induced nigrostriatal dopaminergic neuronal loss and suppressed the formation and cell-to-cell transmission of α-syn aggregates in rat models. We therefore propose a new function of MAO-B inhibition that modulates α-syn secretion and aggregation.",
+  "source_queries": [
+   "tunneling nanotube amyloid fibril"
+  ],
+  "source": "europe_pmc",
+  "score": 6.5
+ },
+ {
+  "pmid": "40183375",
+  "title": "The Alzheimer's Disease Gene SORL1 Regulates Lysosome Function in Human Microglia.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "The SORL1 gene encodes the sortilin-related receptor protein SORLA, a sorting receptor that regulates endo-lysosomal trafficking of various substrates. Loss of function variants in SORL1 are causative for Alzheimer's disease (AD) and decreased expression of SORLA has been repeatedly observed in human AD brains. SORL1 is highly expressed in the central nervous system, including in microglia, the tissue-resident immune cells of the brain. Loss of SORLA leads to enlarged lysosomes in hiPSC-derived microglia-like cells (hMGLs). However, how SORLA deficiency contributes to lysosomal dysfunction in microglia and how this contributes to AD pathogenesis is not known. In this study, we show that loss of SORLA results in decreased lysosomal degradation and lysosomal enzyme activity due to altered trafficking of lysosomal enzymes in hMGLs. Phagocytic uptake of fibrillar amyloid beta 1-42 and synaptosomes is increased in SORLA-deficient hMGLs, but due to reduced lysosomal degradation, these substrates aberrantly accumulate in lysosomes. An alternative mechanism of lysosome clearance, lysosomal exocytosis, is also impaired in SORL1-deficient microglia, which may contribute to an altered immune response. Overall, these data suggest that SORLA has an important role in the proper trafficking of lysosomal hydrolases in hMGLs, which is critical for microglial function. This further substantiates the microglial endo-lysosomal network as a potential novel pathway through which SORL1 may increase AD risk and contribute to the development of AD. Additionally, our findings may inform the development of novel lysosome and microglia-associated drug targets for AD.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 6.5
+ },
+ {
+  "pmid": "42712434",
+  "title": "Exploring the research landscape of exosomes in Parkinson's disease: a bibliometric analysis.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "<h4>Background</h4>Parkinson's disease (PD) is characterized by progressive loss of dopaminergic neurons in the substantia nigra and pathological aggregation of <i>α</i>-synuclein, while early diagnosis and disease stratification remain constrained by the lack of sensitive and specific biomarkers. Exosomes carry proteins, lipids, and diverse nucleic acids and mediate intercellular communication; they may participate in <i>α</i>-synuclein propagation and neuroinflammation and have become a research focus as biomarkers and delivery vehicles due to their stability and potential to cross the blood-brain barrier.<h4>Methods</h4>Original articles and reviews published between January 1, 2005 and December 31, 2025 were retrieved from the Web of Science Core Collection (WoSCC) and Scopus; 1,486 publications were included after merging and deduplication. CiteSpace, VOSviewer, Bibliometrix, and Microsoft Excel were used for bibliometric and visualization analyses, covering publication output, contributing countries and institutions, authors, journals, citation counts, and keyword trends.<h4>Results</h4>PD-related exosome research spanned 63 countries, with publication output accelerating markedly after 2019 and peaking in 2023 (231 articles), accumulating 72,631 citations. China (427 articles, 28.7%) and the United States (238 articles, 16%) were the leading contributors, with the United States exhibiting a more prominent hub role in international collaboration networks. Taipei Medical University and Capital Medical University were among the most productive institutions; Zhang, Jing, and Shi, Min were among the most influential authors. <i>International Journal of Molecular Sciences</i> served as a core publication venue. Keyword clustering revealed three main research lines: disease models and clinical context; biofluid-derived exosomal biomarkers and diagnostic evaluation; and mechanistic studies on <i>α</i>-synuclein propagation and neuroinflammation. Temporal evolution indicated a shift from mechanistic exploration toward clinical translation, with \"engineered exosomes,\" \"delivery,\" and \"stem cell therapy\" emerging rapidly in recent years.<h4>Conclusion</h4>PD-related exosome research is undergoing sustained expansion with an increasingly translational orientation, and its focus shifting from pathological mechanisms toward biofluid biomarker development and engineered exosome-based delivery strategies. Mapping this knowledge landscape facilitates identification of key teams and emerging directions, providing a reference for methodological standardization, multicenter clinical validation, and interdisciplinary collaboration to advance clinical translation.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 6.3
+ },
+ {
+  "pmid": "41599177",
+  "title": "Extracellular Vesicles in Alzheimer's Disease: Dual Roles in Pathogenesis, Promising Avenues for Diagnosis and Therapy.",
+  "journal": "",
+  "year": "2026",
+  "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by the accumulation of amyloid-β (Aβ) plaques, neurofibrillary tau tangles, chronic neuroinflammation, and synaptic loss, leading to cognitive decline. Extracellular vesicles (EVs)-lipid bilayer nanoparticles secreted by nearly all cell types-have emerged as critical mediators of intercellular communication, playing a complex dual role in both the pathogenesis and potential treatment of AD. This review generally delineates two opposite roles of EVs in pathogenesis and potential treatment of AD. On one hand, EVs derived from neurons, astrocytes, microglia and oligodendrocytes can propagate toxic proteins (Aβ, tau) and inflammatory signals, thereby accelerating disease progression. On the other hand, EVs-especially those from mesenchymal stem cells (MSCs)-exert neuroprotective effects by facilitating toxic protein clearance, modulating immune responses, preserving synaptic integrity, and alleviating oxidative stress. The cargo-carrying function of EVs gives them considerable diagnostic value. The associated cargos such as proteins and microRNAs (miRNAs) in the EVs may serve as minimally invasive biomarkers for early detection and monitoring of AD. Therapeutically, engineered EVs, including those incorporating CRISPR/Cas9-based genetic modification, are being developed as sophisticated delivery platforms for targeting core AD pathologies. Furthermore, this review highlights emerging technologies such as microfluidic chips and focused ultrasound (FUS), discussing their potential to enhance the translational prospects of EV-based early diagnostic and treatment for AD.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 6.3
+ },
+ {
+  "pmid": "40565291",
+  "title": "The Interplay Between Exosomes and Gut Microbiota in Neuroinflammation: A New Frontier in Alzheimer's Disease.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "Alzheimer's disease (AD) is a complex neurodegenerative condition that is characterized by the accumulation of amyloid-β, the hyperphosphorylation of tau, and persistent neuroinflammation. However, these hallmarks alone do not fully capture the intricacies of AD pathology, thus necessitating the investigation of emerging mechanisms and innovative tools. Exosomes (nanoscale vesicles involved in cell communication and immune modulation) have emerged as pivotal cellular vehicles due to their dual role-both in the propagation of pathological proteins and the regulation of inflammatory responses. Furthermore, these vesicles have been demonstrated to play a crucial role in the mediation of the effects of microbiota-derived metabolites and the reflection of systemic influences such as dysbiosis, thereby establishing a link between the gut-brain axis and the progression of AD. A comprehensive narrative literature review was conducted using the following databases: ScienceDirect, Scopus, Wiley, Web of Science, Medline, and PubMed, covering studies published between 2015 and 2025. Inclusion and exclusion criteria were established to select research addressing exosomal biogenesis, their functional and diagnosis role, their therapeutic potential, and the emerging evidence on microbiota-exosome interplay in Alzheimer's disease. Exosomes have been identified as integral mediators of intercellular communication, reflecting the molecular state of the central nervous system. These particles have been shown to promote the propagation of pathological proteins, modulate neuroinflammatory responses, and serve as non-invasive biomarkers due to their detectability in peripheral fluids. Advances in exosomal engineering and microbiome-based interventions underscore the potential for targeting systemic and CNS-specific mechanisms to develop integrative therapies for AD. Exosomes present a promising approach for the early diagnosis and personalized treatment of Alzheimer's disease. However, methodological challenges and ongoing controversies, including those related to the influence of systemic factors such as dysbiosis, necessitate multidisciplinary research to optimize and standardize these strategies.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 6.3
+ },
+ {
+  "pmid": "40943598",
+  "title": "Urinary Exosomes in Nephrology: A New Frontier for Diagnosis and Prognosis of Kidney Diseases.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "Exosomes are nanosized vesicles that carry intracellular mediators and their abundance in urine opens new and intriguing possibilities in nephrology since they provide a non-invasive insight into kidney diseases. The aim of this review is to examine the main applications of urinary exosomes in nephropathies. Urinary exosomes are isolated through ultrafiltration, ultracentrifugation, precipitation, and immunoaffinity chromatography. After isolation they are characterized through Western blotting, flow cytometry, and, more recently, with mass spectrometry. Through the analysis of urinary exosomes, it has been possible to distinguish patients with IgA nephropathy from healthy controls. Different profiles of expression have been identified between patients with MCD and FSGS. A distinct exosomal composition has been discovered in patients with lupus nephropathy when compared to those without renal involvement. Significant findings have been reported also in patients with monoclonal gammopathy of renal significance, allowing a differential diagnosis between LCDD and amyloidosis. Among kidney transplant recipients, the analysis of urinary exosomes highlighted differences between antibody-mediated rejection and cell-mediated rejection. Urinary exosomes are new non-invasive, promising biomarkers and potential therapeutic options that have already shown interesting results in the nephrological field. Further studies are needed to harness their potential and diffusion.",
+  "source_queries": [
+   "amyloid fibril exocytosis macrophage"
+  ],
+  "source": "europe_pmc",
+  "score": 6.3
+ },
+ {
+  "pmid": "27424880",
+  "title": "Proteolysis of α-synuclein fibrils in the lysosomal pathway limits induction of inclusion pathology.",
+  "journal": "",
+  "year": "2017",
+  "abstract": "Progression of α-synuclein inclusion pathology may occur through cycles of release and uptake of α-synuclein aggregates, which induce additional intracellular α-synuclein inclusion pathology. This process may explain (i) the presence of α-synuclein inclusion pathology in grafted cells in human brains, and (ii) the slowly progressive nature of most human α-synucleinopathies. It also provides a rationale for therapeutic targeting of extracellular aggregates to limit pathology spread. We investigated the cellular mechanisms underlying intraneuronal α-synuclein aggregation following exposure to exogenous preformed α-synuclein amyloid fibrils. Exogenous α-synuclein fibrils efficiently attached to cell membranes and were subsequently internalized and degraded within the endosomal/lysosomal system. However, internalized α-synuclein amyloid fibrils can apparently overwhelm the endosomal/lysosomal machinery leading to the induction of intraneuronal α-synuclein inclusions comprised of endogenous α-synuclein. Furthermore, the efficiency of inclusion formation was relatively low in these studies compared to studies using primary neuronal-glial cultures over-expressing α-synuclein. Our study indicates that under physiologic conditions, endosomal/lysosomal function acts as an endogenous barrier to the induction of α-synuclein inclusion pathology, but when compromised, it may lower the threshold for pathology induction/transmission. Cover Image for this issue: doi: 10.1111/jnc.13787.",
+  "source_queries": [
+   "tunneling nanotube amyloid fibril"
+  ],
+  "source": "europe_pmc",
+  "score": 6.2
+ },
+ {
+  "pmid": "40065324",
+  "title": "Lysosomal acidification impairment in astrocyte-mediated neuroinflammation.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "Astrocytes are a major cell type in the central nervous system (CNS) that play a key role in regulating homeostatic functions, responding to injuries, and maintaining the blood-brain barrier. Astrocytes also regulate neuronal functions and survival by modulating myelination and degradation of pathological toxic protein aggregates. Astrocytes have recently been proposed to possess both autophagic activity and active phagocytic capability which largely depend on sufficiently acidified lysosomes for complete degradation of cellular cargos. Defective lysosomal acidification in astrocytes impairs their autophagic and phagocytic functions, resulting in the accumulation of cellular debris, excessive myelin and lipids, and toxic protein aggregates, which ultimately contributes to the propagation of neuroinflammation and neurodegenerative pathology. Restoration of lysosomal acidification in impaired astrocytes represent new neuroprotective strategy and therapeutic direction. In this review, we summarize pathogenic factors, including neuroinflammatory signaling, metabolic stressors, myelin and lipid mediated toxicity, and toxic protein aggregates, that contribute to lysosomal acidification impairment and associated autophagic and phagocytic dysfunction in astrocytes. We discuss the role of lysosomal acidification dysfunction in astrocyte-mediated neuroinflammation primarily in the context of neurodegenerative diseases along with other brain injuries. We then highlight re-acidification of impaired lysosomes as a therapeutic strategy to restore autophagic and phagocytic functions as well as lysosomal degradative capacity in astrocytes. We conclude by providing future perspectives on the role of astrocytes as phagocytes and their crosstalk with other CNS cells to impart neurodegenerative or neuroprotective effects.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ],
+  "source": "europe_pmc",
+  "score": 6.2
+ },
+ {
+  "pmid": "41613186",
+  "title": "Dual role of exosomes in neurodegenerative diseases: a molecular bridge between neuroinflammation and transmission of pathological proteins.",
+  "journal": "",
+  "year": "2025",
+  "abstract": "Neurodegenerative diseases (NDDs) are complex disorders characterized by the progressive loss of neuronal function. Their pathological mechanisms involve multiple levels, including neuroinflammation, abnormal protein aggregation, and disrupted cell signaling. Diseases such as Alzheimer's disease (AD), Parkinson's disease (PD), Amyotrophic Lateral Sclerosis (ALS), multiple sclerosis (MS), and prion diseases not only severely impact patients' quality of life but also pose significant challenges for medical research due to their complex pathogenesis and the lack of effective treatments. In recent years, extracellular vesicles (EVs), particularly exosomes, have garnered increasing attention for their critical role in cell-to-cell communication. Exosomes are membrane-enclosed nanovesicles approximately 30-150 nm in diameter that can carry proteins, lipids, nucleic acids, and other bioactive molecules, influencing recipient cells through paracrine or distant signaling. This review aims to summarize the roles of exosomes as mediators of neuroinflammation and as vehicles for intercellular transmission of pathogenic proteins in neurodegenerative diseases.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ],
+  "source": "europe_pmc",
+  "score": 6.0
+ }
+]

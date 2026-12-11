@@ -1,0 +1,206 @@
+[
+ {
+  "pmid": "24694258",
+  "title": "Exosomes as mediators of neuroinflammation.",
+  "journal": "J Neuroinflammation",
+  "year": "2014",
+  "score": 6.3,
+  "abstract": "Exosomes are membrane-bound nanovesicles that are shed by cells of various lineages under normal as well as pathological conditions. Previously thought to be 'extracellular debris', exosomes have recently generated immense interest following their discovery as mediators of intercellular communication by delivering functional proteins, mRNA transcripts as well as miRNAs to recipient cells. Although suggested to primarily serve as signaling organelles which also remove unwanted cellular components in the brain, accumulating evidence suggests that exosomes can also significantly contribute to the development of several neuropathologies. Toxic forms of aggregated proteins such as &#x3b1;-synuclein, amyloid &#x3b2; and prions, that are responsible for the development of Parkinson's disease, Alzheimer's disease and Creutzfeldt-Jacob disease (CJD) respectively, have been shown to get effectively packaged into exosomes and spread from one cell to another, initiating an inflammatory cascade. In addition, exosomes secreted by resident brain cells in response to pathogenic stimuli such as viral proteins can also influence bystander cells by the transfer of dysregulated miRNAs that suppress the expression of essential genes in the recipient cells. Given the relevance of exosomes in brain communication and neuropathogenesis, novel therapeutic strategies are now being developed that exploit the biology of these vesicles to deliver anti-inflammatory molecules to the CNS. Exosomes may alter the way we think about brain disorders and their treatments.",
+  "source_queries": [
+   "intercellular transfer amyloid aggregates",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "24769233",
+  "title": "Proteomic analysis of cerebrospinal fluid extracellular vesicles: a comprehensive dataset.",
+  "journal": "J Proteomics",
+  "year": "2014",
+  "score": 6.3,
+  "abstract": "Extracellular vesicles (EVs) are present in human cerebrospinal fluid (CSF), yet little is known about their protein composition. The aim of this study is to provide a comprehensive analysis of the proteome of CSF EVs by electron microscopy and high resolution tandem mass spectrometry (MS/MS) in conjunction with bioinformatics. We report an extensive catalog of 1315 proteins identified in EVs isolated from two different CSF pools by ultracentrifugation, including 230 novel EV proteins. Out of 1315 proteins, 760 were identified in both CSF pools and about 30% of those were also quantitatively enriched in the EV fraction versus the soluble CSF fraction. The proteome of CSF EVs was enriched in exosomal markers such as alix and syntenin-1, heat shock proteins and tetraspanins and contained a high proportion of brain-derived proteins (n=373). Interestingly, several known biomarkers for neurodegenerative diseases such as the amyloid precursor protein, the prion protein and DJ-1 were identified in the EV fractions. Our dataset represents the first comprehensive inventory of the EV proteome in CSF, underscoring the biomarker potential of this organelle. Further comparative studies on CSF EVs isolated from patients diagnosed with neurological disorders are warranted. Data are available via ProteomeXchange with identifier PXD000608. Biological significance In this study we analyzed the protein composition of extracellular vesicles isolated from pooled samples of human cerebrospinal fluid (CSF). CSF is a colorless fluid surrounding the brain and the spinal cord, important for the physiology of the central nervous system, ensuing mechanical protection, regulation of brain blood flow and elimination of byproducts of the brain. Since brain (patho)physiology is reflected in CSF, this biological fluid represents an ideal source of soluble and vesicle-based biomarkers for neurological diseases. Here we confirm the presence of exosome-like extracellular vesicles in CSF, underscoring a potential role in the physiology of the brain. These extracellular vesicles provide a rich source of candidate biomarkers, representing a brain \"fluid biopsy\". Most interestingly, the involvement of extracellular vesicles in transferring toxic proteins such as &#x3b1;-synuclein and &#x3b2;-amyloid has been postulated as one of the mechanisms involved in the spreading of neurodegeneration to different brain areas. In line with this, we show that human CSF extracellular vesicles contain prionogenic proteins such as the amyloid precursor protein and the prion protein. Delineating the protein composition of extracellular vesicles in CSF is a first and crucial step to comprehend their origin and their function in the central nervous system and to establish their biomarker potential.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "27809932",
+  "title": "Tunneling nanotube (TNT)-mediated neuron-to neuron transfer of pathological Tau protein assemblies.",
+  "journal": "Acta Neuropathol Commun",
+  "year": "2016",
+  "score": 6.3,
+  "abstract": "A given cell makes exchanges with its neighbors through a variety of means ranging from diffusible factors to vesicles. Cells use also tunneling nanotubes (TNTs), filamentous-actin-containing membranous structures that bridge and connect cells. First described in immune cells, TNTs facilitate HIV-1 transfer and are found in various cell types, including neurons. We show that the microtubule-associated protein Tau, a key player in Alzheimer's disease, is a bona fide constituent of TNTs. This is important because Tau appears beside filamentous actin and myosin 10 as a specific marker of these fine protrusions of membranes and cytosol that are difficult to visualize. Furthermore, we observed that exogenous Tau species increase the number of TNTs established between primary neurons, thereby facilitating the intercellular transfer of Tau fibrils. In conclusion, Tau may contribute to the formation and function of the highly dynamic TNTs that may be involved in the prion-like propagation of Tau assemblies.",
+  "source_queries": [
+   "fibril tunneling nanotubes transfer",
+   "tunneling nanotube prion transfer"
+  ]
+ },
+ {
+  "pmid": "28450057",
+  "title": "Environmental neurotoxicant manganese regulates exosome-mediated extracellular miRNAs in cell culture model of Parkinson's disease: Relevance to α-synuclein misfolding in metal neurotoxicity.",
+  "journal": "Neurotoxicology",
+  "year": "2018",
+  "score": 6.3,
+  "abstract": "Many chronic neurodegenerative disorders share a common pathogenic mechanism involving the aggregation and deposition of misfolded proteins. Recently, it was shown that these aggregated proteins could be transferred from one cell to another via extracellular nanovesicles called exosomes. Initially thought to be a means of cellular waste removal, exosomes have since been discovered to actively participate in cell-to-cell communication. Importantly, various inflammatory and signaling molecules, as well as small RNAs are selectively packaged in these vesicles. Considering the important role of environmental manganese (Mn) in Parkinson's disease (PD)-like neurological disorders, we characterized the effect of Mn on exosome content and release using an MN9D dopaminergic cell model of PD, which was generated to stably express wild-type human &#x3b1;-synuclein (&#x3b1;Syn). Mn exposure (300&#x3bc;M MnCl2) for 24h induced the release of exosomes into the extracellular media prior to cytotoxicity, as determined by NanoSight particle analysis and electron microscopy. Strikingly, Western blot analysis revealed that Mn treatment in &#x3b1;Syn-expressing cells increases the protein Rab27a, which regulates the release of exosomes from cells. Moreover, next-generation sequencing showed more small RNAs in exosomes isolated from Mn-exposed cells than from control exosomes. Our miRNA profiling analysis led to the discovery of increased expression of certain miRNAs previously shown to regulate key biological pathways, including protein aggregation, autophagy, inflammation and hypoxia. Collectively, our results provide a glimpse of Mn's role in modulating extracellular miRNA content through exosomal release from dopaminergic neuronal cells and thus potentially contributing to progressive neurodegeneration. Further characterization of extracellular miRNAs and their targets will have major impacts on biomarker discovery and translational strategies for environmentally linked neurodegenerative diseases including PD.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "31555123",
+  "title": "Exosome Determinants of Physiological Aging and Age-Related Neurodegenerative Diseases.",
+  "journal": "Front Aging Neurosci",
+  "year": "2019",
+  "score": 6.3,
+  "abstract": "Aging is consistently reported as the most important independent risk factor for neurodegenerative diseases. As life expectancy has significantly increased during the last decades, neurodegenerative diseases became one of the most critical public health problem in our society. The most investigated neurodegenerative diseases during aging are Alzheimer disease (AD), Frontotemporal Dementia (FTD) and Parkinson disease (PD). The search for biomarkers has been focused so far on cerebrospinal fluid (CSF) and blood. Recently, exosomes emerged as novel biological source with increasing interest for age-related neurodegenerative disease biomarkers. Exosomes are tiny Extracellular vesicles (EVs; 30-100 nm in size) released by all cell types which originate from the endosomal compartment. They constitute important vesicles for the release and transfer of multiple (signaling, toxic, and regulatory) molecules among cells. Initially considered with merely waste disposal function, instead exosomes have been recently recognized as fundamental mediators of intercellular communication. They can move from the site of release by diffusion and be retrieved in several body fluids, where they may dynamically reflect pathological changes of cells present in inaccessible sites such as the brain. Multiple evidence has implicated exosomes in age-associated neurodegenerative processes, which lead to cognitive impairment in later life. Critically, consolidated evidence indicates that pathological protein aggregates, including A&#x3b2;, tau, and &#x3b1;-synuclein are released from brain cells in association with exosomes. Importantly, exosomes act as vehicles between cells not only of proteins but also of nucleic acids [DNA, mRNA transcripts, miRNA, and non-coding RNAs (ncRNAs)] thus potentially influencing gene expression in target cells. In this framework, exosomes could contribute to elucidate the molecular mechanisms underneath neurodegenerative diseases and could represent a promising source of biomarkers. Despite the involvement of exosomes in age-associated neurodegeneration, the study of exosomes and their genetic cargo in physiological aging and in neurodegenerative diseases is still in its infancy. Here, we review, the current knowledge on protein and ncRNAs cargo of exosomes in normal aging and in age-related neurodegenerative diseases.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "34527424",
+  "title": "Extracellular Vesicles as Novel Diagnostic and Prognostic Biomarkers for Parkinson's Disease.",
+  "journal": "Aging Dis",
+  "year": "2021",
+  "score": 6.3,
+  "abstract": "The elderly population will significantly increase in the next decade and, with it, the proportion of people affected by age-related diseases. Among them, one of the most invalidating is Parkinson's disease (PD), characterized by motor- and non-motor dysfunctions which strongly impair the quality of life of affected individuals. PD is characterized by the progressive degeneration of dopaminergic neurons, with consequent dopamine depletion, and the accumulation of misfolded &#x3b1;-synuclein aggregates. Although 150 years have passed since PD first description, no effective therapies are currently available, but only palliative treatments. Importantly, PD is often diagnosed when the neuronal loss is elevated, making difficult any therapeutic intervention. In this context, two key challenges remain unanswered: (i) the early diagnosis to avoid the insurgence of irreversible symptoms; and (ii) the reliable monitoring of therapy efficacy. Research strives to identify novel biomarkers for PD diagnosis, prognosis, and therapeutic follow-up. One of the most promising sources of biomarkers is represented by extracellular vesicles (EVs), a heterogeneous population of nanoparticles, released by all cells in the microenvironment. Brain-derived EVs are able to cross the blood-brain barrier, protecting their payload from enzymatic degradation, and are easily recovered from biofluids. Interestingly, EV content is strongly influenced by the specific pathophysiological status of the donor cell. In this manuscript, the role of EVs as source of novel PD biomarkers is discussed, providing all recent findings concerning relevant proteins and miRNAs carried by PD patient-derived EVs, from several biological specimens. Moreover, the contribution of mitochondria-derived EVs will be dissected. Finally, the promising possibility to use EVs as source of markers to monitor PD therapy efficacy will be also examined. In the future, larger cohort studies will help to validate these EV-associated candidates, that might be effectively used as non-invasive and robust source of biomarkers for PD.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "34715309",
+  "title": "Effects of miRNAs in exosomes derived from α-synuclein overexpressing SH-SY5Y cells on autophagy and inflammation of microglia.",
+  "journal": "Cell Signal",
+  "year": "2022",
+  "score": 6.3,
+  "abstract": "Our previous study has revealed that GFP-&#x3b1;-synuclein overexpressing SH-SY5Y cells-derived exosomes (GFP-SNCA Exo) decrease autophagy in microglia via their load of miRNAs. However, it is unclear whether GFP-SNCA Exo can affect microglial inflammation via modulation of autophagy. In order to investigate the effects of miRNAs carried by GFP-SNCA Exo on autophagy and inflammation of microglia. SH-SY5Y cells were transfected with lentivirus expressing &#x3b1;-synuclein and then their exosomes were collected. Western blot and laser confocal images showed that &#x3b1;-synuclein transferred between SH-SY5Y cells and microglia through exosomes. Differentially expressed miRNAs between GFP-SNCA Exo and the vector exosomes were detected by microarray analysis. After bioinformatics analysis of the differentially expressed miRNAs, we found that their target genes were enriched in the MAPK and autophagy-associated signaling pathway. The expression of P62, p-JNK/JNK, and p-ERK/ERK and the release of IL-6 significantly increased whereas LC3 II/I decreased in microglia exposed to GFP-SNCA Exo for 48&#xa0;h when compared to the control group. But rapamycin could reverse the increasing expression of p-JNK/JNK, p-ERK/ERK and the release of IL-6 induced by GFP-SNCA Exo. Dual immunofluorescence staining for LC3B and LAMP1 showed that the fluorescence density of LC3B decreased and the fluorescence of LC3B and LAMP1 were not co-located in microglia after 48&#xa0;h co-culture with GFP-SNCA Exo compared with the control group, which indicated that these exosomes decreased autophagy and impaired the autophagy flux in recipient microglia. Taken together, our results indicate that GFP-SNCA Exo activate the MAPK signaling pathway and inflammation by decreasing autophagy in microglia.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "40237381",
+  "title": "Whispers in the Brain: Extracellular Vesicles in Neuropathology and the Diagnostic Alchemy of Neurological Diseases.",
+  "journal": "Eur J Neurosci",
+  "year": "2025",
+  "score": 6.3,
+  "abstract": "Extracellular vesicles (EVs) have emerged as pivotal mediators in neurological diseases, showcasing multifaceted potential roles ranging from pathogenesis to diagnosis. These nano-sized membranous structures, released by various cell types including neurons, astrocytes, and microglia, encapsulate a diverse cargo of proteins, lipids, RNA species, and even DNA fragments. In neuropathology, EVs contribute significantly to intercellular communication within the central nervous system (CNS), influencing physiological or pathological cascades. Through the transfer of bioactive molecules, EVs modulate neuroinflammation, neuronal survival, synaptic plasticity, and the propagation of protein aggregates characteristic of neurodegenerative disorders. Moreover, their presence in biofluids such as cerebrospinal fluid (CSF), blood, and urine reflects the pathophysiological state of the CNS, offering a window into the diagnosis, monitoring and treatment of neurological diseases. Recent advancements in EV isolation techniques, coupled with high-throughput omics technologies, have facilitated the profiling of EV cargo, enabling the identification of disease-specific biomarkers with high sensitivity and specificity. This review explores the intricate roles of EVs in neuropathology, highlighting their involvement in Alzheimer's disease, Parkinson's disease, multiple sclerosis, and other neurological disorders. Furthermore, it delves into the diagnostic potential of EVs, discussing current challenges and prospects in harnessing EV-derived biomarkers for precision medicine in neurology. Ultimately, understanding the biology of EVs in neurological contexts promises transformative insights into disease mechanisms and therapeutic strategies, paving the way for innovative diagnostic tools and targeted interventions in clinical practice.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "41399181",
+  "title": "Engineering exosomes for Alzheimer's disease: Multi-target therapeutic strategies from pathogenesis to clinical translation.",
+  "journal": "Clin Transl Med",
+  "year": "2025",
+  "score": 6.3,
+  "abstract": "The complex pathogenesis of Alzheimer's disease (AD), combined with the presence of the blood&#x2012;brain barrier (BBB), severely limits the effectiveness of conventional therapeutic approaches. Engineered exosomes-nanoscale extracellular vesicles of natural origin-have emerged as a promising platform for innovative AD therapy due to their excellent biocompatibility, low immunogenicity and intrinsic ability to cross the BBB. This review provides a systematic overview of the synthetic and structural biological characteristics of exosomes, with a focus on their functionalisation through physical, chemical and genetic modifications. These approaches enable the targeted loading of therapeutic cargo and the conjugation of brain-targeting peptides, thereby facilitating precise delivery to specific brain regions and offering a multi-target therapeutic strategy for AD. We further examine the potential of engineered exosomes in modulating core AD pathological pathways, including amyloid-beta deposition, tau hyperphosphorylation, neuroinflammation and synaptic dysfunction, and highlight their utility as an integrated delivery system for the co-delivery of multiple therapeutic agents to achieve synergistic therapeutic effects. Finally, key challenges in clinical translation are addressed, such as scalable production, standardised drug loading protocols and comprehensive assessment of safety and immunogenicity. Unlike previous reviews that primarily focus on general engineering techniques, this article emphasises a rational design strategy tailored for multi-target synergistic therapy and presents a comprehensive roadmap from basic research to clinical application, thereby providing both theoretical insights and practical guidance for the development of next-generation AD treatments. KEY POINTS: A multidimensional approach combining physical, chemical, and genetic modifications equips exosomes with brain-targeted peptides, enhancing their capability for precise brain delivery in Alzheimer's disease (AD) Engineered exosomes are designed to cross the blood-brain barrier and provide stimuli-responsive release of therapeutic agents, enabling simultaneous clearance of amyloid-beta plaques and neurofibrillary tangles, and inhibition of neuroinflammation. The transition from preclinical success to early-phase human trials is underway, with intranasal administration emerging as a promising, non-invasive method for brain drug delivery. A well-defined plan for clinical translation includes scalable Good Manufacturing Practice (GMP) production, rigorous safety assessments, and biomarker-guided clinical trial design to facilitate clinical application.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "42878928",
+  "title": "Exploring the potential of resveratrol-enriched cord mesenchymal stem cell derived exosomes in an in vitro Parkinson's model.",
+  "journal": "Metab Brain Dis",
+  "year": "2026",
+  "score": 6.3,
+  "abstract": "Parkinson's disease (PD) is characterized by the progressive loss of dopaminergic neurons in the substantia nigra and the pathological aggregation of &#x3b1;-synuclein (&#x3b1;-syn) into Lewy bodies and it is known as the second most prevalent neurodegenerative disorder. The pathogenesis of PD involves mitochondrial dysfunction, oxidative stress, impaired protein degradation, and neuroinflammation. Current therapeutic strategies are largely symptomatic and remain limited in their ability to halt disease progression. Resveratrol (Res) has been shown to mitigate oxidative stress, preserve mitochondrial integrity, and reduce &#x3b1;-syn aggregation in PD models due to its antioxidant and neuroprotective properties. Despite its promising therapeutic potential, its poor bioavailability and rapid metabolism hinder the achievement of the desired therapeutic effects, which calls for advanced drug delivery systems. Human umbilical cord-derived mesenchymal stem cell (hUC-MSC) exosomes (Exos) are nanoscale extracellular vesicles with intrinsic neuroprotective, anti-inflammatory, and regenerative properties. They represent a promising carrier system owing to biocompatibility and the ability to cross the blood-brain barrier. Since the isolation technique is a critical parameter affecting both Exos yield and therapeutic efficacy, the study initially focused on optimizing the isolation process through a comparative investigation of ultracentrifugation and commercial isolation kits. Exos obtained with the highest yield and optimal characteristics, were subsequently subjected to Res loading through the probe sonication method. After the physicochemical characterization of Res-loaded exosomes (Exo-Res), their therapeutic potential was evaluated in an in vitro PD model established by rotenone-induced neurotoxicity in SH-SY5Y cells. Cell viability, oxidative stress, mitochondrial function, and whole protein aggregation were comprehensively assessed. Exo-Res isolated with Kit-1 showed a smaller particle size (94.0 nm) with high homogeneity (PDI&#x2009;<&#x2009;0.3), high yield (3.9 &#xd7; 1011 particles/mL), and good entrapment efficiency (58.3%). It released Res in a sustained manner over 4 h. Our findings confirmed that Exo-Res significantly reduced whole protein aggregation mitigated oxidative stress, enhanced neuronal survival, and preserved mitochondrial function more effectively than either free Res or unloaded Exos. These results show that Exo-Res is a promising biocompatible nanocarrier-based therapeutic strategy for PD and possibly other neurodegenerative disorders, overcoming the key challenge of Res bioavailability while benefiting from the biocompatibility and therapeutic performance of exosomes.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "43000917",
+  "title": "Exosome-associated cargo is linked to familial Alzheimer's disease-associated phenotypes in vitro.",
+  "journal": "Dis Model Mech",
+  "year": "2026",
+  "score": 6.3,
+  "abstract": "The propagation of pathological proteins such as tau and amyloid-beta (A&#x3b2;) in Alzheimer's disease (AD) is poorly understood. Here, we developed a human-relevant in vitro conditioned medium (CM)-based model using human neural progenitor ReN cells carrying familial AD (FAD) mutations in amyloid precursor protein (APP Swedish/London) and presenilin 1 (PSEN1 &#x394;E9). Healthy ReN-derived neurons and astrocytes treated with FAD-CM for 9&#xa0;weeks exhibited AD features, including cellular toxicity, neuroglial alterations and mitochondrial dysfunction. Exogenous A&#x3b2;42 further induced neuroglial and mitochondrial damage. Exosomes released by FAD cells and, to a lesser extent, by CM-treated healthy cells showed elevated A&#x3b2;42/A&#x3b2;40 ratios. Proteomic analysis also revealed that exosomes from FAD cells carried a distinct content, including over-representation of proteins linked to inflammation, extracellular matrix remodelling, synaptic dysfunction and A&#x3b2; processing, as well as calmodulin-like protein 3. Moreover, exosomes were actively internalized by healthy cells through an actin-dependent mechanism. In summary, these findings support a model based on FAD-associated APP/PSEN1 mutations in which exosome-associated cargo alongside soluble and non-vesicular factors contribute to the transfer of AD-associated cellular phenotypes.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "25092884",
+  "title": "The small GTPase Rab11 co-localizes with α-synuclein in intracellular inclusions and modulates its aggregation, secretion and toxicity.",
+  "journal": "Hum Mol Genet",
+  "year": "2014",
+  "score": 6.2,
+  "abstract": "Alpha-synuclein (aSyn) misfolding and aggregation are pathological features common to several neurodegenerative diseases, including Parkinson's disease (PD). Mounting evidence suggests that aSyn can be secreted and transferred from cell to cell, participating in the propagation and spreading of pathological events. Rab11, a small GTPase, is an important regulator in both endocytic and secretory pathways. Here, we show that Rab11 is involved in regulating aSyn secretion. Rab11 knockdown or overexpression of either Rab11a wild-type (Rab11a WT) or Rab11a GDP-bound mutant (Rab11a S25N) increased secretion of aSyn. Furthermore, we demonstrate that Rab11 interacts with aSyn and is present in intracellular inclusions together with aSyn. Moreover, Rab11 reduces aSyn aggregation and toxicity. Our results suggest that Rab11 is involved in modulating the processes of aSyn secretion and aggregation, both of which are important mechanisms in the progression of aSyn pathology in PD and other synucleinopathies.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "37586941",
+  "title": "Emerging autophagic endo-lysosomal targets in the management of Parkinson's disease.",
+  "journal": "Rev Neurol (Paris)",
+  "year": "2024",
+  "score": 6.2,
+  "abstract": "Synucleopathies, specifically Parkinson's disease, are still incurable and available therapeutic options are scarce and symptomatic. The autophagy-lysosomal-endosomal system is an indigenous mechanism to manage the proteome. Excess/misfolded protein accumulation activates this system, which degrades the undesired proteins via lysosomes. Cells also eliminate these proteins by releasing them into the extracellular space via exosomes. However, the sutophagy-lysosomal-endosomal system becomes unfunctional in Parkinson's disease and there is accumulation and spread of pathogenic alpha-synuclein. Neuronal degeneration results Owing to pathogenic alpha-synuclein. Thus, the autophagy-lysosomal-endosomal system could be a promising target for neuroprotection. In the present review, we discuss the autophagy-lysosomal-endosomal system as an emerging target for the management of Parkinson's disease. Modulation of these targets associated with the autophagy-lysosomal-endosomal system can aid in clearing pathogenic alpha-synuclein and prevent the degeneration of neurons.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "25741766",
+  "title": "Extracellular vesicles in Alzheimer's disease: friends or foes? Focus on aβ-vesicle interaction.",
+  "journal": "Int J Mol Sci",
+  "year": "2015",
+  "score": 6.0,
+  "abstract": "The intercellular transfer of amyloid-&#x3b2; (A&#x3b2;) and tau proteins has received increasing attention in Alzheimer's disease (AD). Among other transfer modes, A&#x3b2; and tau dissemination has been suggested to occur through release of Extracellular Vesicles (EVs), which may facilitate delivery of pathogenic proteins over large distances. Recent evidence indicates that EVs carry on their surface, specific molecules which bind to extracellular A&#x3b2;, opening the possibility that EVs may also influence A&#x3b2; assembly and synaptotoxicity. In this review we focus on studies which investigated the impact of EVs in A&#x3b2;-mediated neurodegeneration and showed either detrimental or protective role for EVs in the pathology.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "28882786",
+  "title": "Exosomal biomarkers in Down syndrome and Alzheimer's disease.",
+  "journal": "Free Radic Biol Med",
+  "year": "2018",
+  "score": 6.0,
+  "abstract": "Every person with Down syndrome (DS) has the characteristic features of Alzheimer's disease (AD) neuropathology in their brain by the age of forty, and most go on to develop AD dementia. Since people with DS show highly variable levels of baseline function, it is often difficult to identify early signs of dementia in this population. The discovery of blood biomarkers predictive of dementia onset and/or progression in DS is critical for developing effective clinical diagnostics. Our recent studies show that neuron-derived exosomes, which are small extracellular vesicles secreted by most cells in the body, contain elevated levels of amyloid-beta peptides and phosphorylated-Tau that could indicate a preclinical AD phase in people with DS starting in childhood. We also found that the relative levels of these biomarkers were altered following dementia onset. Exosome release and signaling are dependent on cellular redox homeostasis as well as on inflammatory processes, and exosomes may be involved in the immune response, suggesting a dual role as both triggers of inflammation in the brain and propagators of inflammatory signals between brain regions. Based on recently reported connections between inflammatory processes and exosome release, the elevated neuroinflammatory state observed in people with DS may affect exosomal AD biomarkers. Herein, we discuss findings from studies of people with DS, people with DS and AD (DS-AD), and mouse models of DS showing new connections between neuroinflammatory pathways, oxidative stress, exosomes, and exosome-mediated signaling, which may inform future AD diagnostics, preventions, and treatments in the DS population as well as in the general population.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "31318699",
+  "title": "Exosome-encapsulated microRNAs as promising biomarkers for Alzheimer's disease.",
+  "journal": "Rev Neurosci",
+  "year": "2019",
+  "score": 6.0,
+  "abstract": "Alzheimer's disease (AD) is a chronic neurodegenerative disease that locks into long clinical latency and low curative ratio. Therefore, early diagnosis before the clinical phase is quite essential and may be effective for therapeutic prevention. Peripheral blood or cerebrospinal fluid biomarkers symbolizing functional neuronal impairment are gradually applied to diagnose AD in research studies. Exosomes have generated immense interest in the diagnosis field of neurodegenerative disorders after confirmation of their roles as mediators, delivering important proteins and microRNAs (miRNAs) in intercellular communication. Compelling research results reveal that miRNAs released from exosomes modulate expression and function of amyloid precursor proteins and tau proteins. These findings open up possibility that dysfunctional exosomal miRNAs may influence AD progression. In this review, we summarized the existing knowledge of exosomal miRNAs and their involvement in AD, emphasizing their potential to serve as diagnostic biomarkers during the preclinical phase of AD.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "35142665",
+  "title": "Role of exosomes in the pathogenesis of inflammation in Parkinson's disease.",
+  "journal": "Neural Regen Res",
+  "year": "2022",
+  "score": 6.0,
+  "abstract": "Inflammatory responses, including glial cell activation and peripheral immune cell infiltration, are involved in the pathogenesis of Parkinson's disease (PD). These inflammatory responses appear to be closely related to the release of extracellular vesicles, such as exosomes. However, the relationships among different forms of glial cell activation, synuclein dysregulation, mitochondrial dysfunction, and exosomes are complicated. This review discusses the multiple roles played by exosomes in PD-associated inflammation and concludes that exosomes can transport toxic &#x3b1;-synuclein oligomers to immature neurons and into the extracellular environment, inducing the oligomerization of &#x3b1;-synuclein in normal neurons. Misfolded &#x3b1;-synuclein causes microglia and astrocytes to activate and secrete exosomes. Glial cell-derived exosomes participate in communications between glial cells and neurons, triggering anti-stress and anti-inflammatory responses, in addition to axon growth. The production and release of mitochondrial vesicles and exosomes establish a new mechanism for linking mitochondrial dysfunction to systemic inflammation associated with PD. Given the relevance of exosomes as mediators of neuron-glia communication in neuroinflammation and neuropathogenesis, new targeted treatment strategies are currently being developed that use these types of extracellular vesicles as drug carriers. Exosome-mediated inflammation may be a promising target for intervention in PD patients.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "36121261",
+  "title": "Detection and Quantification of Tunneling Nanotubes Using 3D Volume View Images.",
+  "journal": "J Vis Exp",
+  "year": "2022",
+  "score": 6.0,
+  "abstract": "Recent discoveries have revealed that cells perform direct, long-range, intercellular transfer via nano-scale, actin-membrane conduits, namely \"tunneling nanotubes\" (TNTs). TNTs are defined as open-ended, lipid bilayer-encircled membrane extensions that mediate continuity between neighboring cells of diameters ranging between 50 nm and 1 &#xb5;m. TNTs were demonstrated initially in neuronal cells, but successive studies have revealed the existence of TNTs in several cell types and diseases, such as neurodegenerative diseases, viral infections, and cancer. Several studies have referred to close-ended, electrically coupled membrane nanostructures between neighboring cells as TNTs or TNT-like structures. The elucidation of ultrastructure in terms of membrane continuity at the endpoint is technically challenging. In addition, studies on cell-cell communication are challenging in terms of the characterization of TNTs using conventional methods due to the lack of specific markers. TNTs are primarily defined as F-actin-based, open-ended membrane protrusions. However, one major limitation is that F-actin is present in all types of protrusions, making it challenging to differentiate TNTs from other protrusions. One of the notable characteristics of F-actin-based TNTs is that these structures hover between two cells without touching the substratum. Therefore, distinct F-actin-stained TNTs can conveniently be distinguished from other protrusions such as filopodia and neurites based on their hovering between cells. We have recently shown that the internalization of oligomeric amyloid-&#x3b2;1-42 (oA&#x3b2;) via actin-dependent endocytosis stimulates activated p21-activated kinase-1 (PAK1), which mediates the formation of F-actin-containing TNTs coexpressed with phospho-PAK1 between SH-SY5Y neuronal cells. This protocol outlines a 3D volume analysis method to identify and characterize TNTs from the captured z-stack images of F-actin- and phospho-PAK1-immunostained membrane protrusions in oA&#x3b2;-treated neuronal cells. Further, TNTs are distinguished from developing neurites and neuronal outgrowths based on F-actin- and &#x3b2;-III tubulin-immunostained membrane conduits.",
+  "source_queries": [
+   "tunneling nanotube amyloid fibril"
+  ]
+ }
+]

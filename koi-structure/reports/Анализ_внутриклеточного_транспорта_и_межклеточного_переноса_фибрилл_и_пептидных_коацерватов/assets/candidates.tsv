@@ -1,0 +1,452 @@
+idx	pmid	year	journal	title	process_kw
+1	40313118	2026	Neural Regen Res	Brain-derived extracellular vesicles: A promising avenue for Parkinson's disease pathogenesis, diagnosis, and treatment.	autophag,extracellular vesicle,lysosom,release,released
+2	40684900	2026	Clin Chim Acta	MicroRNA-155 in neurodegeneration.	clearance,exosomal,exosome,recipient cell,release
+3	41381239	2026	J Nucl Med	Radionuclide Selection Influences Imaging Outcomes in Immuno-PET with a Brain-Penetrating Anti-Amyloid-β Antibody.	transcytosis
+4	41391511	2026	Ageing Res Rev	Transforming anti-Alzheimer's therapy by targeting endogenous receptorrial system through ligand-conjugated nanoformulations.	transcytosis
+5	41451635	2026	ACS Nano	Redox-Responsive Peptide Coacervates for Enhanced mRNA Delivery and Intracellular Release.	coacervate,endosom,release,trafficking
+6	41453580	2026	Biochim Biophys Acta Mol Basis Dis	Repair of amyloid-β-induced plasma membrane damage via coordinated P21-activated kinase activation and Rab3a-directed vesicle fusion.	exocytosis,lysosom
+7	41568664	2026	Artif Cells Nanomed Biotechnol	Engineering nanobodies for drug delivery systems in Alzheimer's disease.	transcytosis
+8	41603025	2026	Zool Res	Nanomaterial strategies for mitigating protein misfolding and neuroinflammation in neurodegenerative diseases.	autophag,clearance,transcytosis
+9	41616891	2026	Acta Biomater	Sulfatase-responsive phase-separating peptide coacervates target stress granules to reverse sorafenib resistance in hepatocellular carcinoma.	coacervate,lysosom
+10	41629306	2026	Nat Commun	Delivery of peptide coacervates to form stable interaction hubs in cells.	coacervate
+11	41686177	2026	Autophagy	Expression of IMD-CBM peptide induces the autophagic degradation of CAV1 (caveolin 1) to inhibit LDL transcytosis and retard diabetic atherosclerosis.	autophag,degradation,transcytosis
+12	41710481	2026	3 Biotech	Hydroxyapatite nanoparticles as a vehicle for drug delivery approach in Alzheimer's disease.	clearance,release,transcytosis
+13	41713294	2026	Colloids Surf B Biointerfaces	Apolipoprotein E-enriched protein corona enhances the blood-brain barrier transport of β-sheet-breaker peptide-functionalized gold nanoparticles.	clearance,trafficking,transcytosis
+14	41730374	2026	Int J Pharm	Overcoming the blood-brain barrier: the role of functionalized carbon dots in treating central nervous system diseases.	exosome,transcytosis
+15	41738074	2026	Adv Sci (Weinh)	Coacervate-Mediated Lysosome-Targeting Antibody Delivery for Protein Degradation.	coacervate,degradation,lysosom,phase separat
+16	41750139	2026	Brain Sci	Tunneling Nanotubes in Astrocyte-Neuron Crosstalk: From Intercellular Communication and Pathological Spread to Mechanobiological and Bio-Inspired Approaches.	spread,spread to,transfer to,tunneling nanotube
+17	41762606	2026	Pathol Res Pract	Antibody-based nanoparticles in Alzheimer's disease: Innovations in diagnosis and therapy.	clearance,transcytosis
+18	41785850	2026	Cell	Efficient amyloid-β degradation in Alzheimer's disease using SPYTACs.	clearance,degradation,lysosom,transcytosis
+19	41813344	2026	Anal Chim Acta	Extracellular vesicles released in vitro from a Parkinson's disease-like model: a combined biochemical and spectroscopic approach as proof of concept for the di	extracellular vesicle,release,released
+20	41858793	2026	Front Aging Neurosci	Emerging pathological mechanisms of Alzheimer's disease pathogenesis: from neuroimmune interactions to intercellular communication.	clearance,exosome,extracellular vesicle,propagation,release
+21	41863079	2026	Drug Deliv	Overcoming the blood‒brain barrier: nanomedicine strategies for targeted delivery and multimodal therapy in Alzheimer's disease.	exosome,release
+22	41886264	2026	Org Biomol Chem	Facile synthesis of redox-responsive peptide coacervates for cytosolic protein delivery.	coacervate,release
+23	41941974	2026	Acta Biomater	Intelligent delivery of autophagy-targeting chimeric peptides by engineered exosomes for the degradation of α-synuclein.	autophag,degradation,endosom,exosome,lysosom
+24	41959215	2026	bioRxiv	Endocytosis at the mouse blood brain barrier is elevated during sleep.	clearance,transcytosis
+25	41980328	2026	Tissue Cell	Blood-brain barrier modulation for targeted central nervous system drug delivery in neurodegenerative and demyelinating disorders.	transcytosis
+26	41997082	2026	Biomed Pharmacother	Translational advances of exosomes in neurodegeneration towards precision healthcare: From biomarkers to therapeutic frontiers.	exosomal,exosome,extracellular vesicle,propagation,release
+27	42105291	2026	Expert Opin Ther Targets	Targeting the NLRP3 inflammasome with antibody-based therapeutics for chronic neurodegenerative diseases.	transcytosis
+28	42108387	2026	J Gene Med	Rational Design and Optimisation of CRISPR-Cas9 Delivery Systems for Targeted Genomic Transformation.	endosom,transcytosis
+29	42126794	2026	Adv Sci (Weinh)	Oligopeptides/DNA Coacervate Droplets as Macromolecular Delivery Microcarriers.	coacervate,phase separat,release
+30	42143322	2026	Fluids Barriers CNS	Transport pathways across the blood-brain barrier for waste clearance and drug delivery.	clearance,degradation,internalization,secretion,transcytosis
+31	42148889	2026	Adv Biol (Weinh)	From Spider Webs to Brains: Can the Bri2 BRICHOS Molecular Chaperone Domain Transport Biological Drugs Into the Central Nervous System?	transcytose,transcytosis
+32	42200815	2026	Pathophysiology	Astrocytoma-Specific Prognostic Associations of Amyloid-Related Biological Processes.	clearance,transcytosis
+33	42227470	2026	Curr Alzheimer Res	Immunotherapeutic Advances in Alzheimer's Disease: The Convergence of Vaccinology and Nanoscience.	exosome,release
+34	42288302	2026	Acta Biomater	Peptide-amphiphile complex coacervates for high-capacity genetic material delivery under physiological conditions.	coacervate,endosom,phase separat,release
+35	42309126	2026	Prog Biomed Eng (Bristol)	Novel aptamers targeting heparan sulfate for delivery of RNA therapeutics in Alzheimer's disease.	transcytosis
+36	42413217	2026	Ageing Res Rev	Restoring the balance: Resistance exercise-induced insulin-like growth factor-1 restores PI3K/Akt and MAPK/ERK cross-talk to ameliorate Alzheimer's disease.	clearance,secretion,transcytosis
+37	42433433	2026	Front Hum Neurosci	Nanotubular networks in the aging brain: from neuroprotection to neurodegeneration.	clearance,spread,tunneling nanotube
+38	42434808	2026	Nanomedicine (Lond)	Brain targeting and trafficking of extracellular vesicles in central nervous system diseases: a therapeutic roadmap.	cellular fate,degradation,endosom,extracellular vesicle,intracellular fate
+39	42453520	2026	Tzu Chi Med J	Tracking pericyte dysfunction in Alzheimer's disease: The emerging role of cerebrospinal fluid platelet-derived growth factor receptor-β.	clearance,transcytosis
+40	42518684	2026	Int J Nanomedicine	Nanoparticles Navigating the Blood-Brain Barrier for Neurodegenerative Therapy.	clearance,transcytosis
+41	42573852	2026	Mol Neurobiol	Towards Structural Restoration: Epigenetic Reprogramming and Direct Astrocyte-to-Neuron Lineage Conversion as Next-Generation Regenerative Neurotherapeutics.	transcytosis
+42	42578565	2026	Curr Opin Lipidol	HDL-associated proteins affecting CVD and systemic inflammation.	autophag,clearance,endosom,lysosom,transcytosis
+43	42629126	2026	Adv Immunol	Glial control of extracellular α-synuclein propagation in LRRK2 Parkinson's disease.	autophag,clearance,degradation,exosomal,extracellular vesicle
+44	42629127	2026	Adv Immunol	Microglial advances in Parkinson's disease.	autophag,exosomal,lysosom,propagation,release
+45	42665535	2026	MAbs	Efficient brain delivery and sustained retention of antibodies via dual targeting of blood-brain barrier and intra-brain proteins.	clearance,transcytosis
+46	42680013	2026	J Control Release	Targeting the vascular interface: beyond crossing the blood-brain barrier.	clearance,degradation,lysosom,trafficking,transcytosis
+47	42687065	2026	Drug Deliv Transl Res	αB-crystallin elastin-like polypeptides for sustained ocular drug delivery.	clearance,coacervate,trafficking
+48	42840663	2026	JMA J	The Amyloid State of Mutant p53 in Cancer.	degradation,extracellular vesicle,propagation,spread
+49	42937842	2026	J Am Chem Soc	Blood-Brain Barrier-Permeable Macrocyclic Chimeras (BmTACs) for Targeted Protein Degradation in the Aging Brain.	degradation,transcytosis
+50	42948702	2026	Acta Pharm Sin B	Lysosomal membrane damage repair and acidification impairment restoration triggered by smart lipid nanoparticles for Alzheimer's disease treatment.	internalization,lysosom,release,transcytosis
+51	42975275	2026	ACS Nano	Peptide Coacervates with Cathepsin B-Triggered Intracellular Cargo Release.	coacervate,lysosom,phase separat,release
+52	42999587	2026	Int J Nanomedicine	Pomegranate Seed Oil Biologically Engineered Lactobacillus Extracellular Vesicles with Enhanced Yield and Brain Delivery via ApoE-Enriched Protein Corona.	extracellular vesicle,transcytosis
+53	43000917	2026	Dis Model Mech	Exosome-associated cargo is linked to familial Alzheimer's disease-associated phenotypes in vitro.	exosome,propagation,release,released
+54	43045655	2026	Neural Regen Res	Pathogenic protein transmission in induced pluripotent stem cell-derived neural models: From cells to organoids.	cell-to-cell spread,extracellular vesicle,propagation,spread,tunneling nanotube
+55	43059754	2026	bioRxiv	SilencioMA: A single compound that targets both MAPT and APP as a potential disease modifying therapeutic for Alzheimer's Disease.	transcytosis
+56	43111475	2026	J Neurovirol	Neurotropic HSV-1 infection-derived Trojan exosomes in Alzheimer's disease: Emerging links between Extracellular vesicles and Neurodegeneration.	autophag,exosome,extracellular vesicle,release
+57	43115059	2026	J Control Release	Angiopep-2-guided brain delivery of paclitaxel mitigates Alzheimer's-related pathology and cognitive decline in 3xTg-AD mice.	lysosom,transcytosis
+58	43124899	2026	ACS Chem Neurosci	Pharmacological Targeting of Intercellular Mitochondrial Transfer: Emerging Therapeutics for Alzheimer's Disease.	extracellular vesicle,recipient cell,secretion,tunneling nanotube
+59	43136270	2026	Alzheimers Dement	Abstract Supplement: Basic Science and Pathogenesis.	transcytosis
+60	43136359	2026	Alzheimers Dement	Abstract Supplement: Basic Science and Pathogenesis.	transcytosis
+61	43136364	2026	Alzheimers Dement	Abstract Supplement: Basic Science and Pathogenesis.	internalization,transcytosis
+62	43136868	2026	Alzheimers Dement	Abstract Supplement: Basic Science and Pathogenesis.	tunneling nanotube
+63	43137411	2026	Alzheimers Dement	Abstract Supplement: Basic Science and Pathogenesis.	clearance,degradation,release,transcytosis
+64	39591759	2025	Nucl Med Biol	New prospects for (89)Zr-immuno-PET in brain applications - Alpha-synucleinopathies.	transcytosis
+65	39605467	2025	bioRxiv	Aquaporin-4 and Caveolin-1 as Mediators of Fibrinogen-Driven Cerebrovascular Pathology in Cerebral Amyloid Angiopathy.	clearance,transcytosis
+66	39632981	2025	EMBO J	How J-chain ensures the assembly of immunoglobulin IgM pentamers.	secretion,transcytosis
+67	39794126	2025	J Neurosci	Alpha-Synuclein Inhibits the Secretion of Extracellular Vesicles through Disruptions in YKT6 Lipidation.	exosome,extracellular vesicle,release,secretion
+68	39830834	2025	J Extracell Biol	Brain penetration of peripheral extracellular vesicles from Alzheimer's patients and induction of microglia activation.	extracellular vesicle,internalization,propagation,release,released
+69	39832748	2025	J Control Release	Phase-separating Pt(IV)-graft-glycopeptides sequentially sensing pH and redox for deep tumor penetration and targeting chemotherapy.	coacervate,phase separat,release
+70	39930497	2025	J Nanobiotechnology	Drug delivery strategies with lipid-based nanoparticles for Alzheimer's disease treatment.	clearance,exosome,transcytosis
+71	39954940	2025	Life Sci	Intercellular communication via exosomes: A new paradigm in the pathophysiology of neurodegenerative disorders.	exosome,release
+72	39998798	2025	Mol Neurobiol	Biology, Pathology, and Targeted Therapy of Exosomal Cargoes in Parkinson's Disease: Advances and Challenges.	exosomal,exosome,extracellular vesicle,spread
+73	40170024	2025	Fluids Barriers CNS	PepH3-modified nanocarriers for delivery of therapeutics across the blood-brain barrier.	degradation,lysosom,transcytosis
+74	40237381	2025	Eur J Neurosci	Whispers in the Brain: Extracellular Vesicles in Neuropathology and the Diagnostic Alchemy of Neurological Diseases.	extracellular vesicle,propagation,release,released
+75	40254594	2025	Stem Cell Res Ther	Neural-induced human adipose tissue-derived stem cell secretome exerts neuroprotection against rotenone-induced Parkinson's disease in rats.	autophag,degradation,exosome,release
+76	40304302	2025	Mol Pharm	Engineered Peptide Coacervates Enable Efficient Intracellular Delivery of the MYC Inhibitor omoMYC.	coacervate
+77	40362276	2025	Int J Mol Sci	Endocytic Pathways Unveil the Role of Syndecans in the Seeding and Spreading of Pathological Protein Aggregates: Insights into Neurodegenerative Disorders.	internalization,propagation,spread
+78	40401326	2025	Small	Biomimetic Coacervates Protocells for Dual Delivery Pathways and Apoptosis/Pyroptosis Based Drug-Free Therapeutics.	coacervate,phase separat
+79	40405265	2025	Alzheimers Res Ther	Novel fully human high-affinity anti-TREM2 antibody shows efficacy in clinically relevant Alzheimer´s mouse model.	transcytosis
+80	40425446	2025	J Prev Alzheimers Dis	Bispecific brain-penetrant antibodies for treatment of Alzheimer's disease.	transcytosis
+81	40434494	2025	Eur J Nucl Med Mol Imaging	PET imaging of TREM2 in amyloid-beta induced neuroinflammation.	transcytosis
+82	40474028	2025	Inflammopharmacology	Bioactive compound nanoparticles for Alzheimer's disease.	transcytosis
+83	40482590	2025	Biochem Biophys Res Commun	Potential Therapy for Alzheimer's Disease: Modulating Tunneling Nanotube Dynamics Restores Mitochondrial Transport and Ameliorates Aβ-induced Toxicity.	propagation,tunneling nanotube
+84	40483387	2025	Mol Neurobiol	The Central Role of Actin in Creutzfeldt-Jakob Disease: Unlocking Therapeutic Pathways.	cell-to-cell transfer,spread,tunneling nanotube
+85	40542728	2025	ACS Appl Bio Mater	Lactoferrin-Anchored Carboxymethyl Pullulan-MgO Nanocomposites for Targeted Delivery of Trans-Ferulic Acid: Physicochemical Characterization, In vitro and Ex vi	internalization,transcytosis
+86	40546798	2025	Int J Nanomedicine	Potential Applications of Natural Components of Traditional Chinese Medicine Delivery via Nanoparticle Drug Delivery Systems in the Treatment of Alzheimer's Dis	release,transcytosis
+87	40587246	2025	ACS Nano	Polyethylene-Glycol-Conjugated Peptide Coacervates with Tunable Size for Intracellular mRNA Delivery.	coacervate,phase separat
+88	40623183	2025	Proc Natl Acad Sci U S A	Autophagic stress activates distinct compensatory secretory pathways in neurons.	autophag,clearance,degradation,exosomal,exosome
+89	40642324	2025	APL Bioeng	Peptide coacervates as intracellular delivery vehicles for synergistic cancer photothermal- and chemo-therapies.	coacervate,release
+90	40654363	2025	Acta Pharm Sin B	Nose-to-brain delivery of targeted lipid nanoparticles as two-pronged β-amyloid nanoscavenger for Alzheimer's disease therapy.	autophag,clearance,degradation,transcytosis
+91	40669775	2025	Neurobiol Dis	Cell-to-cell transmission of IAPP aggregates in T2DM induces neuronal death by triggering oxidative stress and ferroptosis.	tunneling nanotube
+92	40810143	2025	ACS Pharmacol Transl Sci	Fluorine-18 ImmunoPET Imaging of Antibody Brain Kinetics and Amyloid-Beta Pathology.	clearance,transcytosis
+93	40816423	2025	Pharmacol Res	Exosome-mediated microglia-astrocyte interactions drive neuroinflammation in Parkinson's disease with Peli1 as a potential therapeutic target.	exosome,release,secretion
+94	40830501	2025	Alzheimers Res Ther	Endothelial delivery of simvastatin by LRP1-targeted nanoparticles ameliorates pathogenesis of alzheimer's disease in a mouse model.	clearance,propagation,transcytosis
+95	40842024	2025	Fluids Barriers CNS	High-affinity transferrin receptor binding improves brain delivery of bispecific antibodies at tracer dose.	transcytosis
+96	40849759	2025	Curr Aging Sci	Advances in Nanotechnology for Targeted Drug Delivery in Alzheimer's Disease.	clearance,exosome,release
+97	40921933	2025	EJNMMI Radiopharm Chem	Brain-penetrating peptide and antibody radioligands for proof-of-concept PET imaging of fibrin in Alzheimer's disease.	transcytosis
+98	41009574	2025	Int J Mol Sci	Chimeric Antigen Receptor Cell Therapy: Current Status and Its Potential in Aging and Alzheimer's Disease.	exosome,neighboring cells,release,spread
+99	41052971	2025	Signal Transduct Target Ther	Rapid amyloid-β clearance and cognitive recovery through multivalent modulation of blood-brain barrier transport.	clearance,trafficking,transcytosis
+100	41078024	2025	J Neurosci Res	Moderate Chronic Treadmill Exercise Slows Dopaminergic Neuron Loss in a Rat Model of Parkinson's Disease and Alters RNA Content of Circulating Plasma Exosomes.	degradation,exosomal,exosome,extracellular vesicle,release
+101	41131967	2025	Cent Nerv Syst Agents Med Chem	Liposomal Drug Delivery for Neurological Disorders: Advances and Challenges.	transcytosis
+102	41291718	2025	J Nanobiotechnology	Activated microglial exosomes enhance α-Synuclein internalization and accelerate neurodegeneration in lewy body dementia.	endosom,exosome,internalization
+103	41303497	2025	Int J Mol Sci	Intracellular Transport of Monomeric Peptides, (Poly)Peptide-Based Coacervates and Fibrils: Mechanisms and Prospects for Drug Delivery.	coacervate,internalization,intracellular transport,trafficking
+104	41310626	2025	Fluids Barriers CNS	Transferrin receptor-binding blood-brain barrier shuttle enhances brain delivery and plaque-clearing efficacy of a therapeutic anti-Aβ antibody.	transcytosis
+105	41311961	2025	JACS Au	Phase-Separated Coacervates of Low-Molecular-Weight Compounds for Cytosolic Delivery and Disease Treatment.	coacervate,phase separat
+106	41399181	2025	Clin Transl Med	Engineering exosomes for Alzheimer's disease: Multi-target therapeutic strategies from pathogenesis to clinical translation.	clearance,exosome,extracellular vesicle,release
+107	41449469	2025	Transl Neurodegener	Pretargeted brain PET imaging reveals amyloid-β pathology using a TCO-modified antibody and a fluorine-18-labeled tetrazine.	transcytosis
+108	41463559	2025	Biology (Basel)	The Impact of Neurotoxin Proteins Trafficked by Primary Cilia and Extracellular Vesicles in Neurodegenerative Diseases.	clearance,exosomal,exosome,extracellular vesicle,release
+109	37526295	2024	Brain	Aggregation and beyond: alpha-synuclein-based biomarkers in synucleinopathies.	exosome,extracellular vesicle,release,released
+110	37548944	2024	Aging Dis	Endogenous Alpha-Synuclein is Essential for the Transfer of Pathology by Exosome-Enriched Extracellular Vesicles, Following Inoculation with Preformed Fibrils i	exosomal,exosome,extracellular vesicle,secretion,spread
+111	37586941	2024	Rev Neurol (Paris)	Emerging autophagic endo-lysosomal targets in the management of Parkinson's disease.	autophag,endosom,exosome,lysosom,spread
+112	37985802	2024	Nat Neurosci	Author Correction: Central role for PICALM in amyloid-β blood-brain barrier transcytosis and clearance.	clearance,transcytosis
+113	38183627	2024	J Neurotrauma	Exposure to Low-Intensity Blast Increases Clearance of Brain Amyloid Beta.	clearance,transcytosis
+114	38466151	2024	FASEB J	Tunneling nanotubes and tumor microtubes-Emerging data on their roles in intercellular communication and pathophysiology: Summary of an International FASEB Cata	intercellular spread,spread,tunneling nanotube
+115	38500108	2024	J Transl Med	Modulation of hippocampal protein expression by a brain penetrant biologic TNF-α inhibitor in the 3xTg Alzheimer's disease mice.	transcytosis
+116	38564092	2024	Inflammopharmacology	Autophagy and exosomes; inter-connected maestros in Alzheimer's disease.	autophag,degradation,exosomal,exosome,lysosom
+117	38569030	2024	Sci Adv	The impact of hUC MSC-derived exosome-nanoliposome hybrids on α-synuclein fibrillation and neurotoxicity.	exosome,internalization
+118	38634473	2024	MAbs	Reducing neonatal Fc receptor binding enhances clearance and brain-to-blood ratio of TfR-delivered bispecific amyloid-β antibody.	clearance
+119	38702933	2024	CNS Neurosci Ther	Plasma exosomes impair microglial degradation of α-synuclein through V-ATPase subunit V1G1.	autophag,degradation,exosomal,exosome,lysosom
+120	38703341	2024	Mol Neurobiol	A Mutual Nexus Between Epilepsy and α-Synuclein: A Puzzle Pathway.	autophag,exosome,release,trafficking
+121	38750678	2024	Mol Cell Neurosci	Heparan sulfate proteoglycans: Mediators of cellular and molecular Alzheimer's disease pathogenic factors via tunnelling nanotubes?	clearance,propagation,recipient cell
+122	38905721	2024	Curr Opin Chem Biol	Finding ways into the cytosol: Peptide-mediated approaches for delivering proteins into cells.	coacervate,endosom
+123	38928395	2024	Int J Mol Sci	Engineered Antibodies to Improve Efficacy against Neurodegenerative Disorders.	exocytosis
+124	38977135	2024	J Control Release	Brain-targeted drug delivery by in vivo functionalized liposome with stable D-peptide ligand.	transcytosis
+125	39159863	2024	J Proteomics	Proteomics of plasma-derived extracellular vesicles reveals S100A8 as a novel biomarker for Alzheimer's disease: A preliminary study.	exosomal,extracellular vesicle,intercellular transfer,propagation
+126	39214144	2024	Adv Sci (Weinh)	Cellular Uptake of Phase-Separating Peptide Coacervates.	coacervate,internalization,phase separat
+127	39273347	2024	Int J Mol Sci	The Impact of High-Dose Fish Oil Supplementation on Mfsd2a, Aqp4, and Amyloid-β Expression in Retinal Blood Vessels of 5xFAD Alzheimer's Mouse Model.	transcytosis
+128	39409126	2024	Int J Mol Sci	Potential Mechanisms of Tunneling Nanotube Formation and Their Role in Pathology Spread in Alzheimer's Disease and Other Proteinopathies.	spread,tunneling nanotube
+129	39456840	2024	Int J Mol Sci	'Selected' Exosomes from Sera of Elderly Severe Obstructive Sleep Apnea Patients and Their Impact on Blood-Brain Barrier Function: A Preliminary Report.	exosome,release,released
+130	39572548	2024	Nat Commun	Phase-separating peptide coacervates with programmable material properties for universal intracellular delivery of macromolecules.	coacervate,release
+131	39594583	2024	Cells	The Yin and Yang of Microglia-Derived Extracellular Vesicles in CNS Injury and Diseases.	exosome,extracellular vesicle,propagation,secretion
+132	39596274	2024	Int J Mol Sci	Manganese Exposure Enhances the Release of Misfolded α-Synuclein via Exosomes by Impairing Endosomal Trafficking and Protein Degradation Mechanisms.	autophag,degradation,endosom,exosomal,exosome
+133	39596443	2024	Int J Mol Sci	Proposed Mechanisms of Cell Therapy for Alzheimer's Disease.	exosome,tunneling nanotube
+134	39644493	2024	Cell Rep	Microglia degrade Alzheimer's amyloid-beta deposits extracellularly via digestive exophagy.	exocytose,exocytosis,lysosom,release,spread
+135	39651133	2024	bioRxiv	Delivery of Peptide Coacervates to Form Stable Interaction Hubs in Cells.	coacervate
+136	35298632	2023	Brain	Reactive astrocytes promote proteostasis in Huntington's disease through the JAK2-STAT3 pathway.	clearance,degradation,exosomal,lysosom,release
+137	35450536	2023	CNS Neurol Disord Drug Targets	Recent Trends in Nano-Particulate Carriers for the Diagnosis and Treatment of Alzheimer's Disease.	transcytosis
+138	35641803	2023	Cell Tissue Bank	Curcumin-loaded human endometrial stem cells derived exosomes as an effective carrier to suppress alpha-synuclein aggregates in 6OHDA-induced Parkinson's diseas	degradation,exosome,release
+139	36305141	2023	Curr Pharm Biotechnol	Extravaganza of Nanobiotechnology in the Diagnosis and Treatment of Dementia Patients.	exosome,transcytosis
+140	36635496	2023	Nat Neurosci	A TREM2-activating antibody with a blood-brain barrier transport vehicle enhances microglial metabolism in Alzheimer's disease models.	transcytosis
+141	36707892	2023	Mol Neurodegener	Anti-malaria drug artesunate prevents development of amyloid-β pathology in mice by upregulating PICALM at the blood-brain barrier.	clearance,transcytosis
+142	36791922	2023	J Chem Neuroanat	TNFRSF10B is involved in motor dysfunction in Parkinson's disease by regulating exosomal α-synuclein secretion from microglia.	exosomal,exosome,release,secretion
+143	36935311	2023	Atherosclerosis	Serum amyloid A and interleukin -1β facilitate LDL transcytosis across endothelial cells and atherosclerosis via NF-κB/caveolin-1/cavin-1 pathway.	transcytosis
+144	37019623	2023	J Neurosci	Diminished Neuronal ESCRT-0 Function Exacerbates AMPA Receptor Derangement and Accelerates Prion-Induced Neurodegeneration.	clearance,degradation,endosom,exosome,lysosom
+145	37027309	2023	Adv Mater	Enzymatic Regulation of Protein-Protein Interactions in Artificial Cells.	coacervate,condensate
+146	37111315	2023	Pharmaceuticals (Basel)	The Effects of a Blood-Brain Barrier Penetrating Erythropoietin in a Mouse Model of Tauopathy.	transcytosis
+147	37111752	2023	Pharmaceutics	Endocrine Regulation of Microvascular Receptor-Mediated Transcytosis and Its Therapeutic Opportunities: Insights by PCSK9-Mediated Regulation.	clearance,transcytosis
+148	37124923	2023	Biophys Rev	Effect of β-amyloid on blood-brain barrier properties and function.	transcytosis
+149	37131196	2023	Alzheimers Res Ther	Long-term effects of immunotherapy with a brain penetrating Aβ antibody in a mouse model of Alzheimer's disease.	transcytosis
+150	37189807	2023	Biomedicines	Potential for Therapeutic-Loaded Exosomes to Ameliorate the Pathogenic Effects of α-Synuclein in Parkinson's Disease.	exosome,spread
+151	37202391	2023	Cell Death Dis	Tunnelling nanotubes between neuronal and microglial cells allow bi-directional transfer of α-Synuclein and mitochondria.	spread
+152	37261266	2023	Front Aging Neurosci	Preserved blood-brain barrier and neurovascular coupling in female 5xFAD model of Alzheimer's disease.	transcytosis
+153	37298496	2023	Int J Mol Sci	Parkinson's Disease: From Genetics and Epigenetics to Treatment, a miRNA-Based Strategy.	exosome
+154	37300778	2023	Methods Mol Biol	Live-Imaging Detection of Multivesicular Body-Plasma Membrane Fusion and Exosome Release in Cultured Primary Neurons.	endosom,exosome,extracellular vesicle,release,released
+155	37376196	2023	Pharmaceutics	Novel Human/Non-Human Primate Cross-Reactive Anti-Transferrin Receptor Nanobodies for Brain Delivery of Biologics.	transcytosis
+156	37396664	2023	Front Aging Neurosci	The emerging double-edged sword role of exosomes in Alzheimer's disease.	clearance,degradation,exosome,extracellular vesicle,release
+157	37541759	2023	Mol Pharmacol	Amyloid-Beta Peptides 40 and 42 Employ Distinct Molecular Pathways for Cell Entry and Intracellular Transit at the Blood-Brain Barrier Endothelium.	degradation,endosom,exocytosis,lysosom,trafficking
+158	37544515	2023	J Control Release	β-Amyloid targeting nanodrug for neuron-specific delivery of nucleic acids in Alzheimer's disease mouse models.	transcytosis
+159	37575183	2023	iScience	Myo1d promotes alpha-synuclein transfer from brain microvascular endothelial cells to pericytes through tunneling nanotubes.	spread,tunneling nanotube
+160	37762391	2023	Int J Mol Sci	The Expression of Major Facilitator Superfamily Domain-Containing Protein2a (Mfsd2a) and Aquaporin 4 Is Altered in the Retinas of a 5xFAD Mouse Model of Alzheim	transcytosis
+161	37994667	2023	Curr Protoc	Identification and Characterization of Tunneling Nanotubes for Intercellular Trafficking.	cell-to-cell transfer,intercellular transfer,trafficking,tunneling nanotube
+162	39698299	2023	Extracell Vesicles Circ Nucl Acids	Hijacking intercellular trafficking for the spread of protein aggregates in neurodegenerative diseases: a focus on tunneling nanotubes (TNTs).	extracellular vesicle,spread,trafficking,tunneling nanotube
+163	33530851	2022	Neuroscientist	The Two Faces of Exosomes in Parkinson's Disease: From Pathology to Therapy.	exosome,propagation,release,spread
+164	34328594	2022	Glycoconj J	Innovative treatment targeting gangliosides aimed at blocking the formation of neurotoxic α-synuclein oligomers in Parkinson's disease.	exosome,release
+165	34715309	2022	Cell Signal	Effects of miRNAs in exosomes derived from α-synuclein overexpressing SH-SY5Y cells on autophagy and inflammation of microglia.	autophag,exosome,release
+166	34924382	2022	J Alzheimers Dis	Age-Dependent Changes in the Plasma and Brain Pharmacokinetics of Amyloid-β Peptides and Insulin.	trafficking,transcytosis
+167	34935901	2022	Biosci Biotechnol Biochem	In vitro transcytosis of Helicobacter pylori histidine-rich protein through gastric epithelial-like cells and the blood-brain barrier.	secretion,transcytosis
+168	34985280	2022	ACS Nano	Intranasal Administration of Self-Oriented Nanocarriers Based on Therapeutic Exosomes for Synergistic Treatment of Parkinson's Disease.	exosome,release
+169	35056133	2022	Pharmaceuticals (Basel)	Exosomes in Parkinson: Revisiting Their Pathologic Role and Potential Applications.	exosome,recipient cell,secretion
+170	35081342	2022	Cell Rep	Proteomic screen reveals diverse protein transport between connected neurons in the visual system.	exosome,intercellular transfer
+171	35144097	2022	Cell Calcium	TRPMLs and TPCs: Targets for lysosomal storage and neurodegenerative disease therapy?	autophag,clearance,degradation,endosom,exocytosis
+172	35159246	2022	Cells	Neuronal-Derived EV Biomarkers Track Cognitive Decline in Alzheimer's Disease.	extracellular vesicle
+173	35214143	2022	Pharmaceutics	Delivery of Intravenously Administered Antibodies Targeting Alzheimer's Disease-Relevant Tau Species into the Brain Based on Receptor-Mediated Transcytosis.	degradation,lysosom,spread,transcytosis
+174	35233527	2022	Brain Commun	Syndapin-2 mediated transcytosis of amyloid-β across the blood-brain barrier.	clearance,endosom,trafficking,transcytosis
+175	35336787	2022	Biology (Basel)	Small but Mighty-Exosomes, Novel Intercellular Messengers in Neurodegeneration.	endosom,exosomal,exosome,extracellular vesicle,propagation
+176	35369113	2022	Biospektrum (Heidelb)	Möglicher Einfluss von Viren auf die Ausbreitung von Proteinaggregaten.	extracellular vesicle,intercellular spread,intercellular transfer,spread
+177	35487832	2022	Nucl Med Biol	Passive and receptor mediated brain delivery of an anti-GFAP nanobody.	transcytosis
+178	35535871	2022	Neural Regen Res	The relationship between amyloid-beta and brain capillary endothelial cells in Alzheimer's disease.	clearance,transcytosis
+179	35858558	2022	Cell Rep	Rapid macropinocytic transfer of α-synuclein to lysosomes.	endosom,exosome,internalization,lysosom,propagation
+180	35883513	2022	Biomolecules	Exosomes in Alpha-Synucleinopathies: Propagators of Pathology or Potential Candidates for Nanotherapeutics?	exosomal,exosome,propagation,recipient cell,release
+181	35909452	2022	Front Mol Neurosci	Mechanisms of tunneling nanotube-based propagation of neurodegenerative disease proteins.	lysosom,propagation,spread,tunneling nanotube
+182	35961653	2022	ACS Nano	Signature Effects of Vector-Guided Systemic Nano Bioconjugate Delivery Across Blood-Brain Barrier of Normal, Alzheimer's, and Tumor Mouse Models.	transcytosis
+183	36092812	2022	Front Aging Neurosci	Slingshot homolog-1 mediates the secretion of small extracellular vesicles containing misfolded proteins by regulating autophagy cargo receptors and actin dynam	autophag,clearance,degradation,exosome,extracellular vesicle
+184	36121261	2022	J Vis Exp	Detection and Quantification of Tunneling Nanotubes Using 3D Volume View Images.	intercellular transfer,internalization,neighboring cells,tunneling nanotube
+185	36142663	2022	Int J Mol Sci	Evaluation of Plant Ceramide Species-Induced Exosome Release from Neuronal Cells and Exosome Loading Using Deuterium Chemistry.	clearance,exosome,extracellular vesicle,release
+186	36161178	2022	Front Neurosci	Membrane interaction to intercellular spread of pathology in Alzheimer's disease.	exosome,intercellular spread,intercellular transfer,lysosom,spread
+187	36161717	2022	Zhejiang Da Xue Xue Bao Yi Xue Ban	Research progress on vesicular trafficking in amyotrophic lateral sclerosis.	endosom,exosome,lysosom,propagation,release
+188	36201682	2022	Mol Pharm	Functionalization of Radiolabeled Antibodies to Enhance Peripheral Clearance for High Contrast Brain Imaging.	clearance,transcytosis
+189	36202834	2022	NPJ Parkinsons Dis	Cathepsin L-containing exosomes from α-synuclein-activated microglia induce neurotoxicity through the P2X7 receptor.	exosome,release,released
+190	36232909	2022	Int J Mol Sci	The Interplay between GSK3β and Tau Ser262 Phosphorylation during the Progression of Tau Pathology.	exosomal,extracellular vesicle,propagation,release
+191	36256604	2022	PLoS One	Selection of single domain anti-transferrin receptor antibodies for blood-brain barrier transcytosis using a neurotensin based assay and histological assessment	transcytosis
+192	36278361	2022	J Parkinsons Dis	Molecular Mechanisms Mediating the Transfer of Disease-Associated Proteins and Effects on Neuronal Activity.	ectosome,exosome,extracellular vesicle,internalization,release
+193	36297303	2022	Pharmaceuticals (Basel)	Pretargeted Imaging beyond the Blood-Brain Barrier-Utopia or Feasible?	transcytosis
+194	36471433	2022	Alzheimers Res Ther	Blood-brain barrier penetrating neprilysin degrades monomeric amyloid-beta in a mouse model of Alzheimer's disease.	clearance,degradation,transcytosis
+195	36552141	2022	Brain Sci	PICALM rs3851179 Variants Modulate Left Postcentral Cortex Thickness, CSF Amyloid β42, and Phosphorylated Tau in the Elderly.	transcytosis
+196	36613763	2022	Int J Mol Sci	The Apparent Organ-Specificity of Amyloidogenic ApoA-I Variants Is Linked to Tissue-Specific Extracellular Matrix Components.	lysosom
+197	32365408	2021	FEBS J	Pharmacological inhibition and knockdown of O-GlcNAcase reduces cellular internalization of α-synuclein preformed fibrils.	internalization,neighboring cells,release,spread
+198	33161049	2021	Exp Neurol	From inflammasome to Parkinson's disease: Does the NLRP3 inflammasome facilitate exosome secretion and exosomal alpha-synuclein transmission in Parkinson's dise	exosomal,exosome,extracellular vesicle,microvesicle,propagation
+199	33246059	2021	Neuroscience	Inflammatory Cytokine IL-1β Downregulates Endothelial LRP1 via MicroRNA-mediated Gene Silencing.	clearance,transcytosis
+200	33303699	2021	J Pharmacol Exp Ther	Distinct Uptake Kinetics of Alzheimer Disease Amyloid-β 40 and 42 at the Blood-Brain Barrier Endothelium.	trafficking,transcytosis
+201	33332736	2021	FEBS J	Molecular events underlying the cell-to-cell transmission of α-synuclein.	propagation,release,released,secretion
+202	33453937	2021	Prog Mol Biol Transl Sci	The cellular machinery of post-endocytic APP trafficking in Alzheimer's disease: A future target for therapeutic intervention?	clearance,endosom,trafficking
+203	33494388	2021	Int J Mol Sci	Synergistic Effects of Milk-Derived Exosomes and Galactose on α-Synuclein Pathology in Parkinson's Disease and Type 2 Diabetes Mellitus.	autophag,clearance,exosomal,exosome,lysosom
+204	33515645	2021	Biochim Biophys Acta Mol Cell Res	Human amylin aggregates release within exosomes as a protective mechanism in pancreatic β cells: Pancreatic β-hippocampal cell communication.	autophag,exosome,release,released
+205	33603351	2021	Clin Interv Aging	Recent Advances on Extracellular Vesicles in Central Nervous System Diseases.	degradation,extracellular vesicle,propagation,release,released
+206	33620643	2021	Mol Imaging Biol	Pinpointing Brain TREM2 Levels in Two Mouse Models of Alzheimer's Disease.	clearance,transcytosis
+207	33711434	2021	Pharmacol Res	Tunneling nanotubes: A novel pharmacological target for neurodegenerative diseases?	tunneling nanotube
+208	33719595	2021	Am J Alzheimers Dis Other Demen	Therapeutic Potential of Neu1 in Alzheimer's Disease Via the Immune System.	clearance,exocytosis,lysosom
+209	33971986	2021	Acta Neuropathol Commun	Heparanase overexpression impedes perivascular clearance of amyloid-β from murine brain: relevance to Alzheimer's disease.	clearance,degradation,transcytosis
+210	34082772	2021	J Neuroinflammation	Crosstalk between astrocytes and microglia results in increased degradation of α-synuclein and amyloid-β aggregates.	clearance,degradation,tunneling nanotube
+211	34094838	2021	Acta Pharm Sin B	Escape from abluminal LRP1-mediated clearance for boosted nanoparticle brain delivery and brain metastasis treatment.	clearance,transcytosis
+212	34097990	2021	Neurochem Int	Activated microglia facilitate the transmission of α-synuclein in Parkinson's disease.	exosome,propagation,release,spread
+213	34207317	2021	Biomolecules	Pharmacokinetics and Molecular Modeling Indicate nAChRα4-Derived Peptide HAEE Goes through the Blood-Brain Barrier.	transcytosis
+214	34232016	2021	Acc Chem Res	Chemically Designed Nanoscale Materials for Controlling Cellular Processes.	autophag,clearance,endosom,exocytosis,internalization
+215	34283825	2021	PLoS Biol	α-Synuclein fibrils subvert lysosome structure and function for the propagation of protein misfolding between cells through tunneling nanotubes.	after uptake,donor cell,lysosom,neighboring cells,propagation
+216	34403739	2021	Biochim Biophys Acta Mol Basis Dis	Amyloid-β induced membrane damage instigates tunneling nanotube-like conduits by p21-activated kinase dependent actin remodulation.	exocytosis,internalization,lysosom,tunneling nanotube
+217	34462532	2021	Lab Invest	Exosomal tau with seeding activity is released from Alzheimer's disease synapses, and seeding potential is associated with amyloid beta.	exosomal,exosome,extracellular vesicle,release,released
+218	34527424	2021	Aging Dis	Extracellular Vesicles as Novel Diagnostic and Prognostic Biomarkers for Parkinson's Disease.	degradation,donor cell,extracellular vesicle,release,released
+219	34555357	2021	Cell	Microglia jointly degrade fibrillar alpha-synuclein cargo by distribution through tunneling nanotubes.	clearance,degradation,intercellular transfer,tunneling nanotube
+220	34664956	2021	Mol Pharm	Semimechanistic Population Pharmacokinetic Modeling to Investigate Amyloid Beta Trafficking and Accumulation at the BBB Endothelium.	clearance,exocytosis,trafficking,transcytosis
+221	34956469	2021	Am J Transl Res	Intercellular transport of Tau protein and β-amyloid mediated by tunneling nanotubes.	lysosom,tunneling nanotube
+222	31638080	2020	Neural Regen Res	Extracellular vesicles in the diagnosis and treatment of central nervous system diseases.	exosome,extracellular vesicle,microvesicle,release,spread
+223	31667556	2020	Cell Mol Life Sci	Mechanisms of secretion and spreading of pathological tau protein.	cell-to-cell transfer,ectosome,exosome,neighboring cells,propagation
+224	31761523	2020	Mol Genet Metab	GBA1 mutations: Prospects for exosomal biomarkers in α-synuclein pathologies.	exosomal,exosome,lysosom,release,released
+225	31891813	2020	Ageing Res Rev	Endosomal dysfunction impacts extracellular vesicle release: Central role in Aβ pathology.	autophag,endosom,exosomal,exosome,extracellular vesicle
+226	32023814	2020	Int J Mol Sci	Ketone Bodies Promote Amyloid-β(1-40) Clearance in a Human in Vitro Blood-Brain Barrier Model.	clearance
+227	32027482	2020	ACS Nano	A Self-Assembled α-Synuclein Nanoscavenger for Parkinson's Disease.	autophag,clearance,exosome,release,secretion
+228	32061493	2020	J Clin Neurosci	Melatonin affects the release of exosomes and tau-content in in vitro amyloid-beta toxicity model.	exosomal,exosome,propagation,release,released
+229	32207466	2020	Phys Chem Chem Phys	Distinct microscopic mechanisms for the accelerated aggregation of pathogenic Tau mutants revealed by kinetic analysis.	intercellular spread,spread
+230	32244941	2020	Biomimetics (Basel)	Biomimetic Nanocarrier Targeting Drug(s) to Upstream-Receptor Mechanisms in Dementia: Focusing on Linking Pathogenic Cascades.	release,spread,transcytosis
+231	32299492	2020	J Neuroinflammation	Astrocytes have the capacity to act as antigen-presenting cells in the Parkinson's disease brain.	intercellular transfer,spread,tunneling nanotube
+232	32329496	2020	Soft Matter	Self-assembly and intracellular delivery of DNA by a truncated fragment derived from the Trojan peptide Penetratin.	coacervate,phase separat
+233	32335218	2020	Neuroscience	G-Protein Coupled Receptors and Tau-different Roles in Alzheimer's Disease.	exosome,internalization,propagation,release
+234	32350025	2020	J Biol Chem	The GTPase Rab27b regulates the release, autophagic clearance, and toxicity of α-synuclein.	autophag,clearance,endosom,exosomal,lysosom
+235	32355963	2020	Brain	Microglial exosomes facilitate α-synuclein transmission in Parkinson's disease.	autophag,degradation,exosome,recipient neurons,release
+236	32372894	2020	Front Neurosci	Intrastriatal Administration of Exosome-Associated Pathological Alpha-Synuclein Is Not Sufficient by Itself to Cause Pathology Transmission.	exosome,recipient cell,spread
+237	32526949	2020	Pharmaceutics	Engineered Extracellular Vesicles/Exosomes as a New Tool against Neurodegenerative Diseases.	exosome,extracellular vesicle,release,released
+238	32569805	2020	Toxicol Lett	Transfer of pathological α-synuclein from neurons to astrocytes via exosomes causes inflammatory responses after METH exposure.	exosome
+239	32629061	2020	Int J Biol Macromol	Copper and iron ions accelerate the prion-like propagation of α-synuclein: A vicious cycle in Parkinson's disease.	internalization,propagation,release
+240	32697670	2020	J Neurophysiol	Fibrinogen-cellular prion protein complex formation on astrocytes.	transcytosis
+241	32751344	2020	Int J Mol Sci	MCF7 Spheroid Development: New Insight about Spatio/Temporal Arrangements of TNTs, Amyloid Fibrils, Cell Connections, and Cellular Bridges.	tunneling nanotube
+242	32778535	2020	J Pharmacol Exp Ther	High-Density Lipoprotein Mimetic Peptide 4F Efficiently Crosses the Blood-Brain Barrier and Modulates Amyloid-β Distribution between Brain and Plasma.	trafficking,transcytosis
+243	32779267	2020	FASEB J	Brain delivery of biologics using a cross-species reactive transferrin receptor 1 VNAR shuttle.	transcytosis
+244	32823499	2020	Nanomaterials (Basel)	A Peptide-Based Nanocarrier for an Enhanced Delivery and Targeting of Flurbiprofen into the Brain for the Treatment of Alzheimer's Disease: An In Vitro Study.	degradation,lysosom,release,released,transcytosis
+245	32951598	2020	Transl Neurodegener	SPECT imaging of distribution and retention of a brain-penetrating bispecific amyloid-β antibody in a mouse model of Alzheimer's disease.	clearance,transcytosis
+246	32985163	2020	Zhejiang Da Xue Xue Bao Yi Xue Ban	[Progress on loss-of-function hypothesis of presenilin-1 mutations in Alzheimer diseases].	autophag,transcytosis
+247	33046546	2020	J Neurosci	Astrocytes Protect Human Dopaminergic Neurons from α-Synuclein Accumulation and Propagation.	clearance,degradation,lysosom,propagation
+248	33101391	2020	Front Genet	FGF2 Affects Parkinson's Disease-Associated Molecular Networks Through Exosomal Rab8b/Rab31.	exocytosis,exosomal,extracellular vesicle,release,spread
+249	33132902	2020	Front Aging Neurosci	Molecular Chaperones: A Double-Edged Sword in Neurodegenerative Diseases.	degradation,intercellular spread,intercellular transfer,propagation,spread
+250	33177989	2020	Front Mol Neurosci	Degradation and Transmission of Tau by Autophagic-Endolysosomal Networks and Potential Therapeutic Targets for Tauopathy.	autophag,clearance,degradation,ectosome,endosom
+251	33179866	2020	EMBO Mol Med	Fate and propagation of endogenously formed Tau aggregates in neuronal cells.	autophag,cell-to-cell spread,clearance,exosome,internalization
+252	30206931	2019	J Cell Physiol	Cell communication by tunneling nanotubes: Implications in disease and therapeutic applications.	spread,tunneling nanotube
+253	30300748	2019	Nanomedicine	Cationic carrier peptide enhances cerebrovascular targeting of nanoparticles in Alzheimer's disease brain.	transcytosis
+254	30481490	2019	FASEB J	Intracellular metalloprotease activity controls intraneuronal Aβ aggregation and limits secretion of Aβ via exosomes.	degradation,endosom,exosome,extracellular vesicle,internalization
+255	30496349	2019	Brain	Apolipoprotein E4 genotype compromises brain exosome production.	endosom,exosomal,exosome,lysosom,release
+256	30635404	2019	J Biol Chem	CNS-derived extracellular vesicles from superoxide dismutase 1 (SOD1)(G93A) ALS mice originate from astrocytes and neurons and carry misfolded SOD1.	exosomal,extracellular vesicle,release
+257	30677475	2019	Pharmacol Ther	Environmental neurotoxicant-induced dopaminergic neurodegeneration: a potential link to impaired neuroinflammatory mechanisms.	exosome,release
+258	30787269	2019	Cell Death Dis	Microglia as modulators of exosomal alpha-synuclein transmission.	autophag,exosomal,exosome,propagation,release
+259	30826404	2019	Int J Biol Macromol	Nanoparticle formulations in the diagnosis and therapy of Alzheimer's disease.	transcytosis
+260	30830563	2019	Eur J Epidemiol	Blood-brain barrier transcytosis genes, risk of dementia and stroke: a prospective cohort study of 74,754 individuals.	clearance,transcytosis
+261	30862700	2019	Sci Signal	Manganese promotes the aggregation and prion-like cell-to-cell exosomal transmission of α-synuclein.	cell-to-cell transfer,exosomal,exosome,propagation,secretion
+262	30952909	2019	Sci Rep	Effect of tolytoxin on tunneling nanotube formation and function.	tunneling nanotube
+263	30958363	2019	J Alzheimers Dis	Integrated Mechanism of Lysine 351, PARK2, and STUB1 in AβPP Ubiquitination.	autophag,degradation,lysosom,transcytosis
+264	30965555	2019	Int J Mol Sci	Extracellular Vesicle as a Source of Alzheimer's Biomarkers: Opportunities and Challenges.	autophag,degradation,exosome,extracellular vesicle,lysosom
+265	31004319	2019	Mol Neurobiol	LRP1 Has a Predominant Role in Production over Clearance of Aβ in a Mouse Model of Alzheimer's Disease.	clearance,degradation,internalization,transcytosis
+266	31069800	2019	J Neurochem	How is alpha-synuclein cleared from the cell?	clearance,degradation,exosome,lysosom,neighboring cells
+267	31139139	2019	Front Neurol	Development of a Multicomponent Intervention to Prevent Alzheimer's Disease.	clearance,transcytosis
+268	31209784	2019	Mol Neurobiol	Influence of Matrix Metallopeptidase 9 on Beta-Amyloid Elimination Across the Blood-Brain Barrier.	clearance
+269	31282104	2019	J Intern Med	Profiling of how nociceptor neurons detect danger - new and old foes.	release
+270	31312118	2019	Front Neurosci	Propagation of Tau via Extracellular Vesicles.	exosome,extracellular vesicle,propagation,release,released
+271	31318699	2019	Rev Neurosci	Exosome-encapsulated microRNAs as promising biomarkers for Alzheimer's disease.	exosomal,exosome,release,released
+272	31342134	2019	Eur J Nucl Med Mol Imaging	Engineered antibodies: new possibilities for brain PET?	transcytosis
+273	31346035	2019	J Biol Chem	The anti-parasitic drug suramin potently inhibits formation of seminal amyloid fibrils and their interaction with HIV-1.	spread,transcytosis
+274	31429341	2019	Expert Rev Mol Diagn	Clinical implications of extracellular vesicles in neurodegenerative diseases.	extracellular vesicle,release,released,spread
+275	31450727	2019	Int J Mol Sci	Emerging Role of Genetic Alterations Affecting Exosome Biology in Neurodegenerative Diseases.	degradation,endosom,exosome,lysosom,release
+276	31555088	2019	Front Mol Neurosci	Inhibition of nSMase2 Reduces the Transfer of Oligomeric α-Synuclein Irrespective of Hypoxia.	cell-to-cell spread,endosom,exosome,extracellular vesicle,spread
+277	31555123	2019	Front Aging Neurosci	Exosome Determinants of Physiological Aging and Age-Related Neurodegenerative Diseases.	endosom,exosome,extracellular vesicle,release,released
+278	31594233	2019	J Alzheimers Dis	Extracellular Vesicles Isolated from Familial Alzheimer's Disease Neuronal Cultures Induce Aberrant Tau Phosphorylation in the Wild-Type Mouse Brain.	exocytosis,exosome,extracellular vesicle,microvesicle,release
+279	31660425	2019	Alzheimers Dement (N Y)	Hematologic safety of chronic brain-penetrating erythropoietin dosing in APP/PS1 mice.	clearance,transcytosis
+280	31683489	2019	J Alzheimers Dis	Flotillin is a Novel Diagnostic Blood Marker of Alzheimer's Disease.	exosome,release
+281	31724509	2019	Curr Pharm Des	Neurotoxic and Neuroprotective Role of Exosomes in Parkinson's Disease.	exosome,extracellular vesicle,spread
+282	31744532	2019	Acta Neuropathol Commun	Exosome release and neuropathology induced by α-synuclein: new insights into protective mechanisms of Drp1 inhibition.	autophag,exosome,lysosom,release,spread
+283	31754648	2019	Commun Biol	Alpha-synuclein is strategically positioned for afferent modulation of midbrain dopamine neurons and is essential for cocaine preference.	exosome,release
+284	31887144	2019	PLoS One	Gene delivery of a modified antibody to Aβ reduces progression of murine Alzheimer's disease.	clearance,release,released,transcytosis
+285	28323023	2018	Neurobiol Dis	Internalization, axonal transport and release of fibrillar forms of alpha-synuclein.	exosome,internalization,release,released,spread
+286	28450057	2018	Neurotoxicology	Environmental neurotoxicant manganese regulates exosome-mediated extracellular miRNAs in cell culture model of Parkinson's disease: Relevance to α-synuclein mis	autophag,exosomal,exosome,release
+287	28882786	2018	Free Radic Biol Med	Exosomal biomarkers in Down syndrome and Alzheimer's disease.	exosomal,exosome,extracellular vesicle,release
+288	29035751	2018	Neurobiol Aging	Intercellular transfer of pathogenic α-synuclein by extracellular vesicles is induced by the lipid peroxidation product 4-hydroxynonenal.	autophag,clearance,extracellular vesicle,intercellular transfer,internalization
+289	29164289	2018	Eur Biophys J	Cell membrane biophysics with optical tweezers.	tunneling nanotube
+290	29198173	2018	Autophagy	Autophagy inhibition promotes SNCA/alpha-synuclein release and transfer via extracellular vesicles with a hybrid autophagosome-exosome-like phenotype.	autophag,cell-to-cell transfer,clearance,endosom,exosome
+291	29305855	2018	Biochem Pharmacol	Microglia-derived extracellular vesicles in Alzheimer's Disease: A double-edged sword.	exosome,extracellular vesicle,microvesicle,release,released
+292	29308725	2018	Prion	The role of the prion protein in the internalization of α-synuclein amyloids.	cell-to-cell transfer,internalization,propagation,spread,tunneling nanotube
+293	29383689	2018	Mol Neurobiol	Magnesium Reduces Blood-Brain Barrier Permeability and Regulates Amyloid-β Transcytosis.	clearance,transcytosis
+294	29411106	2018	Cell Tissue Res	Release and uptake of pathologic alpha-synuclein.	recipient cell,release,released,spread
+295	29562514	2018	J Alzheimers Dis	Amyloid-β and Tau in Alzheimer's Disease: Novel Pathomechanisms and Non-Pharmacological Treatment Strategies.	exosome,release,released
+296	29700113	2018	J Biol Chem	Autophagy regulates exosomal release of prions in neuronal cells.	autophag,degradation,endosom,exosomal,exosome
+297	29761205	2018	Cell Mol Life Sci	Cellular mechanisms responsible for cell-to-cell spreading of prions.	cell-to-cell spread,extracellular vesicle,intercellular transfer,release,spread
+298	29793530	2018	Alzheimers Res Ther	Efficient clearance of Aβ protofibrils in AβPP-transgenic mice treated with a brain-penetrating bifunctional antibody.	clearance,transcytosis
+299	29863025	2018	Neural Regen Res	Exosomes: a novel therapeutic target for Alzheimer's disease?	clearance,exosome,release
+300	29976255	2018	Acta Neuropathol Commun	Ablation of tau causes an olfactory deficit in a murine model of Parkinson's disease.	autophag,exosome,release,spread
+301	30041013	2018	Brain Behav Immun	The concerted amyloid-beta clearance of LRP1 and ABCB1/P-gp across the blood-brain barrier is linked by PICALM.	clearance,transcytosis
+302	30093536	2018	J Neurosci	14-3-3 Proteins Reduce Cell-to-Cell Transfer and Propagation of Pathogenic α-Synuclein.	cell-to-cell transfer,internalization,propagation,release,released
+303	30103329	2018	J Alzheimers Dis	Endocytosis and Transcytosis of Amyloid-β Peptides by Astrocytes: A Possible Mechanism for Amyloid-β Clearance in Alzheimer's Disease.	clearance,internalization,transcytosis
+304	30271148	2018	Int J Nanomedicine	PPARγ agonist-loaded PLGA-PEG nanocarriers as a potential treatment for Alzheimer's disease: in vitro and in vivo studies.	release,transcytosis
+305	30288631	2018	Cell Mol Neurobiol	Secretion and Uptake of α-Synuclein Via Extracellular Vesicles in Cultured Cells.	cell-to-cell transfer,exosome,extracellular vesicle,propagation,recipient cell
+306	30340614	2018	Fluids Barriers CNS	Elimination of substances from the brain parenchyma: efflux via perivascular pathways and via the blood-brain barrier.	clearance
+307	30372675	2018	J Alzheimers Dis	Growth Hormone-Releasing Hormone Modulation of Neuronal Exosome Biomarkers in Mild Cognitive Impairment.	exosome
+308	31225476	2018	Cell Stress	Endolysosomal dysfunction and exosome secretion: implications for neurodegenerative disorders.	autophag,clearance,exosome,lysosom,release
+309	27473175	2017	Acta Neurol Belg	α-Synuclein-carrying extracellular vesicles in Parkinson's disease: deadly transmitters.	exosome,extracellular vesicle,propagation,spread
+310	27659705	2017	Biochem Biophys Res Commun	The role of extracellular vesicles in neurodegenerative diseases.	exosome,extracellular vesicle,recipient cell,release,released
+311	28025780	2017	Neurosci Bull	Exosomes in Parkinson's Disease.	exosome,extracellular vesicle,spread,spread to
+312	28059146	2017	Sci Rep	Influenza virus exploits tunneling nanotubes for cell-to-cell spread.	cell-to-cell spread,recipient cell,spread,tunneling nanotube
+313	28086931	2017	Mol Neurodegener	The release and trans-synaptic transmission of Tau via exosomes.	exosomal,exosome,extracellular vesicle,propagation,release
+314	28124989	2017	Int J Mol Sci	Prelysosomal Compartments in the Unconventional Secretion of Amyloidogenic Seeds.	autophag,clearance,degradation,endosom,exocytosis
+315	28208831	2017	Molecules	Resveratrol and Grape Extract-loaded Solid Lipid Nanoparticles for the Treatment of Alzheimer's Disease.	transcytosis
+316	28214945	2017	Stem Cell Rev Rep	Characterization of Tunneling Nanotubes in Wharton's jelly Mesenchymal Stem Cells. An Intercellular Exchange of Components between Neighboring Cells.	lysosom,neighboring cells,release,tunneling nanotube
+317	28218419	2017	Mov Disord	Alpha-synuclein fibrils propagate through tunneling nanotubes.	tunneling nanotube
+318	28275106	2017	Open Biol	Transfer of disrupted-in-schizophrenia 1 aggregates between neuronal-like cells occurs in tunnelling nanotubes and is promoted by dopamine.	donor cell,spread
+319	28289371	2017	Front Neurosci	Exosomes: Origins and Therapeutic Potential for Neurodegenerative Disease.	exosomal,exosome,recipient cell
+320	28361953	2017	Sci Rep	Cell-to-cell transfer of SAA1 protein in a cell culture model of systemic AA amyloidosis.	cell-to-cell transfer,tunneling nanotube
+321	28424577	2017	Front Neurosci	Investigation of Endocytic Pathways for the Internalization of Exosome-Associated Oligomeric Alpha-Synuclein.	exocytosis,exosome,extracellular vesicle,internalization,propagation
+322	28473749	2017	Front Neurosci	Amyloid β-Exposed Human Astrocytes Overproduce Phospho-Tau and Overrelease It within Exosomes, Effects Suppressed by Calcilytic NPS 2143-Further Implications fo	exosomal,exosome,release,released,secretion
+323	28514851	2017	Mol Pharm	Blood-Brain Barrier Penetrating Biologic TNF-α Inhibitor for Alzheimer's Disease.	transcytosis
+324	28549949	2017	J Control Release	Recent advancements in liposomes targeting strategies to cross blood-brain barrier (BBB) for the treatment of Alzheimer's disease.	transcytosis
+325	28699522	2017	Curr Pharm Des	Targeting Human Astrocytes' Calcium-sensing Receptors for Treatment of Alzheimer's Disease.	exosome,release,secretion,spread
+326	28711596	2017	Biochim Biophys Acta Mol Basis Dis	The relevance of contact-independent cell-to-cell transfer of TDP-43 and SOD1 in amyotrophic lateral sclerosis.	cell-to-cell transfer,exosome,extracellular vesicle,intercellular transfer,release
+327	28724527	2017	J Cell Biol	The spread of prion-like proteins by lysosomes and tunneling nanotubes: Implications for neurodegenerative diseases.	donor cell,lysosom,propagation,spread,trafficking
+328	28770113	2017	Neural Plast	Potential Roles of Exosomal MicroRNAs as Diagnostic Biomarkers and Therapeutic Application in Alzheimer's Disease.	endosom,exosomal,exosome,neighboring cells,release
+329	28893927	2017	J Neurosci	Mutant Huntingtin Inhibits αB-Crystallin Expression and Impairs Exosome Secretion from Astrocytes.	exosome,release,released,secretion
+330	28919420	2017	Biochem Biophys Res Commun	Cationization increases brain distribution of an amyloid-beta protofibril selective F(ab')(2) fragment.	transcytosis
+331	28993630	2017	Sci Rep	α-Synuclein impairs ferritinophagy in the retinal pigment epithelium: Implications for retinal iron dyshomeostasis in Parkinson's disease.	exosome,lysosom,release,spread,trafficking
+332	29036827	2017	J Alzheimers Dis	Validation by Magnetic Resonance Imaging of the Diagnostic Potential of a Heptapeptide-Functionalized Imaging Probe Targeted to Amyloid-β and Able to Cross the 	degradation
+333	29089438	2017	J Neurosci	Human Astrocytes Transfer Aggregated Alpha-Synuclein via Tunneling Nanotubes.	cell-to-cell transfer,intercellular transfer,lysosom,propagation,spread
+334	29222502	2017	Sci Rep	Pharmacokinetics, biodistribution and brain retention of a bispecific antibody-based PET radioligand for imaging of amyloid-β.	transcytosis
+335	26455408	2016	Trends Cell Biol	Cell Biology of Prions and Prionoids: A Status Report.	propagation,spread
+336	26619118	2016	J Clin Invest	Endothelial LRP1 transports amyloid-β(1-42) across the blood-brain barrier.	clearance
+337	26719327	2016	J Biol Chem	Amyloid-β Receptors: The Good, the Bad, and the Prion Protein.	transcytosis
+338	26769968	2016	J Biol Chem	Stimulating the Release of Exosomes Increases the Intercellular Transfer of Prions.	exosome,extracellular vesicle,intercellular transfer,release,released
+339	26857744	2016	Sci Rep	Astrocyte-to-neuron intercellular prion transfer is mediated by cell-cell contact.	intercellular transfer,lysosom,propagation,spread,tunneling nanotube
+340	26892305	2016	Nat Commun	Antibody-based PET imaging of amyloid beta in mouse models of Alzheimer's disease.	transcytosis
+341	26908139	2016	Cell Mol Neurobiol	Disease Mechanisms in ALS: Misfolded SOD1 Transferred Through Exosome-Dependent and Exosome-Independent Pathways.	exosome,neighboring cells,release,released,spread
+342	26940375	2016	Brain Pathol	Exocytosis and Spreading of Normal and Aberrant α-Synuclein.	clearance,exocytosis,exosome,lysosom,neighboring cells
+343	26951563	2016	Cell Mol Neurobiol	Potential Transfer of Polyglutamine and CAG-Repeat RNA in Extracellular Vesicles in Huntington's Disease: Background and Evaluation in Cell Culture.	extracellular vesicle,release,spread
+344	26993503	2016	Cell Mol Neurobiol	α-Synuclein in Extracellular Vesicles: Functional Implications and Diagnostic Opportunities.	exosome,extracellular vesicle,propagation,release,spread
+345	27121987	2016	J Physiol	Cerebrovascular disorders caused by hyperfibrinogenaemia.	transcytosis
+346	27122238	2016	Toxicol Sci	Copper Exposure Perturbs Brain Inflammatory Responses and Impairs Clearance of Amyloid-Beta.	clearance,lysosom,secretion,transcytosis
+347	27192064	2016	FEBS J	Polarized trafficking of the sorting receptor SorLA in neurons and MDCK cells.	endosom,trafficking,transcytosis
+348	27464721	2016	Curr Pharm Des	Potential Pathways for CNS Drug Delivery Across the Blood-Cerebrospinal Fluid Barrier.	exosome,release,trafficking,transcytosis
+349	27550960	2016	EMBO J	Tunneling nanotubes spread fibrillar α-synuclein by intercellular trafficking of lysosomes.	donor cell,lysosom,propagation,spread,trafficking
+350	27638615	2016	J Neurosci Res	Port-to-port delivery: Mobilization of toxic sphingolipids via extracellular vesicles.	exosome,extracellular vesicle,release,secretion,spread
+351	27715442	2016	Prion	Tunneling nanotubes: A possible highway in the spreading of tau and other prion-like proteins in neurodegenerative diseases.	intercellular spread,intercellular transfer,propagation,secretion,spread
+352	27809932	2016	Acta Neuropathol Commun	Tunneling nanotube (TNT)-mediated neuron-to neuron transfer of pathological Tau protein assemblies.	intercellular transfer,propagation,tunneling nanotube
+353	25376768	2015	J Neurochem	Complementary roles of the neuron-enriched endosomal proteins NEEP21 and calcyon in neuronal vesicle trafficking.	degradation,endosom,trafficking,transcytosis
+354	25425650	2015	J Biol Chem	Acceleration of α-synuclein aggregation by exosomes.	exosome,release,released
+355	25451130	2015	Brain Res	In vitro discrimination of the role of LRP1 at the BBB cellular level: focus on brain capillary endothelial cells and brain pericytes.	transcytosis
+356	25500268	2015	Chem Biol Interact	An alkaline phosphatase transport mechanism in the pathogenesis of Alzheimer's disease and neurodegeneration.	transcytosis
+357	25523429	2015	Curr Alzheimer Res	The contribution of proteinase-activated receptors to intracellular signaling, transcellular transport and autophagy in Alzheimer's disease.	autophag,degradation,lysosom
+358	25741766	2015	Int J Mol Sci	Extracellular vesicles in Alzheimer's disease: friends or foes? Focus on aβ-vesicle interaction.	extracellular vesicle,intercellular transfer,release
+359	25887395	2015	J Biol Chem	Tau Trimers Are the Minimal Propagation Unit Spontaneously Internalized to Seed Intracellular Aggregation.	propagation
+360	25976552	2015	Chem Biol Drug Des	Cationic albumin-conjugated chelating agent as a novel brain drug delivery system in neurodegeneration.	autophag,transcytosis
+361	25996400	2015	Prion	Prion aggregates transfer through tunneling nanotubes in endocytic vesicles.	intercellular transfer,lysosom,propagation,tunneling nanotube
+362	26005850	2015	Nat Neurosci	Central role for PICALM in amyloid-β blood-brain barrier transcytosis and clearance.	clearance,internalization,trafficking,transcytosis
+363	26172304	2015	Oncotarget	Exposure to ALS-FTD-CSF generates TDP-43 aggregates in glioblastoma cells through exosomes and TNTs-like structure.	autophag,exosome,propagation,spread,tunneling nanotube
+364	26224867	2015	J Neurosci	C-Terminally Truncated Forms of Tau, But Not Full-Length Tau or Its C-Terminal Fragments, Are Released from Neurons Independently of Cell Death.	exosome,propagation,release,released,spread
+365	26561744	2015	Swiss Med Wkly	The regulation of exosome function in the CNS: implications for neurodegeneration.	endosom,exosomal,exosome,release,released
+366	26598621	2015	J Cell Biol	TDP-43 is intercellularly transmitted across axon terminals.	exosome,microvesicle,recipient cell,release,released
+367	23859554	2014	Curr Pharm Des	Getting rid of intracellular Aβ- loss of cellular degradation leads to transfer between connected neurons.	clearance,degradation,lysosom,spread,transfer to
+368	24050961	2014	Neuropharmacology	Intercellular transfer of tau aggregates and spreading of tau pathology: Implications for therapeutic strategies.	intercellular transfer,propagation,spread
+369	24235150	2014	J Biol Chem	Extracellular monomeric tau protein is sufficient to initiate the spread of tau protein pathology.	endosom,propagation,release,released,spread
+370	24386896	2014	Mol Neurodegener	Axonal BACE1 dynamics and targeting in hippocampal neurons: a role for Rab11 GTPase.	endosom,transcytosis
+371	24411731	2014	Neuron	Increased brain penetration and potency of a therapeutic antibody using a monovalent molecular shuttle.	lysosom,transcytosis
+372	24447462	2014	Biomaterials	Facilitated brain delivery of poly (ethylene glycol)-poly (lactic acid) nanoparticles by microbubble-enhanced unfocused ultrasound.	transcytosis
+373	24470444	2014	J Exp Med	Transferrin receptor (TfR) trafficking determines brain uptake of TfR antibody affinity variants.	degradation,lysosom,trafficking,transcytosis
+374	24491019	2014	Amyloid	Apolipoprotein E increases cell association of amyloid-β 40 through heparan sulfate and LRP1 dependent pathways.	clearance,transcytosis
+375	24550511	2014	Proc Natl Acad Sci U S A	Intercellular propagated misfolding of wild-type Cu/Zn superoxide dismutase occurs via exosome-dependent and -independent mechanisms.	exosome,propagation,release,released
+376	24603074	2014	Hum Mol Genet	Parkinson's disease-linked human PARK9/ATP13A2 maintains zinc homeostasis and promotes α-Synuclein externalization via exosomes.	autophag,endosom,exosome,lysosom,release
+377	24694258	2014	J Neuroinflammation	Exosomes as mediators of neuroinflammation.	exosome,recipient cell,spread
+378	24769233	2014	J Proteomics	Proteomic analysis of cerebrospinal fluid extracellular vesicles: a comprehensive dataset.	exosomal,exosome,extracellular vesicle,spread
+379	24825898	2014	J Biol Chem	A neuroprotective brain-penetrating endopeptidase fusion protein ameliorates Alzheimer disease pathology and restores neurogenesis.	spread
+380	24898419	2014	BMC Neurosci	Defined α-synuclein prion-like molecular assemblies spreading in cell culture.	spread
+381	25092884	2014	Hum Mol Genet	The small GTPase Rab11 co-localizes with α-synuclein in intracellular inclusions and modulates its aggregation, secretion and toxicity.	propagation,secretion,spread
+382	25392495	2014	J Neurosci	ATP13A2/PARK9 regulates secretion of exosomes and α-synuclein.	endosom,exosome,lysosom,release,secretion
+383	25456790	2014	Med Hypotheses	Does metabolic failure at the synapse cause Alzheimer's disease?	exosome,tunneling nanotube
+384	25484190	2014	Autophagy	Autophagy modulates SNCA/α-synuclein release, thereby generating a hostile microenvironment.	autophag,degradation,exosome,lysosom,propagation
+385	22572854	2013	Neurodegener Dis	A multifaceted role for apoE in the clearance of beta-amyloid across the blood-brain barrier.	clearance,transcytosis
+386	22610588	2013	Cell Tissue Res	Exosomes: vesicular carriers for intercellular communication in neurodegenerative disorders.	degradation,exocytosis,exosomal,exosome,intercellular transfer
+387	22890420	2013	J Mol Neurosci	Stimulation of the retinoid X receptor facilitates beta-amyloid clearance across the blood-brain barrier.	clearance
+388	23249146	2013	Mol Pharm	Traffic jam at the blood-brain barrier promotes greater accumulation of Alzheimer's disease amyloid-β proteins in the cerebral vasculature.	clearance,transcytosis
+389	23356290	2013	Biochem Soc Trans	Exosomes as a novel way of interneuronal communication.	endosom,exosome,extracellular vesicle,release,released
+390	23573918	2013	Expert Opin Ther Targets	Targeting ApoE4/ApoE receptor LRP1 in Alzheimer's disease.	clearance,transcytosis
+391	23592792	2013	J Biol Chem	Mutant copper-zinc superoxide dismutase (SOD1) induces protein secretion pathway alterations and exosome release in astrocytes: implications for disease spreadi	exosome,release,secretion,spread
+392	23831388	2013	Mol Cell Neurosci	Role of the cannabinoid system in the transit of beta-amyloid across the blood-brain barrier.	clearance
+393	23852717	2013	Drug Metab Dispos	In vitro investigation of amyloid-β hepatobiliary disposition in sandwich-cultured primary rat hepatocytes.	clearance,transcytosis
+394	23898162	2013	Proc Natl Acad Sci U S A	Heparan sulfate proteoglycans mediate internalization and propagation of specific proteopathic seeds.	internalization,neighboring cells,propagation,release
+395	24063264	2013	Mol Pharm	Enhanced brain delivery of deferasirox-lactoferrin conjugates for iron chelation therapy in neurodegenerative disorders: in vitro and in vivo studies.	autophag,transcytosis
+396	24225533	2013	Nat Commun	Lysosomal NEU1 deficiency affects amyloid precursor protein levels and amyloid-β secretion via deregulated lysosomal exocytosis.	exocytosis,lysosom,release,secretion
+397	24373286	2013	Cell Rep	A function for EHD family proteins in unidirectional retrograde dendritic transport of BACE1 and Alzheimer's disease Aβ production.	trafficking,transcytosis
+398	22057275	2012	J Biol Chem	Exosome-associated tau is secreted in tauopathy models and is selectively phosphorylated in cerebrospinal fluid in early Alzheimer disease.	exosomal,exosome,release,secretion
+399	22098618	2012	J Neurochem	Cross-functional E3 ligases Parkin and C-terminus Hsp70-interacting protein in neurodegenerative disorders.	autophag,clearance,degradation,lysosom,trafficking
+400	22293988	2012	J Cereb Blood Flow Metab	Cellular prion protein participates in amyloid-β transcytosis across the blood-brain barrier.	transcytosis
+401	22386910	2012	Eur J Pharm Biopharm	Anti-Aβ-MAb and dually decorated nanoliposomes: effect of Aβ1-42 peptides on interaction with hCMEC/D3 cells.	transcytosis
+402	22496370	2012	J Biol Chem	Paired helical filaments from Alzheimer disease brain induce intracellular accumulation of Tau protein in aggresomes.	exosome,propagation,release,released,spread
+403	22514537	2012	Front Physiol	Multifaceted roles of tunneling nanotubes in intercellular communication.	cell-to-cell spread,intercellular transfer,neighboring cells,spread,trafficking
+404	22563321	2012	Front Physiol	Exosomes: vehicles for the transfer of toxic proteins associated with neurodegenerative diseases?	endosom,exosome,release,released,spread
+405	22647474	2012	Brain Nerve	[Can prion-like propagation occur in neurodegenerative diseases?: in view of transmissible systemic amyloidosis].	intercellular transfer,propagation
+406	22654762	2012	Front Physiol	Emerging role of neuronal exosomes in the central nervous system.	endosom,exosome,extracellular vesicle,release,released
+407	22737239	2012	PLoS One	Alpha-synuclein cell-to-cell transfer and seeding in grafted dopaminergic neurons in vivo.	cell-to-cell transfer,exosomal,recipient cell
+408	22748826	2012	Int Rev Neurobiol	The blood-brain barrier in Alzheimer's disease: novel therapeutic targets and nanodrug delivery.	transcytosis
+409	22920859	2012	Mol Neurodegener	Exosomal cell-to-cell transmission of alpha synuclein oligomers.	autophag,exosomal,exosome,recipient cell,release
+410	23740221	2012	Commun Integr Biol	Death or secretion? The demise of a plausible assumption about CSF-tau in Alzheimer Disease?	exosomal,release,secretion,spread
+411	20630619	2011	Neurobiol Aging	LRP1 mediates bidirectional transcytosis of amyloid-β across the blood-brain barrier.	clearance,degradation,transcytose,transcytosis
+412	21113142	2011	Cell Death Differ	Tunneling-nanotube development in astrocytes depends on p53 activation.	endosom,tunneling nanotube
+413	21210284	2011	J Neural Transm (Vienna)	Amyloid-β protein modulates the perivascular clearance of neuronal apolipoprotein E in mouse models of Alzheimer's disease.	clearance,endosom,transcytosis
+414	21303699	2011	Neurobiol Dis	Lysosomal dysfunction increases exosome-mediated alpha-synuclein release and transmission.	exosome,lysosom,recipient cell,release,released
+415	21418385	2011	Microcirculation	Epitope-dependent effects of Beta-amyloid antibodies on Beta-amyloid clearance in an in vitro model of the blood-brain barrier.	clearance,transcytosis
+416	21497592	2011	Eur J Pharmacol	Selective dihydropyiridine compounds facilitate the clearance of β-amyloid across the blood-brain barrier.	clearance,transcytosis
+417	21569322	2011	BMC Neurosci	The p75 neurotrophin receptor localization in blood-CSF barrier: expression in choroid plexus epithelium.	transcytosis
+418	21613623	2011	Sci Transl Med	Boosting brain uptake of a therapeutic antibody by reducing its affinity for a transcytosis target.	release,released,transcytosis
+419	21814043	2011	Prion	The p75NTR extracellular domain: a potential molecule regulating the solubility and removal of amyloid-β.	clearance,degradation,transcytosis
+420	21980570	2011	Commun Integr Biol	Tunneling-nanotube: A new way of cell-cell communication.	endosom
+421	19860724	2010	Curr Alzheimer Res	A new hypothesis of pathogenesis based on the divorce between mitochondria and their host cells: possible relevance for Alzheimer's disease.	neighbouring cells,tunneling nanotube
+422	19954305	2010	Rejuvenation Res	Transport of Alzheimer disease amyloid-beta-binding D-amino acid peptides across an in vitro blood-brain barrier model.	transcytosis
+423	20057357	2010	EMBO J	GPI anchoring facilitates propagation and spread of misfolded Sup35 aggregates in mammalian cells.	intercellular spread,propagation,spread
+424	20308987	2010	Nat Rev Mol Cell Biol	Prion-like transmission of protein aggregates in neurodegenerative diseases.	intercellular transfer,propagation,spread
+425	20670217	2010	Biochem J	Characterization of the role of dendritic cells in prion transfer to primary neurons.	recipient neurons,spread,transfer to
+426	20704558	2010	Curr Alzheimer Res	Blood-brain-barrier models for the investigation of transporter- and receptor-mediated amyloid-β clearance in Alzheimer's disease.	clearance
+427	20854368	2010	J Neurochem	Low-density lipoprotein receptor-related protein-1: a serial clearance homeostatic mechanism controlling Alzheimer's amyloid β-peptide elimination from the brai	clearance,transcytosis
+428	20858979	2010	J Alzheimers Dis	Apical-to-basolateral transport of amyloid-β peptides through blood-brain barrier cells is mediated by the receptor for advanced glycation end-products and is r	transcytosis
+429	20954006	2010	Cytotechnology	Characterization and use of human brain microvascular endothelial cells to examine β-amyloid exchange in the blood-brain barrier.	transcytosis
+430	19198598	2009	Nat Cell Biol	Prions hijack tunnelling nanotubes for intercellular spread.	cell-to-cell spread,intercellular spread,intercellular transfer,spread
+431	19255567	2009	Nat Cell Biol	Prions tunnel between cells.	intercellular transfer
+432	19471116	2009	Prion	Tunnelling nanotubes: a highway for prion spreading?	spread
+433	19501118	2009	Neurotoxicology	Alzheimer's disease genetic mutation evokes ultrastructural alterations: correlation to an intracellular Abeta deposition and the level of GSK-3beta-P(Y216) pho	autophag,endosom,exocytosis,lysosom
+434	19878775	2009	Adv Cancer Res	Chapter 7: Cell protective functions of secretory Clusterin (sCLU).	clearance,transcytosis
+435	19949573	2009	Curr Neuropharmacol	Mechanisms of the penetration of blood-borne substances into the brain.	transcytosis
+436	18202920	2008	J Neuroimmune Pharmacol	Nitrated alpha-synuclein and microglial neuroregulatory activities.	exosomal,release,released,secretion
+437	18289866	2008	Neurobiol Dis	LRP promotes endocytosis and degradation, but not transcytosis, of the amyloid-beta peptide in a blood-brain barrier in vitro model.	clearance,degradation,transcytose,transcytosis
+438	18712585	2008	Pharm Res	Development of a smart nano-vehicle to target cerebrovascular amyloid deposits and brain parenchymal plaques observed in Alzheimer's disease and cerebral amyloi	clearance,transcytosis
+439	17891154	2007	Nature	Functional architecture of the retromer cargo-recognition complex.	lysosom,transcytosis
+440	16354907	2005	J Neurosci	IgG-assisted age-dependent clearance of Alzheimer's amyloid beta peptide by the blood-brain barrier neonatal Fc receptor.	clearance,transcytosis
+441	15294142	2004	Neuron	LRP/amyloid beta-peptide interaction mediates differential brain efflux of Abeta isoforms.	clearance,degradation,internalization,transcytosis
+442	12835512	2003	Neuromolecular Med	Alzheimer's amyloid beta-peptide enhances ATP/gap junction-mediated calcium-wave propagation in astrocytes.	propagation,release
+443	12892998	2003	Mol Aspects Med	Role of PKC-dependent pathways in HNE-induced cell protein transport and secretion.	endosom,exocytosis,lysosom,release,secretion
+444	11161627	2001	Exp Neurol	Alpha 2-macroglobulin-mediated degradation of amyloid beta 1--42: a mechanism to enhance amyloid beta catabolism.	clearance,degradation,transcytosis
+445	9710442	1998	J Clin Invest	Human blood-brain barrier receptors for Alzheimer's amyloid-beta 1- 40. Asymmetrical binding, endocytosis, and transcytosis at the apical side of brain microvas	internalization,transcytosis
+446	7479757	1995	Proc Natl Acad Sci U S A	Vector-mediated delivery of 125I-labeled beta-amyloid peptide A beta 1-40 through the blood-brain barrier and binding to Alzheimer disease amyloid of the A beta	transcytosis
+447	7600184	1995	Neurodegeneration	Cells from peripheral tissues that exhibit high APP expression are characterized by their high membrane fusion activity.	exocytosis
+448	7721945	1995	J Cell Biol	Trafficking of cell surface beta-amyloid precursor protein: retrograde and transcytotic transport in cultured neurons.	trafficking,transcytosis
+449	3348959	1988	Br J Exp Pathol	Ceroid accumulation by murine peritoneal macrophages exposed to artificial lipoproteins: ultrastructural observations.	cellular fate,coacervate,intracellular fate
+450	4550608	1972	J Exp Med	Cholesterol metabolism in the macrophage. 3. Ingestion and intracellular fate of cholesterol and cholesterol esters.	cellular fate,coacervate,intracellular fate,lysosom
+451	14154484	1964	J Cell Biol	THE FATE OF DNA-CONTAINING PARTICLES PHAGOCYTIZED BY MAMMALIAN CELLS.	coacervate

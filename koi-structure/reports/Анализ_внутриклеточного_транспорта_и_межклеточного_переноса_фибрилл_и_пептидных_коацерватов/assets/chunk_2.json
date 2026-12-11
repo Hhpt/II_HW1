@@ -1,0 +1,528 @@
+[
+ {
+  "pmid": "29035751",
+  "title": "Intercellular transfer of pathogenic α-synuclein by extracellular vesicles is induced by the lipid peroxidation product 4-hydroxynonenal.",
+  "journal": "Neurobiol Aging",
+  "year": "2018",
+  "score": 10.5,
+  "abstract": "Parkinson's disease (PD) is characterized by accumulations of toxic &#x3b1;-synuclein aggregates in vulnerable neuronal populations in the brainstem, midbrain, and cerebral cortex. Recent findings suggest that &#x3b1;-synuclein pathology can be propagated transneuronally, but the underlying molecular mechanisms are unknown. Advances in the genetics of rare early-onset familial PD indicate that increased production and/or reduced autophagic clearance of &#x3b1;-synuclein can cause PD. The cause of the most common late-onset PD is unclear, but may involve metabolic compromise and oxidative stress upstream of &#x3b1;-synuclein accumulation. As evidence, the lipid peroxidation product 4-hydroxynonenal (HNE) is elevated in the brain during normal aging and moreso in brain regions afflicted with &#x3b1;-synuclein pathology. Here, we report that HNE increases aggregation of endogenous &#x3b1;-synuclein in primary neurons and triggers the secretion of extracellular vesicles (EVs) containing cytotoxic oligomeric &#x3b1;-synuclein species. EVs released from HNE-treated neurons are internalized by healthy neurons which as a consequence degenerate. Levels of endogenously generated HNE are elevated in cultured cells overexpressing human &#x3b1;-synuclein, and EVs released from those cells are toxic to neurons. The EV-associated &#x3b1;-synuclein is located both inside the vesicles and on their surface, where it plays a role in EV internalization by neurons. On internalization, EVs harboring pathogenic &#x3b1;-synuclein are transported both anterogradely and retrogradely within axons. Focal injection of EVs containing &#x3b1;-synuclein into the striatum of wild-type mice results in spread of synuclein pathology to anatomically connected brain regions. Our findings suggest a scenario for late-onset PD in which lipid peroxidation promotes intracellular accumulation and then extrusion of EVs containing toxic &#x3b1;-synuclein species; the EVs are then internalized by adjacent neurons, so propagating the neurodegenerative process.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "33494388",
+  "title": "Synergistic Effects of Milk-Derived Exosomes and Galactose on α-Synuclein Pathology in Parkinson's Disease and Type 2 Diabetes Mellitus.",
+  "journal": "Int J Mol Sci",
+  "year": "2021",
+  "score": 10.5,
+  "abstract": "Epidemiological studies associate milk consumption with an increased risk of Parkinson's disease (PD) and type 2 diabetes mellitus (T2D). PD is an &#x3b1;-synucleinopathy associated with mitochondrial dysfunction, oxidative stress, deficient lysosomal clearance of &#x3b1;-synuclein (&#x3b1;-syn) and aggregation of misfolded &#x3b1;-syn. In T2D, &#x3b1;-syn promotes co-aggregation with islet amyloid polypeptide in pancreatic &#x3b2;-cells. Prion-like vagal nerve-mediated propagation of exosomal &#x3b1;-syn from the gut to the brain and pancreatic islets apparently link both pathologies. Exosomes are critical transmitters of &#x3b1;-syn from cell to cell especially under conditions of compromised autophagy. This review provides translational evidence that milk exosomes (MEX) disturb &#x3b1;-syn homeostasis. MEX are taken up by intestinal epithelial cells and accumulate in the brain after oral administration to mice. The potential uptake of MEX miRNA-148a and miRNA-21 by enteroendocrine cells in the gut, dopaminergic neurons in substantia nigra and pancreatic &#x3b2;-cells may enhance miRNA-148a/DNMT1-dependent overexpression of &#x3b1;-syn and impair miRNA-148a/PPARGC1A- and miRNA-21/LAMP2A-dependent autophagy driving both diseases. MiRNA-148a- and galactose-induced mitochondrial oxidative stress activate c-Abl-mediated aggregation of &#x3b1;-syn which is exported by exosome release. Via the vagal nerve and/or systemic exosomes, toxic &#x3b1;-syn may spread to dopaminergic neurons and pancreatic &#x3b2;-cells linking the pathogenesis of PD and T2D.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "42434808",
+  "title": "Brain targeting and trafficking of extracellular vesicles in central nervous system diseases: a therapeutic roadmap.",
+  "journal": "Nanomedicine (Lond)",
+  "year": "2026",
+  "score": 10.5,
+  "abstract": "Extracellular vesicles (EVs) mediate intercellular signaling in the central nervous system (CNS) by transferring lipids, proteins, and nucleic acids among neurons, glia, endothelium, and immune cells. Brain targeting depends on a linked sequence: EV ligands and adsorbed protein coronas engage receptor modules, select endocytic routes, determine intracellular fate, and define the therapeutic readouts. These fates include lysosomal degradation, recycling, rare cytosolic delivery, or transport across the blood-brain barrier (BBB). In disease, the same pathways can disseminate proteopathic seeds and amplify neuroinflammation. Heparan sulfate proteoglycans (HSPGs) and LDL receptor family members, including low-density lipoprotein receptor-related protein 1 (LRP1), regulate tau, &#x3b1;-synuclein, and amyloid-&#x3b2; handling. Phosphatidylserine readers and complement shape myeloid sink capture and inflammatory output. Integrin, tetraspanin, and ICAM-1 nanoclusters influence avidity, organotropism, and immune suppression. At the BBB, endothelial HSPGs, LRP1, and transferrin receptor (TfR) support receptor-mediated uptake, motivating engineered ligands such as rabies virus glycoprotein-derived peptides, Angiopep-2, and TfR binders. However, endosomal escape remains a major kinetic barrier to nucleic acid delivery. We synthesize these principles across Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, glioblastoma, and demyelinating disease, and outline design and assay standards needed to translate EV biology into safe, manufacturable CNS therapeutics.",
+  "source_queries": [
+   "amyloid fibril transcytosis",
+   "amyloid beta endothelial transcytosis brain"
+  ]
+ },
+ {
+  "pmid": "31594233",
+  "title": "Extracellular Vesicles Isolated from Familial Alzheimer's Disease Neuronal Cultures Induce Aberrant Tau Phosphorylation in the Wild-Type Mouse Brain.",
+  "journal": "J Alzheimers Dis",
+  "year": "2019",
+  "score": 10.3,
+  "abstract": "Extracellular vesicles (EVs) are a heterogeneous group of secreted particles consisting of microvesicles, which are released by budding of the cellular membrane, and exosomes, which are secreted through exocytosis from multivesicular bodies. EV cargo consists of a wide range of proteins and nucleic acids that can be transferred between cells. Importantly, EVs may be pathogenically involved in neurodegenerative diseases such as Alzheimer's disease (AD). While EVs derived from AD neurons have been found to be neurotoxic in vitro, little is known about the pathological consequences of AD EVs in vivo. Furthermore, although all known familial AD (fAD) mutations involve either amyloid-&#x3b2; protein precursor (A&#x3b2;PP) or the machinery that processes A&#x3b2;PP, hyperphosphorylation of the microtubule associated protein tau appears to play a critical role in fAD-associated neurodegeneration, and previous reports suggest EVs may propagate tau pathology in the AD brain. Therefore, we hypothesized that fAD EVs may have a mechanistic involvement in the development of fAD-associated tau pathology. To test this, we isolated EVs from iPSC-derived neuronal cultures generated from an fAD patient harboring a A246E mutation to presenilin-1 and stereotactically injected these EVs into the hippocampi of wild-type C57BL/6 mice. Five weeks after injection, mice were euthanized and pathology evaluated. Mice injected with fAD EVs displayed increased tau phosphorylation at multiple sites relative to PBS and non-disease control EV injected groups. Moreover, fAD EV injected hippocampi contained significantly more tau inclusions in the CA1 hippocampal neuronal field than controls. In total, these findings identify EVs as a potential mediator of fAD-associated tau dysregulation and warrant future studies to investigate the therapeutic potential of EV-targeted treatments for fAD.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "28424577",
+  "title": "Investigation of Endocytic Pathways for the Internalization of Exosome-Associated Oligomeric Alpha-Synuclein.",
+  "journal": "Front Neurosci",
+  "year": "2017",
+  "score": 10.2,
+  "abstract": "Misfolding and aggregation of alpha-synuclein (&#x3b1;syn) resulting in cytotoxicity is a hallmark of Parkinson's disease (PD) and related synucleinopathies. The recent body of evidence indicates that &#x3b1;syn can be released from neuronal cells by nonconventional exocytosis involving extracellular vesicles (EVs) such as exosomes. The transfer of &#x3b1;syn between cells has been proposed to be an important mechanism of disease propagation in PD. To date, exosome trafficking mechanisms, including release and cell-cell transmission, have not been fully described. To gain insight into the mechanisms involved, exosomes were purified from conditioned media of stable cells secreting &#x3b1;syn oligomers. A novel bimolecular protein complementation assay was used to detect exosomes containing &#x3b1;syn oligomers. Recipient cells were treated with exosomes containing &#x3b1;syn oligomers or \"free\" non-exosome-associated &#x3b1;syn oligomers and internalization was monitored. We demonstrate that cell-derived exosome-associated &#x3b1;syn oligomers can be efficiently internalized by recipient cells. Interestingly exosome-free &#x3b1;syn oligomers isolated from conditioned medium were not internalized but remained bound to the extracellular surface. To investigate the endocytic pathway(s) required for the exosome uptake different pharmacological inhibitors of caveolin-dependent, clathrin-dependent, and macropinocytosis pathways were utilized. Surprisingly, none of these pathways appear to play a significant role in the internalization of exosome-associated &#x3b1;syn oligomers. Finally, the role of heparin sulfate proteoglycans (HSPGs) in exosome-associated &#x3b1;syn internalization was investigated using genetic approach. Despite previous studies showing HSPGs can modulate internalization of fibrillar &#x3b1;syn, genetic manipulations did not attenuate internalization of exosome-associated &#x3b1;syn oligomers in our hands, suggesting that exosome-associated &#x3b1;syn is internalized via an alternative endocytic pathway(s) that has yet to be elucidated.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "25484190",
+  "title": "Autophagy modulates SNCA/α-synuclein release, thereby generating a hostile microenvironment.",
+  "journal": "Autophagy",
+  "year": "2014",
+  "score": 10.1,
+  "abstract": "SNCA/&#x3b1;-synuclein aggregation plays a crucial role in synucleinopathies such as Parkinson disease and dementia with Lewy bodies. Aggregating and nonaggregating SNCA species are degraded by the autophagy-lysosomal pathway (ALP). Previously, we have shown that the ALP is not only responsible for SNCA degradation but is also involved in the intracellular aggregation process of SNCA. An additional role of extracellular SNCA in the pathology of synucleinopathies substantiating a prion-like propagation hypothesis has been suggested since released SNCA species and spreading of SNCA pathology throughout neural cells have been observed. However, the molecular interplay between intracellular pathways, SNCA aggregation, release, and response of the local microenvironment remains unknown. Here, we attributed SNCA-induced toxicity mainly to secreted species in a cell culture model of SNCA aggregation and in SNCA transgenic mice: We showed that ALP inhibition by bafilomycinA1 reduced intracellular SNCA aggregation but increased secretion of smaller oligomers that exacerbated microenvironmental response including uptake, inflammation, and cellular damage. Low-aggregated SNCA was predominantly released by exosomes and RAB11A-associated pathways whereas high-aggregated SNCA was secreted by membrane shedding. In summary, our study revealed a novel role of the ALP by linking protein degradation to nonclassical secretion for toxic SNCA species. Thus, impaired ALP in the diseased brain not only limits intracellular degradation of misfolded proteins, but also leads to a detrimental microenvironmental response due to enhanced SNCA secretion. These findings suggest that the major toxic role of SNCA is related to its extracellular species and further supports a protective role of intracellular SNCA aggregation.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "33177989",
+  "title": "Degradation and Transmission of Tau by Autophagic-Endolysosomal Networks and Potential Therapeutic Targets for Tauopathy.",
+  "journal": "Front Mol Neurosci",
+  "year": "2020",
+  "score": 10.1,
+  "abstract": "Tauopathies are a class of neurodegenerative diseases, including Alzheimer's disease (AD), Frontotemporal Dementia (FTD), Progressive Supranuclear Palsy (PSP), Corticobasal Degeneration (CBD), and many others where microtubule-associated protein tau (MAPT or tau) is hyperphosphorylated and aggregated to form insoluble paired helical filaments (PHFs) and ultimately neurofibrillary tangles (NFTs). Autophagic-endolysosomal networks (AELN) play important roles in tau clearance. Excessive soluble neurotoxic forms of tau and tau hyperphosphorylated at specific sites are cleared through the ubiquitin-proteasome system (UPS), Chaperon-mediated Autophagy (CMA), and endosomal microautophagy (e-MI). On the other hand, intra-neuronal insoluble tau aggregates are often degraded within lysosomes by macroautophagy. AELN defects have been observed in AD, FTD, CBD, and PSP, and lysosomal dysfunction was shown to promote the cleavage and neurotoxicity of tau. Moreover, several AD risk genes (e.g., PICALM, GRN, and BIN1) have been associated with dysregulation of AELN in the late-onset sporadic AD. Conversely, tau dissociation from microtubules interferes with retrograde transport of autophagosomes to lysosomes, and that tau fragments can also lead to lysosomal dysfunction. Recent studies suggest that tau is not merely an intra-neuronal protein, but it can be released to brain parenchyma via extracellular vesicles, like exosomes and ectosomes, and thus spread between neurons. Extracellular tau can also be taken up by microglial cells and astrocytes, either being degraded through AELN or propagated via exosomes. This article reviews the complex roles of AELN in the degradation and transmission of tau, potential diagnostic/therapeutic targets and strategies based on AELN-mediated tau clearance and propagation, and the current state of drug development targeting AELN and tau against tauopathies.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "25392495",
+  "title": "ATP13A2/PARK9 regulates secretion of exosomes and α-synuclein.",
+  "journal": "J Neurosci",
+  "year": "2014",
+  "score": 9.9,
+  "abstract": "Kufor-Rakeb syndrome (KRS) is caused by loss-of-function mutations in ATP13A2 (PARK9) and characterized by juvenile-onset parkinsonism, pyramidal signs, and cognitive decline. Previous studies suggested that PARK9 deficiency causes lysosomal dysfunction and &#x3b1;-synuclein (&#x3b1;-syn) accumulation, whereas PARK9 overexpression suppresses toxicity of &#x3b1;-syn. However, the precise mechanism of PARK9 effect on lysosomes and &#x3b1;-syn has been unknown. Here, we found that overexpressed PARK9 localized to multivesicular bodies (MVBs) in the human H4 cell line. The results from patient fibroblasts showed that loss of PARK9 function leads to decreased number of the intraluminal vesicles in MVBs and diminished release of exosomes into culture media. By contrast, overexpression of PARK9 results in increased release of exosomes in H4 cells and mouse primary cortical neurons. Moreover, loss of PARK9 function resulted in decreased secretion of &#x3b1;-syn into extracellular space, whereas overexpressed PARK9 promotes secretion of &#x3b1;-syn, at least in part via exosomes. Finally, we found that PARK9 regulates exosome biogenesis through functional interaction with the endosomal sorting complex required for transport machinery. Together, these data suggest the involvement of PARK9 in the biogenesis of exosomes and &#x3b1;-syn secretion and raise a possibility that disruption of these pathways in patients with KRS contributes to the disease pathogenesis.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "28473749",
+  "title": "Amyloid β-Exposed Human Astrocytes Overproduce Phospho-Tau and Overrelease It within Exosomes, Effects Suppressed by Calcilytic NPS 2143-Further Implications for Alzheimer's Therapy.",
+  "journal": "Front Neurosci",
+  "year": "2017",
+  "score": 9.9,
+  "abstract": "The two main drivers of Alzheimer's disease (AD), amyloid-&#x3b2; (A&#x3b2;) and hyperphosphorylated Tau (p-Tau) oligomers, cooperatively accelerate AD progression, but a hot debate is still ongoing about which of the two appears first. Here we present preliminary evidence showing that Tau and p-Tau are expressed by untransformed cortical adult human astrocytes in culture and that exposure of such cells to an A&#x3b2;42 proxy, A&#x3b2;25-35, which binds the calcium-sensing receptor (CaSR) and activates its signaling, significantly increases intracellular p-Tau levels, an effect CaSR antagonist (calcilytic) NPS 2143 wholly hinders. The astrocytes also release both Tau and p-Tau by means of exosomes into the extracellular medium, an activity that could mediate p-Tau diffusion within the brain. Preliminary data also indicate that exosomal levels of p-Tau increase after A&#x3b2;25-35 exposure, but remain unchanged in cells pre-treated for 30-min with NPS 2143 before adding A&#x3b2;25-35. Thus, our previous and present findings raise the unifying prospect that A&#x3b2;&#x2022;CaSR signaling plays a crucial role in AD development and progression by simultaneously activating (i) the amyloidogenic processing of amyloid precursor holoprotein, whose upshot is a surplus production and secretion of A&#x3b2;42 oligomers, and (ii) the GSK-3&#x3b2;-mediated increased production of p-Tau oligomers which are next released extracellularly inside exosomes. Therefore, as calcilytics suppress both effects on A&#x3b2;42 and p-Tau metabolic handling, these highly selective antagonists of pathological A&#x3b2;&#x2022;CaSR signaling would effectively halt AD's progressive spread preserving patients' cognition and life quality.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "31744532",
+  "title": "Exosome release and neuropathology induced by α-synuclein: new insights into protective mechanisms of Drp1 inhibition.",
+  "journal": "Acta Neuropathol Commun",
+  "year": "2019",
+  "score": 9.9,
+  "abstract": "Targeting alpha-synuclein (&#x3b1;-syn) as a therapeutic strategy for Parkinson's disease (PD) has been intensively pursued largely due to its well-recognized pathogenic role. Since its discovery as the first familial link to PD over two decades ago, this protein has been associated with multiple neurotoxic mechanisms, such as mitochondrial dysfunction and impaired autophagic flux. We report here that blocking dynamin-related protein 1 (Drp1) improved both mitochondrial function and autophagic flux in experimental models of &#x3b1;-syn. Using rat dopaminergic neuronal cells with inducible wild-type human &#x3b1;-syn, we observed excessive mitochondrial fragmentation and increased Drp1 levels 48&#x2009;h after gene induction. Functionally, these cells exhibited lower mitochondrial membrane potential, reduced ATP production rate and mitochondrial spare respiratory capacity, as well as increased levels of mitochondrial reactive oxygen species. To evaluate the protective role of Drp1 inhibition, we used three complementary approaches: gene silencing mediated by siRNA, overexpression of Drp1-dominant negative and the small molecule mitochondrial division inhibitor-1 (mdivi-1). Both morphological and functional defects induced by &#x3b1;-syn were attenuated by these strategies. Importantly, Drp1 inhibition reduced proteinase K-resistant &#x3b1;-syn aggregates. Based on that observation, we investigated the involvement of autophagy. Through a combination of stable autophagy reporter cells and immunoreactivity for LC3 and p62 in neuronal cells with either &#x3b1;-syn overexpression or treatment of human &#x3b1;-syn preformed fibrils (PFF), we observed that Drp1 inhibition abolished autophagic impairment induced by &#x3b1;-syn. Consistent with its role in improving autophagy function, Drp1 inhibition reduced exosome release and spread of &#x3b1;-syn pathology from neurons to neurons and from microglia to neurons. In summary, this study highlights new insights that Drp1 inhibition confers neuroprotection through both mitochondrial and autophagy-lysosomal pathways, further strengthening the therapeutic potential of targeting Drp1.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "35336787",
+  "title": "Small but Mighty-Exosomes, Novel Intercellular Messengers in Neurodegeneration.",
+  "journal": "Biology (Basel)",
+  "year": "2022",
+  "score": 9.9,
+  "abstract": "Exosomes of endosomal origin are one class of extracellular vesicles that are important in intercellular communication. Exosomes are released by all cells in our body and their cargo consisting of lipids, proteins and nucleic acids has a footprint reflective of their parental origin. The exosomal cargo has the power to modulate the physiology of recipient cells in the vicinity of the releasing cells or cells at a distance. Harnessing the potential of exosomes relies upon the purity of exosome preparation. Hence, many methods for isolation have been developed and we provide a succinct summary of several methods. In spite of the seclusion imposed by the blood-brain barrier, cells in the CNS are not immune from exosomal intrusive influences. Both neurons and glia release exosomes, often in an activity-dependent manner. A brief description of exosomes released by different cells in the brain and their role in maintaining CNS homeostasis is provided. The hallmark of several neurodegenerative diseases is the accumulation of protein aggregates. Recent studies implicate exosomes' intercellular communicator role in the spread of misfolded proteins aiding the propagation of pathology. In this review, we discuss the potential contributions made by exosomes in progression of Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis. Understanding contributions made by exosomes in pathogenesis of neurodegeneration opens the field for employing exosomes as therapeutic agents for drug delivery to brain since exosomes do cross the blood-brain barrier.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "37300778",
+  "title": "Live-Imaging Detection of Multivesicular Body-Plasma Membrane Fusion and Exosome Release in Cultured Primary Neurons.",
+  "journal": "Methods Mol Biol",
+  "year": "2023",
+  "score": 9.9,
+  "abstract": "Exosomes represent a class of extracellular vesicles (EVs) derived from the endocytic pathway that is important for cell-cell communication and implicated in the spread of pathogenic protein aggregates associated with neurological diseases. Exosomes are released extracellularly when multivesicular bodies (also known as late endosomes) fuse with the plasma membrane (PM). An important breakthrough in exosome research is the ability to capture MVB-PM fusion and exosome release simultaneously in individual cells using live-imaging microscopy techniques. Specifically, researchers have created a construct fusing CD63, a tetraspanin enriched in exosomes, with the pH-sensitive reporter pHluorin whereby CD63-pHluorin fluorescence is quenched in the acidic MVB lumen and only fluoresces when released into the less acidic extracellular environment. Here, we describe a method using this CD63-pHluorin construct to visualize MVB-PM fusion/exosome secretion in primary neurons using total internal reflection fluorescence (TIRF) microscopy.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "37548944",
+  "title": "Endogenous Alpha-Synuclein is Essential for the Transfer of Pathology by Exosome-Enriched Extracellular Vesicles, Following Inoculation with Preformed Fibrils in vivo.",
+  "journal": "Aging Dis",
+  "year": "2024",
+  "score": 9.9,
+  "abstract": "The main pathological hallmark of Parkinson's disease (PD) and related synucleinopathies is the presence of intracellular proteinaceous aggregates, enriched in the presynaptic protein alpha-Synuclein (&#x3b1;-Syn). &#x3b1;-Syn association with exosomes has been previously documented both as a physiological process of secretion and as a pathological process of disease transmission, however, critical information about the mechanisms governing this interplay is still lacking. To address this, we utilized the &#x3b1;-Syn preformed fibril (PFF) mouse model of PD, as a source of brain-derived exosome-enriched extracellular vesicles (ExE-EVs) and assessed their pathogenic capacity following intrastriatal injections in host wild type (WT) mouse brain. We further investigated the impact of the fibrillar &#x3b1;-Syn on the exosomal cargo independent of the endogenous &#x3b1;-Syn, by isolating ExE-EVs from PFF-injected &#x3b1;-Syn knockout mice. Although PFF inoculation does not alter the morphology, size distribution, and quantity of brain-derived ExE-EVs, it triggers changes in the exosomal proteome related to synaptic and mitochondrial function, as well as metabolic processes. Importantly, we showed that the presence of the endogenous &#x3b1;-Syn is essential for the ExE-EVs to acquire a pathogenic capacity, allowing them to mediate disease transmission by inducing phosphorylated-&#x3b1;-Syn pathology. Notably, misfolded &#x3b1;-Syn containing ExE-EVs when injected in WT mice were able to induce astrogliosis and synaptic alterations in the host brain, at very early stages of &#x3b1;-Syn pathology, preceding the formation of the insoluble &#x3b1;-Syn accumulations. Collectively, our data suggest that exosomal cargo defines their ability to spread &#x3b1;-Syn pathology.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "28711596",
+  "title": "The relevance of contact-independent cell-to-cell transfer of TDP-43 and SOD1 in amyotrophic lateral sclerosis.",
+  "journal": "Biochim Biophys Acta Mol Basis Dis",
+  "year": "2017",
+  "score": 9.6,
+  "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease involving the formation of cytoplasmic aggregates by proteins including TDP-43 and SOD1, in affected cells in the central nervous system (CNS). Pathology spreads from an initial site of onset to contiguous anatomical regions. There is evidence that for disease-associated proteins, including TDP-43 and SOD1, non-native protein conformers can promote misfolding of the natively folded counterparts, and cell-to-cell transfer of pathological aggregates may underlie the spread of the disease throughout the CNS. A variety of studies have demonstrated that SOD1 is released by neuron-like cells into the surrounding culture medium, either in their free state or encapsulated in extracellular vesicles such as exosomes. Extracellular SOD1 can then be internalised by na&#xef;ve cells incubated in this conditioned medium, leading to the misfolding and aggregation of endogenous intracellular SOD1; an effect that propagates over serial passages. A similar phenomenon has also been observed with other proteins associated with protein misfolding and progressive neurological disorders, including tau, &#x3b1;-synuclein and both mammalian and yeast prions. Conditioned media experiments using TDP-43 have been less conclusive, with evidence for this protein undergoing intercellular transfer being less straightforward. In this review, we describe the properties of TDP-43 and SOD1 and look at the evidence for their respective abilities to participate in cell-to-cell transfer via conditioned medium, and discuss how variations in the nature of cell-to-cell transfer suggests that a number of different mechanisms are involved in the spreading of pathology in ALS.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "39794126",
+  "title": "Alpha-Synuclein Inhibits the Secretion of Extracellular Vesicles through Disruptions in YKT6 Lipidation.",
+  "journal": "J Neurosci",
+  "year": "2025",
+  "score": 9.6,
+  "abstract": "Parkinson's disease is characterized by the presence of alpha-synuclein (&#x3b1;-syn) primarily containing Lewy bodies in neurons. Despite decades of extensive research on &#x3b1;-syn accumulation, its molecular mechanisms have remained largely unexplored. Recent studies by us and others have suggested that extracellular vesicles (EVs), especially exosomes, can mediate the release of &#x3b1;-syn from cells and inhibiting this pathway could result in increased intracellular &#x3b1;-syn levels. In this study, we have discovered that elevated levels of &#x3b1;-syn themselves lead to reduced &#x3b1;-syn -containing EVs in &#x3b1;-syn-inducible H4 cells and induced pluripotent stem cell-derived dopaminergic (DA) neurons from both sexes. Our investigations have revealed that the impairment in EV secretion is not due to their generation but rather a consequence of changes in a soluble N-ethylmaleimide-sensitive factor attachment protein receptor protein, YKT6. Specifically, as &#x3b1;-syn levels increase, membrane-associated YKT6 is reduced. Pharmacological inhibition of farnesylation using FTI has led to decreased EV secretion and subsequent elevated levels of &#x3b1;-syn. In summary, our findings suggest that increased levels of &#x3b1;-syn impair YKT6-mediated EV secretion, establishing a detrimental cycle of intracellular &#x3b1;-syn accumulation in human DA neurons.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "26940375",
+  "title": "Exocytosis and Spreading of Normal and Aberrant α-Synuclein.",
+  "journal": "Brain Pathol",
+  "year": "2016",
+  "score": 9.5,
+  "abstract": "It is now established that &#x3b1;-synuclein can be physiologically secreted to the extracellular space. In this sense, mechanisms that govern the secretion of the protein may be of importance in the initiation and progress of synucleinopathies. It is possible that increased secretion may aid the formation of toxic seeds extracellularly. Alternatively, reduced presence of extracellular &#x3b1;-synuclein due to impaired secretion may increase the intracellular load and trigger intracellular seeding. Once outside, &#x3b1;-synuclein can exert various paracrine actions on neighboring cells again by mechanisms that have not been fully elucidated. It has been demonstrated that, when applied extracellularly, &#x3b1;-synuclein species can induce multiple neurotoxic and inflammatory responses, and aid the transmission of pathology between neurons. Still, the exact mechanism(s) by which secreted &#x3b1;-synuclein affects the homeostasis of other neurons is still not well understood. A portion of &#x3b1;-synuclein has been shown to be associated with the surface and lumen of exosomes which can transfer it to the surrounding cells, and potentially trigger seeding. Interestingly, increased exosome release has been linked to pathological situations of lysosomal dysfunction as observed in Parkinson's disease (PD). However, the possibility that the observed &#x3b1;-synuclein pathology spread is attributable to the passive diffusion of the initial injected &#x3b1;-synuclein strains cannot be excluded. Importantly, most of the studies that have so far addressed the role of extracellular &#x3b1;-synuclein have not employed naturally secreted forms of the protein. It is plausible that deregulation in the normal processing of secreted &#x3b1;-synuclein may aid the formation of \"toxic\" species and as such it may also be a causative risk factor for PD. In this capacity, elucidation of the underlying mechanisms that regulate the protein-levels of extracellular &#x3b1;-synuclein becomes essential. Such mechanisms could involve its proteolytic clearance from the extracellular milieu.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "36161717",
+  "title": "Research progress on vesicular trafficking in amyotrophic lateral sclerosis.",
+  "journal": "Zhejiang Da Xue Xue Bao Yi Xue Ban",
+  "year": "2022",
+  "score": 9.5,
+  "abstract": "Vesicular trafficking is a basic physiological process by which vesicles transport materials between cells and environment (intercellular transport) and between different cellular compartments (intracellular trafficking). In recent years, more and more evidences have suggested that vesicular trafficking dysfunction plays a key role in pathogenesis of neurodegenerative diseases. Abnormal vesicular trafficking promotes the propagation of misfolded proteins by mechanisms involving endocytosis, endosomal-lysosomal pathway, endosomal escape and exosome release, leading to further acceleration of disease progression. Amyotrophic lateral sclerosis (ALS), as a neurodegenerative disease, is characterized by the selective death of upper and lower motor neurons. A variety of causative genes for ALS have been implicated in vesicle trafficking dysfunction, such as C9ORF72, TARDBP and SOD1. Therefore, the aggregation and propagation of misfolded proteins may be prevented through regulation of vesicle trafficking-related proteins, thus delay the progression of ALS. A more in-depth understanding of vesicular trafficking in ALS will be helpful in revealing the mechanism and clinical treatment of ALS. This review focuses on molecular mechanisms of vesicular trafficking in ALS, to provide reference for exploring new therapeutic strategies. Vesicular trafficking is a basic physiological process by which vesicles transport materials between cells and environment (intercellular transport) and between different cellular compartments (intracellular trafficking). In recent years, more and more evidences have suggested that vesicular trafficking dysfunction plays a key role in pathogenesis of neurodegenerative diseases. Abnormal vesicular trafficking promotes the propagation of misfolded proteins by mechanisms involving endocytosis, endosomal-lysosomal pathway, endosomal escape and exosome release, leading to further acceleration of disease progression. Amyotrophic lateral sclerosis (ALS), as a neurodegenerative disease, is characterized by the selective death of upper and lower motor neurons. A variety of causative genes for ALS have been implicated in vesicle trafficking dysfunction, such as C9ORF72, TARDBP and SOD1. Therefore, the aggregation and propagation of misfolded proteins may be prevented through regulation of vesicle trafficking-related proteins, thus delay the progression of ALS. A more in-depth understanding of vesicular trafficking in ALS will be helpful in revealing the mechanism and clinical treatment of ALS. This review focuses on molecular mechanisms of vesicular trafficking in ALS, to provide reference for exploring new therapeutic strategies.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "38564092",
+  "title": "Autophagy and exosomes; inter-connected maestros in Alzheimer's disease.",
+  "journal": "Inflammopharmacology",
+  "year": "2024",
+  "score": 9.5,
+  "abstract": "Autophagy is a crucial process involved in the degradation and recycling of cytoplasmic components which are transported to the lysosomal compartment by autophagosomes. Exosomes are an important means of communication and signaling in both normal and diseased states, and they have a significant role in the transmission and propagation of proteins, especially proteins implicated in neurodegenerative disorders. Autophagy may affect exosomal processing, but whether autophagy controls the release of aggregated &#x3b2;-amyloid and tau proteins in exosomes of Alzheimer disease (AD) is unclear. Therefore, our study aimed to investigate how modulating autophagy affects the exosomal release of these proteins in animal models of AD. Isolated exosomes from brain tissues of 48 male albino mice were divided into four groups (Negative control, LPS, rapamycin (RAPA), and chloroquine (CQ). LC3 I and LC3 II as well as A&#x3b2; and Tau proteins levels were determined. All mice undergone Neuro-behavioral tests (Morris Water maze test, Y-maze test, and Novel Object Recognition). Both LPS and CQ groups showed reduced expression levels of LC3 II and LC3 II/LC3 I ratio. In contrast, RAPA group showed a significant increase in both LC3-II expression and LC3-II/LC3-I ratio. The levels of both A&#x3b2; & Tau in exosomes of CQ & LPS groups were higher. While RAPA group showed a significant diminished levels of tau & A&#x3b2; proteins. In conclusion, our findings suggest that autophagy alterations in AD can influence the release of A&#x3b2; and tau proteins through exosomes, which may impact the spread of misfolded proteins in AD. These results highlight a potential innovative therapeutic approach for combating AD.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "28893927",
+  "title": "Mutant Huntingtin Inhibits αB-Crystallin Expression and Impairs Exosome Secretion from Astrocytes.",
+  "journal": "J Neurosci",
+  "year": "2017",
+  "score": 9.3,
+  "abstract": "In the brain, astrocytes secrete diverse substances that regulate neuronal function and viability. Exosomes, which are vesicles produced through the formation of multivesicular bodies and their subsequent fusion with the plasma membrane, are also released from astrocytes via exocytotic secretion. Astrocytic exosomes carry heat shock proteins that can reduce the cellular toxicity of misfolded proteins and prevent neurodegeneration. Although mutant huntingtin (mHtt) affects multiple functions of astrocytes, it remains unknown whether mHtt impairs the production of exosomes from astrocytes. We found that mHtt is not present in astrocytic exosomes, but can decrease exosome secretion from astrocytes in HD140Q knock-in (KI) mice. N-terminal mHtt accumulates in the nuclei and forms aggregates, causing decreased secretion of exosomes from cultured astrocytes. Consistently, there is a significant decrease in secreted exosomes in both female and male HD KI mouse striatum in which abundant nuclear mHtt aggregates are present. Conversely, injection of astrocytic exosomes into the striatum of HD140Q KI mice reduces the density of mHtt aggregates. Further, mHtt in astrocytes decreased the expression of &#x3b1;B-crystallin, a small heat shock protein that is enriched in astrocytes and mediates exosome secretion, by reducing the association of Sp1 with the enhancer of the &#x3b1;B-crystallin gene. Importantly, overexpression of &#x3b1;B-crystallin rescues defective exosome release from HD astrocytes as well as mHtt aggregates in the striatum of HD140Q KI mice. Our results demonstrate that mHtt reduces the expression of &#x3b1;B-crystallin in astrocytes to decrease exosome secretion in the HD brains, contributing to non-cell-autonomous neurotoxicity in HD.SIGNIFICANCE STATEMENT Huntington's disease (HD) is characterized by selective neurodegeneration that preferentially occurs in the striatal medium spiny neurons. Recent studies in different HD mouse models demonstrated that dysfunction of astrocytes, a major type of glial cell, leads to neuronal vulnerability. Emerging evidence shows that exosomes secreted from astrocytes contain neuroprotective cargoes that could support the survival of neighboring neurons. We found that mHtt in astrocytes impairs exosome secretion by decreasing &#x3b1;B-crystallin, a protein that is expressed mainly in glial cells and mediates exosome secretion. Overexpression of &#x3b1;B-crystallin could alleviate the deficient exosome release and neuropathology in HD mice. Our results revealed a new pathological pathway that affects the critical support of glial cells to neurons in the HD brain.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "32526949",
+  "title": "Engineered Extracellular Vesicles/Exosomes as a New Tool against Neurodegenerative Diseases.",
+  "journal": "Pharmaceutics",
+  "year": "2020",
+  "score": 9.3,
+  "abstract": "Neurodegenerative diseases are commonly generated by intracellular accumulation of misfolded/aggregated mutated proteins. These abnormal protein aggregates impair the functions of mitochondria and induce oxidative stress, thereby resulting in neuronal cell death. In turn, neuronal damage induces chronic inflammation and neurodegeneration. Thus, reducing/eliminating these abnormal protein aggregates is a priority for any anti-neurodegenerative therapeutic approach. Although several antibodies against mutated neuronal proteins have been already developed, how to efficiently deliver them inside the target cells remains an unmet issue. Extracellular vesicles/exosomes incorporating intrabodies against the pathogenic products would be a tool for innovative therapeutic approaches. In this review/perspective article, we identify and describe the major molecular targets associated with neurodegenerative diseases, as well as the antibodies already developed against them. Finally, we propose a novel targeting strategy based on the endogenous engineering of extracellular vesicles/exosomes constitutively released by cells of the central nervous system.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "33515645",
+  "title": "Human amylin aggregates release within exosomes as a protective mechanism in pancreatic β cells: Pancreatic β-hippocampal cell communication.",
+  "journal": "Biochim Biophys Acta Mol Cell Res",
+  "year": "2021",
+  "score": 9.3,
+  "abstract": "Pancreatic &#x3b2; cells are essential in the maintenance of glucose homeostasis during the progression to type 2 Diabetes Mellitus (T2DM), generating compensatory hyperinsulinemia to counteract insulin resistance. It is well known, that throughout the process there is an increased mTORC1 signaling pathway, with an impairment in different quality control systems including ubiquitin-proteasome system and autophagy. In addition, under this situation, pancreatic &#x3b2; cells start to accumulate amylin protein (IAPP) in aggregates, and this accumulation contributes to the failure of autophagy, damaging different organelles such as plasma membrane, endoplasmic reticulum, mitochondria, and others. Here, we report that IAPP can be incorporated to multivesicular bodies (MVB) and secreted into exosomes, a mechanism responsible for the exportation of these toxic aggregates as vehicles of cell to cell communication. On this regard, we have demonstrated that the exosomes bearing toxic hIAPP released from pancreatic &#x3b2; cells are capable to induce hyperactivation of mTORC1 signaling, a failure in the autophagic cellular quality control, and favor pro-fission status of the mitochondrial dynamics in hippocampal cells. In summary, our results show that harmful accumulation of hIAPP in pancreatic &#x3b2; cells may be detoxified by the release of exosomes, which may be captured by endocytosis mechanism damaging neuronal hippocampal cells, which suggest an underlying molecular mechanism to the link between type 2 diabetes and neurodegenerative diseases.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "36142663",
+  "title": "Evaluation of Plant Ceramide Species-Induced Exosome Release from Neuronal Cells and Exosome Loading Using Deuterium Chemistry.",
+  "journal": "Int J Mol Sci",
+  "year": "2022",
+  "score": 9.3,
+  "abstract": "The extracellular accumulation of aggregated amyloid-&#x3b2; (A&#x3b2;) in the brain leads to the early pathology of Alzheimer's disease (AD). The administration of exogenous plant-type ceramides into AD model mice can promote the release of neuronal exosomes, a subtype of extracellular vesicles, that can mediate A&#x3b2; clearance. In vitro studies showed that the length of fatty acids in mammalian-type ceramides is crucial for promoting neuronal exosome release. Therefore, investigating the structures of plant ceramides is important for evaluating the potential in releasing exosomes to remove A&#x3b2;. In this study, we assessed plant ceramide species with D-erythro-(4E,8Z)-sphingadienine and D-erythro-(8Z)-phytosphingenine as sphingoid bases that differ from mammalian-type species. Some plant ceramides were more effective than mammalian ceramides at stimulating exosome release. In addition, using deuterium chemistry-based lipidomics, most exogenous plant ceramides were confirmed to be derived from exosomes. These results suggest that the ceramide-dependent upregulation of exosome release may promote the release of exogenous ceramides from cells, and plant ceramides with long-chain fatty acids can effectively release neuronal exosomes and prevent AD pathology.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "30965555",
+  "title": "Extracellular Vesicle as a Source of Alzheimer's Biomarkers: Opportunities and Challenges.",
+  "journal": "Int J Mol Sci",
+  "year": "2019",
+  "score": 9.2,
+  "abstract": "Alzheimer's disease (AD) is a chronic progressive neurodegenerative disease characterized by memory decline and cognitive dysfunction. Although the primary causes of AD are not clear, it is widely accepted that the accumulation of amyloid beta (A&#x3b2;) and consecutive hyper-phosphorylation of tau, synaptic loss, oxidative stress and neuronal death might play a vital role in AD pathogenesis. Recently, it has been widely suggested that extracellular vesicles (EVs), which are released from virtually all cell types, are a mediator in regulating AD pathogenesis. Clinical evidence for the diagnostic performance of EV-associated biomarkers, particularly exosome biomarkers in the blood, is also emerging. In this review, we briefly introduce the biological function of EVs in the central nervous system and discuss the roles of EVs in AD pathogenesis. In particular, the roles of EVs associated with autophagy and lysosomal degradation systems in AD proteinopathy and in disease propagation are discussed. Next, we summarize candidates for biochemical AD biomarkers in EVs, including proteins and miRNAs. The accumulating data brings hope that the application of EVs will be helpful for early diagnostics and the identification of new therapeutic targets for AD. However, at the same time, there are several challenges in developing valid EV biomarkers. We highlight considerations for the development of AD biomarkers from circulating EVs, which includes the standardization of pre-analytical sources of variability, yield and purity of isolated EVs and quantification of EV biomarkers. The development of valid EV AD biomarkers may be facilitated by collaboration between investigators and the industry.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "38702933",
+  "title": "Plasma exosomes impair microglial degradation of α-synuclein through V-ATPase subunit V1G1.",
+  "journal": "CNS Neurosci Ther",
+  "year": "2024",
+  "score": 9.2,
+  "abstract": "Microglia are the main phagocytes in the brain and can induce neuroinflammation. Moreover, they are critical to alpha-synuclein (&#x3b1;-syn) aggregation and propagation. Plasma exosomes derived from patients diagnosed with Parkinson's disease (PD-exo) reportedly evoked &#x3b1;-syn aggregation and inflammation in microglia. In turn, microglia internalized and released exosomal &#x3b1;-syn, enhancing &#x3b1;-syn propagation. However, the specific mechanism through which PD-exo influences &#x3b1;-syn degradation remains unknown. Exosomes were extracted from the plasma of patients with PD by differential ultracentrifugation, analyzed using electron microscopy (EM) and nanoparticle flow cytometry, and stereotaxically injected into the unilateral striatum of the mice. Transmission EM was employed to visualize lysosomes and autophagosomes in BV2 cells, and lysosome pH was measured with LysoSensor Yellow/Blue DND-160. Cathepsin B and D, lysosomal-associated membrane protein 1 (LAMP1), ATP6V1G1, tumor susceptibility gene 101 protein, calnexin, &#x3b1;-syn, ionized calcium binding adaptor molecule 1, and NLR family pyrin domain containing 3 were evaluated using quantitative polymerase chain reaction or western blotting, and &#x3b1;-syn, LAMP1, and ATP6V1G1 were also observed by immunofluorescence. Small interfering ribonucleic acid against V1G1 was transfected into BV2 cells and primary microglia using Lipofectamine&#xae; 3000. A PD mouse model was established via injection with 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) into mice. A lentiviral-mediated strategy to overexpress ATP6V1G1 in the brain of MPTP-treated mice was employed. Motor coordination was assessed using rotarod and pole tests, and neurodegeneration in the mouse substantia nigra and striatum tissues was determined using immunofluorescence histochemical and western blotting of tyrosine hydroxylase. PD-exo decreased the expression of V1G1, responsible for the acidification of intra- and extracellular milieu. This impairment of lysosomal acidification resulted in the accumulation of abnormally swollen lysosomes and decreased lysosomal enzyme activities, impairing lysosomal protein degradation and causing &#x3b1;-syn accumulation. Additionally, V1G1 overexpression conferred the mice neuroprotection during MPTP exposure. Pathogenic protein accumulation is a key feature of PD, and compromised V-type ATPase dysfunction might participate in PD pathogenesis. Moreover, V1G1 overexpression protects against neuronal toxicity in an MPTP-based PD mouse model, which may provide opportunities to develop novel therapeutic interventions for PD treatment.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "37994667",
+  "title": "Identification and Characterization of Tunneling Nanotubes for Intercellular Trafficking.",
+  "journal": "Curr Protoc",
+  "year": "2023",
+  "score": 9.0,
+  "abstract": "Tunneling nanotubes (TNTs) are thin membranous channels providing a direct cytoplasmic connection between remote cells. They are commonly observed in different cell cultures and increasing evidence supports their role in intercellular communication, and pathogen and amyloid protein transfer. However, the study of TNTs presents several pitfalls (e.g., difficulty in preserving such delicate structures, possible confusion with other protrusions, structural and functional heterogeneity, etc.) and therefore requires thoroughly designed approaches. The methods described in this protocol represent a guideline for the characterization of TNTs (or TNT-like structures) in cell culture. Specifically, optimized protocols to (1) identify TNTs and the cytoskeletal elements present inside them; (2) evaluate TNT frequency in cell culture; (3) unambiguously distinguish them from other cellular connections or protrusions; (4) monitor their formation in living cells; (5) characterize TNTs by a micropatterning approach; and (6) investigate TNT ultrastructure by cryo-EM are provided. Finally, this article describes how to assess TNT-mediated cell-to-cell transfer of cellular components, which is a fundamental criterion for identifying functional TNTs. &#xa9; 2023 Wiley Periodicals LLC. Basic Protocol 1: Identification of tunneling nanotubes Alternate Protocol 1: Identifying the cytoskeletal elements present in tunneling nanotubes Alternate Protocol 2: Distinguishing tunneling nanotubes from intercellular bridges formed during cell division Basic Protocol 2: Deciphering tunneling nanotube formation and lifetime by live fluorescent microscopy Alternate Protocol 3: Deciphering tunneling nanotube formation using a live-compatible dye Basic Protocol 3: Assessing tunneling nanotubes functionality in intercellular transfer Alternate Protocol 4: Flow cytometry approach to quantify the rate of vesicle or mitochondria transfer Support Protocol: Controls to support TNT-mediated transfer Basic Protocol 4: Studies of tunneling nanotubes by cell micropatterning Basic Protocol 5: Characterization of the ultrastructure of tunneling nanotubes by cryo-EM.",
+  "source_queries": [
+   "tunneling nanotube amyloid fibril"
+  ]
+ },
+ {
+  "pmid": "29089438",
+  "title": "Human Astrocytes Transfer Aggregated Alpha-Synuclein via Tunneling Nanotubes.",
+  "journal": "J Neurosci",
+  "year": "2017",
+  "score": 8.9,
+  "abstract": "Many lines of evidence suggest that the Parkinson's disease (PD)-related protein &#x3b1;-synuclein (&#x3b1;-SYN) can propagate from cell to cell in a prion-like manner. However, the cellular mechanisms behind the spreading remain elusive. Here, we show that human astrocytes derived from embryonic stem cells actively transfer aggregated &#x3b1;-SYN to nearby astrocytes via direct contact and tunneling nanotubes (TNTs). Failure in the astrocytes' lysosomal digestion of excess &#x3b1;-SYN oligomers results in &#x3b1;-SYN deposits in the trans-Golgi network followed by endoplasmic reticulum swelling and mitochondrial disturbances. The stressed astrocytes respond by conspicuously sending out TNTs, enabling intercellular transfer of &#x3b1;-SYN to healthy astrocytes, which in return deliver mitochondria, indicating a TNT-mediated rescue mechanism. Using a pharmacological approach to inhibit TNT formation, we abolished the transfer of both &#x3b1;-SYN and mitochondria. Together, our results highlight the role of astrocytes in &#x3b1;-SYN cell-to-cell transfer, identifying possible pathophysiological events in the PD brain that could be of therapeutic relevance.SIGNIFICANCE STATEMENT Astrocytes are the major cell type in the brain, yet their role in Parkinson's disease progression remains elusive. Here, we show that human astrocytes actively transfer aggregated &#x3b1;-synuclein (&#x3b1;-SYN) to healthy astrocytes via direct contact and tunneling nanotubes (TNTs), rather than degrade it. The astrocytes engulf large amounts of oligomeric &#x3b1;-SYN that are subsequently stored in the trans-Golgi network region. The accumulation of &#x3b1;-SYN in the astrocytes affects their lysosomal machinery and induces mitochondrial damage. The stressed astrocytes respond by sending out TNTs, enabling intercellular transfer of &#x3b1;-SYN to healthy astrocytes. Our findings highlight an unexpected role of astrocytes in the propagation of &#x3b1;-SYN pathology via TNTs, revealing astrocytes as a potential target for therapeutic intervention.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "29761205",
+  "title": "Cellular mechanisms responsible for cell-to-cell spreading of prions.",
+  "journal": "Cell Mol Life Sci",
+  "year": "2018",
+  "score": 8.9,
+  "abstract": "Prions are infectious agents that cause fatal neurodegenerative diseases. Current evidence indicates that they are essentially composed of an abnormally folded protein (PrPSc). These abnormal aggregated PrPSc species multiply in infected cells by recruiting and converting the host PrPC protein into new PrPSc. How prions move from cell to cell and progressively spread across the infected tissue is of crucial importance and may provide experimental opportunity to delay the progression of the disease. In infected cells, different mechanisms have been identified, including release of infectious extracellular vesicles and intercellular transfer of PrPSc-containing organelles through tunneling nanotubes. These findings should allow manipulation of the intracellular trafficking events targeting PrPSc in these particular subcellular compartments to experimentally address the relative contribution of these mechanisms to in vivo prion pathogenesis. In addition, such information may prompt further experimental strategies to decipher the causal roles of protein misfolding and aggregation in other human neurodegenerative diseases.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "31667556",
+  "title": "Mechanisms of secretion and spreading of pathological tau protein.",
+  "journal": "Cell Mol Life Sci",
+  "year": "2020",
+  "score": 8.9,
+  "abstract": "Accumulation of misfolded and aggregated forms of tau protein in the brain is a neuropathological hallmark of tauopathies, such as Alzheimer's disease and frontotemporal lobar degeneration. Tau aggregates have the ability to transfer from one cell to another and to induce templated misfolding and aggregation of healthy tau molecules in previously healthy cells, thereby propagating tau pathology across different brain areas in a prion-like manner. The molecular mechanisms involved in cell-to-cell transfer of tau aggregates are diverse, not mutually exclusive and only partially understood. Intracellular accumulation of misfolded tau induces several mechanisms that aim to reduce the cellular burden of aggregated proteins and also promote secretion of tau aggregates. However, tau may also be released from cells physiologically unrelated to protein aggregation. Tau secretion involves multiple vesicular and non-vesicle-mediated pathways, including secretion directly through the plasma membrane. Consequently, extracellular tau can be found in various forms, both as a free protein and in vesicles, such as exosomes and ectosomes. Once in the extracellular space, tau aggregates can be internalized by neighboring cells, both neurons and glial cells, via endocytic, pinocytic and phagocytic mechanisms. Importantly, accumulating evidence suggests that prion-like propagation of misfolding protein pathology could provide a general mechanism for disease progression in tauopathies and other related neurodegenerative diseases. Here, we review the recent literature on cellular mechanisms involved in cell-to-cell transfer of tau, with a particular focus in tau secretion.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosomal release tau amyloid",
+   "amyloid aggregate transfer neighboring cells"
+  ]
+ },
+ {
+  "pmid": "36161178",
+  "title": "Membrane interaction to intercellular spread of pathology in Alzheimer's disease.",
+  "journal": "Front Neurosci",
+  "year": "2022",
+  "score": 8.9,
+  "abstract": "Progressive development of pathology is one of the major characteristic features of neurodegenerative diseases. Alzheimer's disease (AD) is the most prevalent among them. Extracellular amyloid-&#x3b2; (A&#x3b2;) plaques and intracellular tau neurofibrillary tangles are the pathological phenotypes of AD. However, cellular and animal studies implicate tau as a secondary pathology in developing AD while A&#x3b2; aggregates is considered as a trigger point. Interaction of A&#x3b2; peptides with plasma membrane (PM) seems to be a promising site of involvement in the events that lead to AD. A&#x3b2; binding to the lipid membranes initiates formation of oligomers of A&#x3b2; species, and these oligomers are known as primary toxic agents for neuronal toxicities. Once initiated, neuropathological toxicities spread in a \"prion-like\" fashion probably through the mechanism of intercellular transfer of pathogenic aggregates. In the last two decades, several studies have demonstrated neuron-to-neuron transfer of neurodegenerative proteins including A&#x3b2; and tau via exosomes and tunneling nanotubes (TNTs), the two modes of long-range intercellular transfer. Emerging pieces of evidence indicate that molecular pathways related to the biogenesis of exosomes and TNTs interface with endo-lysosomal pathways and cellular signaling in connection to vesicle recycling-imposed PM and actin remodulation. In this review, we discuss interactions of A&#x3b2; aggregates at the membrane level and its implications in intercellular spread of pathogenic aggregates. Furthermore, we hypothesize how spread of pathogenic aggregates contributes to complex molecular events that could regulate pathological and synaptic changes related to AD.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "tunneling nanotube amyloid fibril",
+   "intercellular transfer amyloid aggregates",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "30496349",
+  "title": "Apolipoprotein E4 genotype compromises brain exosome production.",
+  "journal": "Brain",
+  "year": "2019",
+  "score": 8.6,
+  "abstract": "In addition to being the greatest genetic risk factor for Alzheimer's disease, expression of the &#x25b;4 allele of apolipoprotein E can lead to cognitive decline during ageing that is independent of Alzheimer's amyloid-&#x3b2; and tau pathology. In human post-mortem tissue and mouse models humanized for apolipoprotein E, we examined the impact of apolipoprotein E4 expression on brain exosomes, vesicles that are produced within and secreted from late-endocytic multivesicular bodies. Compared to humans or mice homozygous for the risk-neutral &#x25b;3 allele we show that the &#x25b;4 allele, whether homozygous or heterozygous with an &#x25b;3 allele, drives lower exosome levels in the brain extracellular space. In mice, we show that the apolipoprotein E4-driven change in brain exosome levels is age-dependent: while not present at age 6 months, it is detectable at 12 months of age. Expression levels of the exosome pathway regulators tumor susceptibility gene 101 (TSG101) and Ras-related protein Rab35 (RAB35) were found to be reduced in the brain at the protein and mRNA levels, arguing that apolipoprotein E4 genotype leads to a downregulation of exosome biosynthesis and release. Compromised exosome production is likely to have adverse effects, including diminishing a cell's ability to eliminate materials from the endosomal-lysosomal system. This reduction in brain exosome levels in 12-month-old apolipoprotein E4 mice occurs earlier than our previously reported brain endosomal pathway changes, arguing that an apolipoprotein E4-driven failure in exosome production plays a primary role in endosomal and lysosomal deficits that occur in apolipoprotein E4 mouse and human brains. Disruption of these interdependent endosomal-exosomal-lysosomal systems in apolipoprotein E4-expressing individuals may contribute to amyloidogenic amyloid-&#x3b2; precursor protein processing, compromise trophic signalling and synaptic function, and interfere with a neuron's ability to degrade material, all of which are events that lead to neuronal vulnerability and higher risk of Alzheimer's disease development. Together, these data suggest that exosome pathway dysfunction is a previously unappreciated component of the brain pathologies that occur as a result of apolipoprotein E4 expression.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "35883513",
+  "title": "Exosomes in Alpha-Synucleinopathies: Propagators of Pathology or Potential Candidates for Nanotherapeutics?",
+  "journal": "Biomolecules",
+  "year": "2022",
+  "score": 8.6,
+  "abstract": "The pathological accumulation of alpha-synuclein governs the pathogenesis of neurodegenerative disorders, such as Parkinson's disease, dementia with Lewy bodies, and multiple system atrophy, collectively termed alpha-synucleinopathies. Alpha-synuclein can be released in the extracellular space, partly via exosomes, and this extracellular protein pool may contribute to disease progression by facilitating the spread of pathological alpha-synuclein or activating immune cells. The content of exosomes depends on their origin and includes specific proteins, lipids, functional mRNAs and various non-coding RNAs. Given their ability to mediate intercellular communication via the transport of multilevel information, exosomes are considered to be transporters of toxic agents. Beyond neurons, glial cells also release exosomes, which may contain inflammatory molecules and this glia-to-neuron or neuron-to-glia transmission of exosomal alpha-synuclein may contribute to the propagation of pathology and neuroinflammation throughout the brain. In addition, as their content varies as per their originating and recipient cells, these vesicles can be utilized as a diagnostic biomarker for early disease detection, whereas targeted exosomes may be used as scaffolds to deliver therapeutic agents into the brain. This review summarizes the current knowledge regarding the role of exosomes in the progression of alpha-synuclein-related pathology and their potential use as biomarkers and nanotherapeutics in alpha-synucleinopathies.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "39698299",
+  "title": "Hijacking intercellular trafficking for the spread of protein aggregates in neurodegenerative diseases: a focus on tunneling nanotubes (TNTs).",
+  "journal": "Extracell Vesicles Circ Nucl Acids",
+  "year": "2023",
+  "score": 8.6,
+  "abstract": "Over the years, the influence of secretory mechanisms on intercellular communication has been extensively studied. In the central nervous system (CNS), both trans-synaptic (neurotransmitter-based) and long-distance (extracellular vesicles-based) communications regulate activities and homeostasis. In less than a couple of decades, however, there has been a major paradigm shift in our understanding of intercellular communication. Increasing evidence suggests that besides secretory mechanisms (via extracellular vesicles), several cells are capable of establishing long-distance communication routes referred to as Tunneling Nanotubes (TNTs). TNTs are membranous bridges classically supported by F-Actin filaments, allowing for the exchange of different types of intracellular components between the connected cells, ranging from ions and organelles to pathogens and toxic protein aggregates. The roles of TNTs in pathological spreading of several neurodegenerative conditions such as Prion diseases, Alzheimer's disease (AD), Parkinson's disease (PD), and Huntington's disease (HD) have been well established. However, the fragile nature of these structures and lack of specific biomarkers raised some skepticism regarding their existence. In this review, we will first place TNTs within the spectrum of intercellular communication mechanisms before discussing their known and hypothesized biological relevance in vitro and in vivo in physiological and neurodegenerative contexts. Finally, we discuss the challenges and promising prospects in the field of TNT studies.",
+  "source_queries": [
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "41463559",
+  "title": "The Impact of Neurotoxin Proteins Trafficked by Primary Cilia and Extracellular Vesicles in Neurodegenerative Diseases.",
+  "journal": "Biology (Basel)",
+  "year": "2025",
+  "score": 8.6,
+  "abstract": "Neurodegenerative diseases (NDDs), including Alzheimer's Disease (AD), Parkinson's Disease (PD), and Huntington's Disease (HD), share pathologic mechanisms including oxidative stress, mitochondrial dysfunction, and protein aggregation. However, they differ in age of onset and clinical progression. Emerging evidence highlights primary cilia (PC) as a key regulator of neuronal aging and the progression of these diseases. Dysfunctional PC may impair key signaling pathways, such as Sonic Hedgehog (Shh) and Wnt, promote oxidative stress, mitochondrial damage, and epigenetic instability. PC may also influence intercellular communication by regulating the biogenesis of exosomes and modulating tunneling nanotube (TNT) formation, both of which propagate toxic proteins between neurons. Mechanistically, the regulation of ciliary length is disrupted in AD, which leads to ciliary dysfunction that interferes with signaling pathways and promotes the aggregation of amyloid-beta. This amyloid-beta is then propagated through TNTs and exosomes, spreading neuronal damage. In PD, the accumulation of alpha-synuclein (&#x3b1;-syn) also impairs cilia function, thereby compromising the cell's response to oxidative stress. This results in the formation of abnormal TNTs and defective exosome-mediated clearance, ultimately contributing to neurodegeneration. Similarly, the mutant huntingtin protein aggregates within primary cilia in HD, morphologically disrupting them by obstructing intraflagellar transport. Damaged cilia are also associated with increased TNT formation and the exosomal release of toxic proteins, which leads to mitochondrial and epigenetic instability, ultimately promoting neuronal aging. Together, targeting ciliary function and its downstream regulation of TNTs and exosomes may provide a novel approach for slowing or halting disease progression across neurodegenerative diseases.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "tunneling nanotube amyloid fibril",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "35144097",
+  "title": "TRPMLs and TPCs: Targets for lysosomal storage and neurodegenerative disease therapy?",
+  "journal": "Cell Calcium",
+  "year": "2022",
+  "score": 8.4,
+  "abstract": "Neurodegenerative diseases (ND) pose a serious health burden to society and healthcare systems alike, with increasing incidence rates especially within aging populations. Alzheimer's disease (AD) is the most prevalent type of ND or dementia, followed by Parkinson's disease (PD), multiple sclerosis, amyotrophic lateral sclerosis, and Huntington's disease. Progressive neurological dysfunction and regional neuronal loss constitute the common characteristics of ND. Many ND are accompanied by accumulation of protein aggregates such as extracellular amyloid-&#x3b2; (in AD), intraneuronal hyper-phosphorylated tau (in AD), or &#x3b1;-synuclein (in PD). Two main systems are responsible for the clearance of damaged, dysfunctional or senescent proteins inside cells: the autophagy-lysosomal pathway and the ubiquitin-proteasome system. The importance of lysosomes in neurodegenerative processes is further highlighted by clinical phenotypes of lysosomal storage disorders (LSDs), comprising more than 70 inheritable diseases caused by mutations in lysosomal enzymes or lysosomal membrane proteins, often resulting in severe neurodegeneration. Dysfunctional lysosomal proteins and enzymes result in the lysosomal accumulation of undigested macromolecules, e.g. lipids, glycoproteins, glycosaminoglycans, or gangliosides. Defects in intracellular transport pathways involving endosomes and lysosomes are increasingly recognized as drivers of neurodegenerative disease pathology including AD and PD. Thus, accumulation of damaged proteins and organelles (e.g. mitochondria) in neurons and glial cells overwhelms the capacity of intracellular recycling and degradation mechanisms, exacerbating disease pathology. Endolysosomal ion channels have recently been established as important regulators of lysosomal exocytosis, ion homeostasis/pH, endolysosomal trafficking, fusion and fission, and autophagy. In particular two non-selective endolysosomal cation channel families, the mucolipin/TRPML/MCOLN channels and the two-pore channels/TPCs will be discussed here as potential pharmacological targets for LSD/ND treatment.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ]
+ },
+ {
+  "pmid": "26561744",
+  "title": "The regulation of exosome function in the CNS: implications for neurodegeneration.",
+  "journal": "Swiss Med Wkly",
+  "year": "2015",
+  "score": 8.3,
+  "abstract": "Exosomes are nanovesicles, generally 50 to 90 nm in diameter, that correspond to the intraluminal vesicles of the endosomal multivesicular bodies and are secreted upon fusion of multivesicular bodies with the plasma membrane. Their molecular content is highly selected and includes not only specific proteins and lipids, but also RNA species, such as messenger RNAs (mRNAs) and microRNAs (miRNAs), which are delivered and active in target cells. As they are released in body fluids, exosomes can shuttle molecules for long distances. In the CNS they have been shown to regulate neuronal development and regeneration, and to modulate synaptic functions. In neurodegenerative diseases, they have an important role in propagating neurotoxic misfolded protein from one cell to another and, as recent data show, possibly other molecules contributing to neurotoxicity. Some exosomal lipids such as gangliosides GM1 and GM3 enhance the aggregation of alpha-synuclein, and RNA exosomal cargo is also altered during pathologies such as Alzheimer's disease, prion diseases and amyotrophic lateral sclerosis. The aim of this review is to focus on the regulation of CNS exosomal function and highlight pathways that might have a role in the neurodegenerative process. The identification of the novel exosomal molecules involved in neurodegenerative diseases could provide important insights into the pathogenesis and contribute to the finding of novel diagnostic biomarkers and therapeutic approaches.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "28059146",
+  "title": "Influenza virus exploits tunneling nanotubes for cell-to-cell spread.",
+  "journal": "Sci Rep",
+  "year": "2017",
+  "score": 8.3,
+  "abstract": "Tunneling nanotubes (TNTs) represent a novel route of intercellular communication. While previous work has shown that TNTs facilitate the exchange of viral or prion proteins from infected to na&#xef;ve cells, it is not clear whether the viral genome is also transferred via this mechanism and further, whether transfer via this route can result in productive replication of the infectious agents in the recipient cell. Here we present evidence that lung epithelial cells are connected by TNTs, and in spite of the presence of neutralizing antibodies and an antiviral agent, Oseltamivir, influenza virus can exploit these networks to transfer viral proteins and genome from the infected to na&#xef;ve cell, resulting in productive viral replication in the na&#xef;ve cells. These observations indicate that influenza viruses can spread using these intercellular networks that connect epithelial cells, evading immune and antiviral defenses and provide an explanation for the incidence of influenza infections even in influenza-immune individuals and vaccine failures.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "31405314",
+  "title": "The multiple roles of exosomes in Parkinson's disease: an overview.",
+  "journal": "Immunopharmacol Immunotoxicol",
+  "year": "2019",
+  "score": 8.3,
+  "abstract": "The extracellular vesicles (EVs) represent a relatively new field of research in neurodegenerative disease and they are thought to be one of the ways that neurodegenerative pathologies, such as Parkinson's Disease (PD), spread in the brain. EVs are membrane vesicles released from cells into the extracellular space and they are produced by all cells of the nervous tissue. The classification of the vesicle subtypes comprises exosomes, microvesicles/microparticles, apoptotic bodies. EVs change in number and content in response to environmental conditions and may function as shuttles for the delivery of cargo between cells. Recent data suggest that exosomes secreted by both activated microglia and neurons play an important role in &#x3b1;-synuclein (&#x3b1;-syn) spreading and increase of neuroinflammation, thus exacerbating neuronal dysfunction and disease progression. &#x3b1;-syn is a presynaptic protein secreted by neurons in small amounts, and it is the main component of Lewy bodies, one of the histopathological features of PD. Several factors have shown to induce and/or modulate &#x3b1;-syn structure and oligomerization in vitro. Under pathological conditions, progressive accumulation of &#x3b1;-syn and the formation of oligomers have been proposed to play a critical role in the pathogenesis of PD. This review gives an overview about the multiple roles of exosomes in PD, despite their role in the progression of neurodegeneration, exosomes could represent a specific drug delivery tool for a difficult target such as the brain, which poses an obstacle to most drugs and they could also represent new biomarkers to track the progression of PD.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "41750139",
+  "title": "Tunneling Nanotubes in Astrocyte-Neuron Crosstalk: From Intercellular Communication and Pathological Spread to Mechanobiological and Bio-Inspired Approaches.",
+  "journal": "Brain Sci",
+  "year": "2026",
+  "score": 8.3,
+  "abstract": "Tunneling nanotubes (TNTs) are dynamic cell surface conduits that enable direct transfer of ions, signaling molecules, and organelles. They have emerged as a key mechanism of intercellular communication, complementing classical pathways such as synapses and paracrine signaling. In the central nervous system (CNS), TNTs exhibit a functional duality, particularly under aging and stress, where TNT-mediated exchange may shift from protective to maladaptive. On one hand, TNTs support homeostatic functions, ranging from mitochondrial transfer to stem cell-mediated rescue and astrocyte-neuron metabolic support. On the other hand, they facilitate the spread of prions and neurodegenerative protein aggregates, such as Tau and &#x3b1;-synuclein, with astrocytes playing a regulatory role. Despite rapid advances, TNT research faces challenges from conceptual heterogeneity and experimental standardization, especially in complex tissues such as the CNS. Recent mechanobiological and bio-inspired approaches, including force-based assays and three-dimensional culture models, provide new insights into TNT formation, stability, and cargo transport, extending beyond neural systems. This review offers an integrative synthesis of molecular, structural, and mechanobiological principles underlying TNT-mediated communication, emphasizing astrocyte-neuron crosstalk, while proposing validation criteria to support rigor, reproducibility, and cross-study comparability. TNTs thus emerge as dynamic, context-dependent interfaces with broad relevance to neurodegeneration, cancer, and biomedical applications.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "41997082",
+  "title": "Translational advances of exosomes in neurodegeneration towards precision healthcare: From biomarkers to therapeutic frontiers.",
+  "journal": "Biomed Pharmacother",
+  "year": "2026",
+  "score": 8.3,
+  "abstract": "Exosomes are nanoscale extracellular vesicles (EVs) that mediate intercellular communication and carry proteins, lipids, mRNAs, and non-coding RNAs reflective of their parental cells. Their biogenesis, molecular composition, and ability to traverse physiological barriers, including the blood-brain barrier, position exosomes as powerful candidates for biomarker development and therapeutic delivery in neurodegenerative diseases (NDDs). In Alzheimer's disease, Parkinson's disease, multiple sclerosis, and prion disorders, exosomes not only mirror pathological processes but actively participate in the propagation of misfolded proteins and neuroinflammatory signals through cell-type-specific vesicle subpopulations. This review synthesises current advances in exosome biology, cargo sorting, release mechanisms, and pathophysiological roles in the central nervous system, with emphasis on how neuron-, astrocyte-, and microglia-derived exosomes diverge in their cargo profiles and functional consequences across diseases. We highlight disease-specific exosomal signatures, including amyloid-&#x3b2; (A&#x3b2;), tau, &#x3b1;-synuclein, myelin proteins, prion proteins (PrP) and regulatory microRNAs. We evaluate emerging technologies such as microfluidic isolation, single-vesicle analysis, and multi-omics profiling that are accelerating biomarker discovery, and review exosome-based therapeutic strategies, including native stem cell-derived exosomes and surface-engineered vesicles loaded with neuroprotective miRNAs, small molecules, and gene-editing cargo. We address critical unmet challenges in translating these approaches to the clinic, including scalable and standardised production, incomplete pharmacokinetic /pharmacodynamic characterisation in preclinical models, immunogenicity and off-target safety concerns, and the absence of specific regulatory guidance for EV drug products. Together, these insights highlight the transformative potential of exosomes as both precision diagnostic tools and disease-modifying therapeutic platforms for NDDs.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons",
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "43111475",
+  "title": "Neurotropic HSV-1 infection-derived Trojan exosomes in Alzheimer's disease: Emerging links between Extracellular vesicles and Neurodegeneration.",
+  "journal": "J Neurovirol",
+  "year": "2026",
+  "score": 8.3,
+  "abstract": "Alzheimer's disease (AD) is a progressive neurodegenerative disorder characterized by amyloid-&#x3b2; (A&#x3b2;) deposition, tau hyperphosphorylation, synaptic dysfunction, chronic neuroinflammation, and neuronal loss. Increasing evidence suggests that herpes simplex virus (HSV), particularly through latent infection and periodic reactivation, may contribute to AD pathogenesis. This review highlights the emerging role of Trojan exosomes as critical mediators linking HSV persistence with neurodegeneration. HSV-infected cells release exosomes carrying viral DNA, latency-associated transcripts (LATs), viral microRNAs, inflammatory mediators, mitochondrial DNA, and pathogenic host proteins including A&#x3b2; and phosphorylated tau. These exosomes can cross the blood-brain barrier, facilitate intercellular communication, and activate innate immune pathways, including Toll-like receptors (TLRs), cGAS-STING, NF-&#x3ba;B, and the NLRP3 inflammasome, thereby amplifying neuroinflammation and accelerating AD-associated pathology. The review also discusses how aging-associated immunosenescence, inflammaging, mitochondrial dysfunction, impaired autophagy and blood-brain barrier disruption enhance the pathogenic effects of Trojan exosomes, creating a self-perpetuating cycle of neuronal injury and cognitive decline. Additionally, the diagnostic potential of exosome-derived proteins, microRNAs, viral nucleic acids, mitochondrial DNA, and inflammatory biomarkers in liquid biopsy is summarized. This review further discusses the translational challenges of HSV-associated EV-based approaches, including biomarker specificity, EV heterogeneity, discrimination from virions, methodological standardization, and clinical validation. Finally, emerging therapeutic strategies targeting viral infection, exosome biogenesis, inflammasome signaling, cGAS-STING modulation, and engineered exosomes are discussed, highlighting Trojan exosomes as promising biomarkers and therapeutic targets for Alzheimer's disease.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "32350025",
+  "title": "The GTPase Rab27b regulates the release, autophagic clearance, and toxicity of α-synuclein.",
+  "journal": "J Biol Chem",
+  "year": "2020",
+  "score": 8.1,
+  "abstract": "&#x3b1;-Synuclein (&#x3b1;syn) is the primary component of proteinaceous aggregates termed Lewy bodies that pathologically define synucleinopathies including Parkinson's disease (PD) and dementia with Lewy bodies (DLB). &#x3b1;syn is hypothesized to spread through the brain in a prion-like fashion by misfolded protein forming a template for aggregation of endogenous &#x3b1;syn. The cell-to-cell release and uptake of &#x3b1;syn are considered important processes for its prion-like spread. Rab27b is one of several GTPases essential to the endosomal-lysosomal pathway and is implicated in protein secretion and clearance, but its role in &#x3b1;syn spread has yet to be characterized. In this study, we used a paracrine &#x3b1;syn in vitro neuronal model to test the impact of Rab27b on &#x3b1;syn release, clearance, and toxicity. shRNA-mediated knockdown (KD) of Rab27b increased &#x3b1;syn-mediated paracrine toxicity. Rab27b reduced &#x3b1;syn release primarily through nonexosomal pathways, but the &#x3b1;syn released after Rab27b KD was of higher-molecular-weight species, as determined by size-exclusion chromatography. Rab27b KD increased intracellular levels of insoluble &#x3b1;syn and led to an accumulation of endogenous light chain 3 (LC3)-positive puncta. Rab27b KD also decreased LC3 turnover after treatment with an autophagosome-lysosome fusion inhibitor, chloroquine, indicating that Rab27b KD induces a defect in autophagic flux. Rab27b protein levels were increased in brain lysates obtained from postmortem tissues of individuals with PD and DLB compared with healthy controls. These data indicate a role for Rab27b in the release, clearance, and toxicity of &#x3b1;syn and, ultimately, in the pathogenesis of synucleinopathies.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "27715442",
+  "title": "Tunneling nanotubes: A possible highway in the spreading of tau and other prion-like proteins in neurodegenerative diseases.",
+  "journal": "Prion",
+  "year": "2016",
+  "score": 7.9,
+  "abstract": "The mechanisms of intercellular spreading of amyloidogenic proteins involved in neurodegenerative diseases have yet to be fully elucidated. While secretion has been implicated in the transfer of many proteins, including prions and &#x3b1;-synuclein, tunneling nanotubes (TNTs) have also been demonstrated for prions and mutant Huntingtin. Here, we provide further evidence that Tau aggregates, which have been demonstrated to predominantly be transferred via secretion, can also be found in TNTs. Additionally, cells that have taken up Tau have increased TNT formation. Coupled with previous evidence that other amyloidogenic aggregates also induce TNT formation we propose that misfolded protein aggregates can, through a common mechanism, promote the formation of TNTs and thereby their own intercellular transfer, contributing to the propagation of pathology.",
+  "source_queries": [
+   "tunneling nanotube prion transfer",
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "29700113",
+  "title": "Autophagy regulates exosomal release of prions in neuronal cells.",
+  "journal": "J Biol Chem",
+  "year": "2018",
+  "score": 7.9,
+  "abstract": "Prions are protein-based infectious agents that autocatalytically convert the cellular prion protein PrPC to its pathological isoform PrPSc Subsequent aggregation and accumulation of PrPSc in nervous tissues causes several invariably fatal neurodegenerative diseases in humans and animals. Prions can infect recipient cells when packaged into endosome-derived nanoparticles called exosomes, which are present in biological fluids such as blood, urine, and saliva. Autophagy is a basic cellular degradation and recycling machinery that also affects exosomal processing, but whether autophagy controls release of prions in exosomes is unclear. Our work investigated the effect of autophagy modulation on exosomal release of prions and how this interplay affects cellular prion infection. Exosomes isolated from cultured murine central neuronal cells (CAD5) and peripheral neuronal cells (N2a) contained prions as shown by immunoblotting for PrPSc, prion-conversion activity, and cell culture infection. We observed that autophagy stimulation with the mTOR inhibitor rapamycin strongly inhibited exosomal prion release. In contrast, inhibition of autophagy by wortmannin or CRISPR/Cas9-mediated knockout of the autophagy protein Atg5 (autophagy-related 5) greatly increased the release of exosomes and exosome-associated prions. We also show that a difference in exosomal prion release between CAD5 and N2a cells is related to differences at the level of basal autophagy. Taken together, our results indicate that autophagy modulation can control lateral transfer of prions by interfering with their exosomal release. We describe a novel role of autophagy in the prion life cycle, an understanding that may provide useful targets for containing prion diseases.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "30093536",
+  "title": "14-3-3 Proteins Reduce Cell-to-Cell Transfer and Propagation of Pathogenic α-Synuclein.",
+  "journal": "J Neurosci",
+  "year": "2018",
+  "score": 7.9,
+  "abstract": "&#x3b1;-Synuclein (&#x3b1;syn) is the key protein that forms neuronal aggregates in the neurodegenerative disorders Parkinson's disease (PD) and dementia with Lewy bodies. Recent evidence points to the prion-like spread of &#x3b1;syn from one brain region to another. Propagation of &#x3b1;syn is likely dependent on release, uptake, and misfolding. Under normal circumstances, this highly expressed brain protein functions normally without promoting pathology, yet the underlying endogenous mechanisms that prevent &#x3b1;syn spread are not understood. 14-3-3 proteins are highly expressed brain proteins that have chaperone function and regulate protein trafficking. In this study, we investigated the potential role of the 14-3-3 proteins in the regulation of &#x3b1;syn spread using two models of &#x3b1;syn spread. In a paracrine &#x3b1;syn model, 14-3-3&#x3b8; promoted release of &#x3b1;syn complexed with 14-3-3&#x3b8;. Despite higher amounts of released &#x3b1;syn, extracellular &#x3b1;syn showed reduced oligomerization and seeding capability, reduced internalization, and reduced toxicity in primary mixed-gender mouse neurons. 14-3-3 inhibition reduced the amount of &#x3b1;syn released, yet released &#x3b1;syn was more toxic and demonstrated increased oligomerization, seeding capability, and internalization. In the preformed fibril model, 14-3-3 &#x3b8; reduced &#x3b1;syn aggregation and neuronal death, whereas 14-3-3 inhibition enhanced &#x3b1;syn aggregation and neuronal death in primary mouse neurons. 14-3-3s blocked &#x3b1;syn spread to distal chamber neurons not exposed directly to fibrils in multichamber, microfluidic devices. These findings point to 14-3-3s as a direct regulator of &#x3b1;syn propagation, and suggest that dysfunction of 14-3-3 function may promote &#x3b1;syn pathology in PD and related synucleinopathies.SIGNIFICANCE STATEMENT Transfer of misfolded aggregates of &#x3b1;-synuclein from one brain region to another is implicated in the pathogenesis of Parkinson's disease and other synucleinopathies. This process is dependent on active release, internalization, and misfolding of &#x3b1;-synuclein. 14-3-3 proteins are highly expressed chaperone proteins that interact with &#x3b1;-synuclein and regulate protein trafficking. We used two different models in which toxicity is associated with cell-to-cell transfer of &#x3b1;-synuclein to test whether 14-3-3s impact &#x3b1;-synuclein toxicity. We demonstrate that 14-3-3&#x3b8; reduces &#x3b1;-synuclein transfer and toxicity by inhibiting oligomerization, seeding capability, and internalization of &#x3b1;-synuclein, whereas 14-3-3 inhibition accelerates the transfer and toxicity of &#x3b1;-synuclein in these models. Dysfunction of 14-3-3 function may be a critical mechanism by which &#x3b1;-synuclein propagation occurs in disease.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "39830834",
+  "title": "Brain penetration of peripheral extracellular vesicles from Alzheimer's patients and induction of microglia activation.",
+  "journal": "J Extracell Biol",
+  "year": "2025",
+  "score": 7.9,
+  "abstract": "Alzheimer's disease (AD) is an age-related neurodegenerative pathology. Brain-derived extracellular vesicles (EVs) have been demonstrated to be implicated in AD pathogenesis by facilitating the propagation of Tau, amyloid-&#x3b2; and inflammatory cytokines. However, the impact of peripheral EVs (pEVs) in AD pathogenesis remains poorly investigated. The objective of our study was to compare the passage of pEVs from adults, cognitively healthy elderly, and AD patients through the blood-brain barrier (BBB), to evaluate their uptake in the brain and to assess their impact on the microglia activity using in vitro and in vivo models. To this end, pEVs were enriched, characterized, and fluorescently labelled. The passage of pEVs through the endothelial bEnd.3 cells was studied in a Transwell device with either neuronal or microglia cells seeded at the bottom of the well. Following the internalization of pEVs from AD patients, microglia adopted an amoeboid morphology and released a heightened level of pro-inflammatory cytokine IL-6. To further assess their in vivo transport across the BBB, pEVs were injected into the blood circulation of 2-days post-fertilization Tg(flk1:EGFP) zebrafish. The biodistribution of pEVs was monitored at 1 and 24&#xa0;h post-injection using confocal microscopy. We demonstrated that pEVs traverse the BBB by transcytosis and subsequently diffuse progressively into the brain. pEVs were then internalized by neuronal and radial glial cells as seen in Tg(huc:EGFP) and Tg(gfap:EGFP) zebrafish, respectively. Additional experiments were performed with the intrahippocampal injection of pEVs in the mouse, indicating their spreading throughout the brain and their uptake by neuronal and glial cells. These findings contribute to novel insights into the fate of pEVs following their passage through the BBB in vitro and in vivo, and demonstrate for the first time that pEVs from AD patients affect microglia activity. This suggests a potential mechanism through which peripheral tissue cues may contribute to AD pathogenesis.",
+  "source_queries": [
+   "amyloid fibril transcytosis",
+   "amyloid beta endothelial transcytosis brain"
+  ]
+ }
+]

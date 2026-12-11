@@ -1,0 +1,173 @@
+{
+ "note": "Ручной вклад Europe PMC (добор без кавычек): разбор epmc_scored.json, аннотации в epmc_manual_review.txt. Включены 4 работы; обзоры и нерелевантные исключены.",
+ "included": [
+  {
+   "pmid": "41820341",
+   "title": "Impaired alpha-Synuclein aggregate clearance in neuronal cells drive their spread to microglia through tunneling nanotubes.",
+   "journal": "Nat Commun",
+   "year": "2026",
+   "object_type": "фибрилла",
+   "object_detail": "агрегаты альфа-синуклеина, накопленные в нейронах (форма не характеристизована)",
+   "cell_model": "человеческие нейрональные и микроглиальные клеточные линии + iPSC-производные нейроны и микроглия",
+   "processes": [
+    "межклеточный перенос через TNT",
+    "эндосомально-лизосомальная маршрутизация"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "ингибирование аутофагии (подавление клиренса агрегатов); состав в аннотации не раскрыт",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "человеческие линии + iPSC, независимая модель от типовых мышиных",
+   "quote": "perturbing aggregate clearance via autophagy inhibition enhances TNT-mediated transfer of alpha-Syn from neuronal cells to microglia",
+   "exclude_reason": null,
+   "source": "europe_pmc"
+  },
+  {
+   "pmid": "40183375",
+   "title": "The Alzheimer's Disease Gene SORL1 Regulates Lysosome Function in Human Microglia.",
+   "journal": "Glia",
+   "year": "2025",
+   "object_type": "фибрилла",
+   "object_detail": "фибриллярный A-beta1-42 и синаптосомы",
+   "cell_model": "hiPSC-производные микроглиеподобные клетки (hMGL), SORL1-дефицитные",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "другие описанные процессы"
+   ],
+   "confirmation": [
+    "Г",
+    "В"
+   ],
+   "inhibitors_targets": "ингибиторов нет; потеря функции SORL1 (генетическое выключение)",
+   "evidence_level": "прямое",
+   "route_overlap": true,
+   "lab_independence": "независимая модель (iPSC-микроглия человека)",
+   "quote": "Phagocytic uptake of fibrillar amyloid beta 1-42 ... is increased in SORLA-deficient hMGLs, but due to reduced lysosomal degradation, these substrates aberrantly accumulate in lysosomes",
+   "exclude_reason": null,
+   "source": "europe_pmc"
+  },
+  {
+   "pmid": "27424880",
+   "title": "Proteolysis of alpha-synuclein fibrils in the lysosomal pathway limits induction of inclusion pathology.",
+   "journal": "J Neurochem",
+   "year": "2017",
+   "object_type": "фибрилла",
+   "object_detail": "преформированные амилоидные фибриллы альфа-синуклеина (PFF)",
+   "cell_model": "клеточная модель в аннотации не указана (in vitro, включение эндогенного альфа-синуклеина)",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "внутриклеточная локализация и перемещение"
+   ],
+   "confirmation": [
+    "В"
+   ],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "не указано",
+   "quote": "Exogenous alpha-synuclein fibrils efficiently attached to cell membranes and were subsequently internalized and degraded within the endosomal/lysosomal system",
+   "exclude_reason": null,
+   "source": "europe_pmc"
+  },
+  {
+   "pmid": "34290084",
+   "title": "Monoamine Oxidase-B Inhibition Facilitates alpha-Synuclein Secretion In Vitro and Delays Its Aggregation in rAAV-Based Rat Models of Parkinson's Disease.",
+   "journal": "J Neurosci",
+   "year": "2021",
+   "object_type": "фибрилла",
+   "object_detail": "дезинтегрирующийся нерастворимый альфа-синуклеин (форма не характеристизована)",
+   "cell_model": "SH-SY5Y (человеческая нейробластома); частично данные in vivo (rAAV-крысы)",
+   "processes": [
+    "другие описанные процессы"
+   ],
+   "confirmation": [
+    "Г",
+    "И"
+   ],
+   "inhibitors_targets": "сегегилин, разагилин (ингибиторы MAO-B), TVP-1022 (S-изомер, неактивный контроль); пробенецид и глибурид (ABC-транспортёры); брефельдин А (ER/Гольджи); нокдаун MAO-B siRNA",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "человеческая клеточная линия + отдельная крысиная модель",
+   "quote": "MAO-B inhibition ... facilitated the secretion of detergent-insoluble alpha-syn protein ... blocked by probenecid and glyburide, which inhibit ATP-binding cassette (ABC) transporter function",
+   "exclude_reason": null,
+   "source": "europe_pmc"
+  }
+ ],
+ "excluded_top": [
+  {
+   "pmid": "29904030",
+   "reason": "обзор: modes ... are discussed"
+  },
+  {
+   "pmid": "43031886",
+   "reason": "обзор: This review examines"
+  },
+  {
+   "pmid": "42973848",
+   "reason": "обзор: This review examines"
+  },
+  {
+   "pmid": "40065324",
+   "reason": "обзор: In this review"
+  },
+  {
+   "pmid": "42093006",
+   "reason": "обзор (обзор аутофагово-лизосомального пути)"
+  },
+  {
+   "pmid": "42504872",
+   "reason": "обзор (unconventional protein secretion)"
+  },
+  {
+   "pmid": "42277898",
+   "reason": "обзор (TNT: recent progress)"
+  },
+  {
+   "pmid": "28241427",
+   "reason": "обзор (Potential Modes of Intercellular alpha-Synuclein Transmission)"
+  },
+  {
+   "pmid": "40873013",
+   "reason": "по аннотации — ткань постмортем людей, клеточная модель не указана"
+  },
+  {
+   "pmid": "37935871",
+   "reason": "судьба коацервата после поглощения клеткой не прослеживается (химическое высвобождение груза, тромб-таргетинг)"
+  },
+  {
+   "pmid": "42959301",
+   "reason": "коацерват-протоклетки для трансплантации митохондрий, не фибриллы/судьба коацервата в клетке"
+  },
+  {
+   "pmid": "42293142",
+   "reason": "объект — экзосомы плазмы доноров, не фибриллы/коацерваты"
+  },
+  {
+   "pmid": "40943598",
+   "reason": "мочевые экзосомы, нефрология — не относится"
+  },
+  {
+   "pmid": "42712434",
+   "reason": "библиометрический обзор"
+  },
+  {
+   "pmid": "41599177",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "40565291",
+   "reason": "обзор (экзосомы и микробиота)"
+  },
+  {
+   "pmid": "41613186",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "41406219",
+   "reason": "аннотация-анонс (комментарий), не первичная работа"
+  }
+ ]
+}

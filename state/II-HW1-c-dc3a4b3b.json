@@ -1,0 +1,15 @@
+{
+  "project_id": "II-HW1",
+  "card_id": "c-dc3a4b3b",
+  "training_status": "done",
+  "researcher_watch": {
+    "phase": "report",
+    "tick": 2,
+    "last_check": "2026-12-11 (закрытие карточки, МСК)",
+    "last_summary": "Таблица A: 53 работы (44 фибриллы, 9 коацерватов); verify_table ALL PASS (13 проверок); матрица 6x2, сопоставимых строк 3, доли 1.00 vs 0.00, бейзлайн 5/53=0.094; графики evidence_by_process/direct_share/confirmation_methods в assets/; §4.1/§4.2 записаны, §3.1 [x] x5, §3.2 заполнен; ревью критиков 4+1 запущено"
+  },
+  "debugger": {
+    "last_check": "2026-12-10: Europe PMC в основном проходе дал 0 hits — фразы в кавычках при живом API; добор без кавычек выполнен (1023 новых)",
+    "pending_recommendation": null
+  }
+}

@@ -1,0 +1,507 @@
+[
+ {
+  "pmid": "41303497",
+  "title": "Intracellular Transport of Monomeric Peptides, (Poly)Peptide-Based Coacervates and Fibrils: Mechanisms and Prospects for Drug Delivery.",
+  "journal": "Int J Mol Sci",
+  "year": "2025",
+  "score": 9.6,
+  "abstract": "Peptides are emerging as versatile platforms in medicine, serving as therapeutic agents, diagnostic probes, and drug delivery vehicles. Their physical state-in a form of monomeric cell-penetrating peptides (CPPs), liquid-like coacervates, or solid amyloid fibrils-critically determines their interaction with cell surfaces and subsequent intracellular trafficking pathways. While the transport of CPPs has been extensively studied, the mechanisms governing the cellular uptake of peptide-based coacervates and fibrils are less understood. This review summarizes the current understanding of the intracellular transport mechanisms of all three distinct peptide states and their complexes or conjugates with cargo molecules. We examine a range of pathways, including direct membrane translocation, several endocytosis subtypes, and phagocytosis-like transport. Particular attention is given to unique aspects observed exclusively for CPPs, coacervates, or fibrils. Further verification and detailed characterization of internalization mechanisms are crucial for the rational design of next-generation peptide-based carriers that allow for precise cargo delivery and therapeutic efficacy.",
+  "source_queries": [
+   "peptide coacervate intracellular trafficking",
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "42975275",
+  "title": "Peptide Coacervates with Cathepsin B-Triggered Intracellular Cargo Release.",
+  "journal": "ACS Nano",
+  "year": "2026",
+  "score": 9.6,
+  "abstract": "Understanding the molecular grammar of liquid-liquid phase separation has enabled rational design of peptide coacervates as intracellular therapeutic carriers with tunable viscoelasticity, controlled cargo partitioning, and enhanced cellular uptake. However, sequence-level determinants governing coacervate disassembly remain poorly characterized. Encoding protease-recognition motifs within phase-separating peptides offers controlled, localized catalytic disassembly without requiring global perturbation via macroscopic triggers such as pH, ionic strength, temperature, or redox potential. Yet, enzymatic cleavage of coacervates is spatially biased and constrained by limited enzyme partitioning, restricted substrate accessibility, and altered kinetics relative to the dilute phase. Here, we test whether the lysosomal protease cathepsin B (CatB)&#x2500;often upregulated in cancer cells&#x2500;acts on coacervates assembled from phase-separating peptides encoding CatB-recognition motifs to enable intracellular cargo release in cancer cells. Common CatB-recognition motifs (GFLG and EVCit), developed for linker-based delivery systems under dilute conditions, preserved phase separation but exhibited poor CatB-triggered cleavage and cargo release. In contrast, a de novo motif, FRFV, designed from CatB subsite preferences, retained catalytic activity as confirmed by mass spectrometry and enabled protease-triggered cargo release in vitro and in cancer cells. Thus, protease-recognition motifs require reevaluation within dense-phase architectures to enable efficient intracellular cargo release through coacervate disassembly.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "41451635",
+  "title": "Redox-Responsive Peptide Coacervates for Enhanced mRNA Delivery and Intracellular Release.",
+  "journal": "ACS Nano",
+  "year": "2026",
+  "score": 8.9,
+  "abstract": "Efficient and safe Messenger RNA (mRNA) delivery remains a central challenge in nucleic acid therapeutics. While lipid nanoparticles dominate clinically, their biosafety concerns and poor endosomal escape hinder broader application. Phase-separating peptides (PSPs) offer a biocompatible alternative, but often lack structural stability and precise control over intracellular release. In this study, HBpep-SS4 was developed as a chemically defined coacervate system with intrinsic redox-responsiveness encoded by tandem cysteines in its peptide sequence. This minimalist, single-component design eliminates the need for postsynthetic modifications or protein conjugations, simplifying the synthesis process and reducing potential toxicity. HBpep-SS4 forms stable coacervates capable of encapsulating >95% mRNA and retains responsiveness to glutathione, enabling cytosolic RNA release. It delivers a broad spectrum of RNA cargos&#x2500;including linear, circular, and self-amplifying RNAs (&#x223c;9700 nt)&#x2500;and achieves high transfection efficiency across multiple cell lines. Functionally, it supports genome editing via SpCas9 mRNA/sgRNA delivery, reaching 86.0% EGFP disruption and 72.5% editing at the HBB locus. Mechanistic studies reveal that HBpep-SS4 enters cells via phagocytosis and bypasses endosomal trafficking, disassembling in reductive environments without toxic byproducts. Building on these findings, HBpep-SS4 was designed with primary sequence-encoded environmental responsiveness, enabling integration of structure, function, and redox sensitivity within a single peptide-based system. Embedding functional reactivity into the peptide backbone supports glutathione-triggered disassembly, which may contribute to improved safety, manufacturing scalability, and potential applicability in RNA-based delivery platforms.",
+  "source_queries": [
+   "peptide coacervate intracellular trafficking"
+  ]
+ },
+ {
+  "pmid": "41738074",
+  "title": "Coacervate-Mediated Lysosome-Targeting Antibody Delivery for Protein Degradation.",
+  "journal": "Adv Sci (Weinh)",
+  "year": "2026",
+  "score": 8.9,
+  "abstract": "Selective recognition of cancer-associated proteins (CAPs) by antibodies, followed by their delivery into the intracellular organelle, the lysosome, results in targeted degradation of CAPs and suppresses the growth of cancer cells. Translocating the antibody-CAP complex across the plasma membrane is, however, nontrivial. Phase-separating molecules are known to form membrane-translocating coacervates that can encapsulate proteins and transport them into the cytoplasm. Nevertheless, these coacervates generally lack the ability to guide the cargo to the lysosome. Here, we seal this gap and develop lysosome-targeting coacervates by tailoring a tetrapeptide into a phase-separating, coacervate-forming peptide. In the aqueous solution, the peptide derivative forms microdroplets, or coacervates, through liquid-liquid phase separation (LLPS), which spontaneously enter cells and colocalize with the lysosome; hence, these coacervates are referred to as Lysosome-Sorting Peptide Coacervates or LSP-Coa. We show that LSP-Coa can encapsulate proteins, facilitate the translocation of antibody-CAP complexes to the lysosome, and enable the degradation of membrane-bound CAPs - a mechanism we call Coacervate-mediated Lysosome-targeting Protein Degradation, or CoaLPD. Using the CoaLPD technology, we successfully degraded HER2 and EGFR in cancer cells and in tumor-bearing mice, showcasing its potential use as an anticancer treatment. The LSP-Coa system also increases the efficacy of PROTAC degradation through enhanced lysosomal uptake. Taken together, we present the design of lysosomal-targeting coacervates and demonstrate their use as vehicles for lysosome-specific antibody delivery and for the selective degradation of CAPs, thereby validating the CoaLPD strategy as a potential anticancer treatment.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "42288302",
+  "title": "Peptide-amphiphile complex coacervates for high-capacity genetic material delivery under physiological conditions.",
+  "journal": "Acta Biomater",
+  "year": "2026",
+  "score": 5.6,
+  "abstract": "The clinical translation of gene therapies using non-viral delivery vectors remains constrained by challenges to reconcile high cargo capacity, biological stability, and safe intracellular release, particularly for large genetic constructs and barrier-protected tissues such as the retina in the eye. Here, we report a peptide-based complex coacervate platform that leverages liquid-liquid phase separation to overcome these limitations through a minimalistic, yet programmable molecular design. By integrating sequence-encoded peptide interactions with the biologically derived amphiphilic modulator sodium deoxycholate, we engineer coacervates that are stabilized by a combination of electrostatic, aromatic, and hydrophobic interactions. These hybrid peptide coacervates form spontaneously under physiological conditions and are compatible with a broad range of cargos, including small dyes, peptides, and multi-kilobase plasmid DNAs. Critically, the coacervates display a balance between extracellular stability and intracellular responsiveness: they remain structurally robust across wide ionic, thermal, and pH conditions, as well as serum protein environments, yet undergo controlled disassembly in response to intracellular cues, enabling efficient cytosolic release of cargo without reliance on endosomal acidification or disruptive escape agents. In biologically stringent models, including human retinal pigment epithelial monolayers, the platform preserves epithelial barrier integrity, exhibits negligible hemolysis, and achieves effective transgene expression for plasmid DNA cargos up to 9.3 kb. Beyond ocular applications, these hybrid complex coacervates provide a generalizable framework for next-generation non-viral vectors capable of bridging the translational gap between small-RNA therapeutics and emerging large-gene modalities. STATEMENT OF SIGNIFICANCE: This work presents a designed peptide-based complex coacervate platform that advances liquid-liquid phase separation (LLPS) materials from conceptual soft matter to functionally validated intracellular delivery systems. In the current work, coacervates were engineered with tailored peptide sequences and amphiphilic modulators to enhance extracellular stability, cellular uptake, and controlled cytosolic release of gene cargo, including multi-kilobase plasmid DNA, in both permissive and challenging cellular models. The system demonstrates functionality under physiologically relevant ionic strengths, serum exposure, and epithelial barriers, and enables proof-of-function expression of target genes, establishing a clear application intent beyond fundamental materials behavior.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "4550608",
+  "title": "Cholesterol metabolism in the macrophage. 3. Ingestion and intracellular fate of cholesterol and cholesterol esters.",
+  "journal": "J Exp Med",
+  "year": "1972",
+  "score": 5.3,
+  "abstract": "Phagocytosis of cholesterol-containing particles resulted in the formation of an intralysosomal cholesterol compartment. Cholesterol was excreted out of the macrophage with a single exponential rate which depended on the concentration of acceptor lipoproteins in the medium. Exchange kinetics performed on cells which had ingested particulate cholesterol suggested that excretion occurred by the same mechanism as exchange. Cholesterol esters as particulate albumin coacervates were taken up by macrophages and hydrolyzed by a lysosomal cholesterol esterase with optimal activity at pH 4.0. Cholesteryl linoleate was hydrolyzed much more readily than cholesteryl palmitate. The amount of cholesterol esterase and its specific activity increased during the in vitro cultivation of macrophages. Intralysosomally, cholesteryl linoleate and palmitate were hydrolyzed to free cholesterol which was excreted from the macrophage and recovered in the medium. Since cholesteryl linoleate was hydrolyzed more rapidly than free cholesterol was excreted into the medium, free cholesterol accumulated intralysosomally. Cholesteryl palmitate was hydrolyzed more slowly, and the rate of hydrolysis was limiting for excretion of the free cholesterol from within the lysosome.",
+  "source_queries": [
+   "coacervate endocytosis intracellular fate"
+  ]
+ },
+ {
+  "pmid": "39572548",
+  "title": "Phase-separating peptide coacervates with programmable material properties for universal intracellular delivery of macromolecules.",
+  "journal": "Nat Commun",
+  "year": "2024",
+  "score": 5.3,
+  "abstract": "Phase-separating peptides (PSPs) self-assembling into coacervate microdroplets (CMs) are a promising class of intracellular delivery vehicles that can release macromolecular modalities deployed in a wide range of therapeutic treatments. However, the molecular grammar governing intracellular uptake and release kinetics of CMs remains elusive. Here, we systematically manipulate the sequence of PSPs to unravel the relationships between their molecular structure, the physical properties of the resulting CMs, and their delivery efficacy. We show that a few amino acid alterations are sufficient to modulate the viscoelastic properties of CMs towards either a gel-like or a liquid-like state as well as their binding interaction with cellular membranes, collectively enabling to tune the kinetics of intracellular cargo release. We also demonstrate that the optimized PSPs CMs display excellent transfection efficiency in hard-to-transfect cells such as primary fibroblasts and immune cells. Our findings provide molecular guidelines to precisely program the material properties of PSP CMs and achieve tunable cellular uptake and release kinetics depending on the cargo modality, with broad implications for therapeutic applications such as protein, gene, and immune cell therapies.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "40642324",
+  "title": "Peptide coacervates as intracellular delivery vehicles for synergistic cancer photothermal- and chemo-therapies.",
+  "journal": "APL Bioeng",
+  "year": "2025",
+  "score": 5.3,
+  "abstract": "Intracellular delivery of large molecular weight therapeutics poses a significant challenge in targeted cancer therapy, as conventional delivery vehicles often fail to achieve efficient cellular uptake and controlled release. This study presents a solution using GW26 coacervate microdroplets (CMs), a peptide-based system, as a dual-function platform that not only facilitates the controlled release of therapeutic cargos but also enhances cancer cell death through photothermal therapy (PTT). GW26 CMs exhibit high recruiting efficiency of photothermal (PT) materials-chlorin e6 (Ce6) and gold nanorods-with over 80% efficiency. These CMs demonstrate high cellular uptake in tumor cells, with 98% of CT26 colon carcinoma cells successfully internalizing Ce6-loaded CMs. Upon near-infrared laser irradiation, the PT materials generate localized heat within the therapeutic range for PTT, triggering coacervate disassembly, concomitant cargo release, and death of different human cancer cells, including cervical cancer cells HeLa, colon cancer cells HCT116, and colorectal adenocarcinoma cells HT29. The co-recruitment of the cytotoxic protein saporin enables synergistic PT and chemotherapeutic cancer treatments among all these cells, further enhancing the therapeutic effect, in some cases exhibiting a near-complete loss in cell viability. This approach combines efficient recruitment, controlled cargo release, and enhanced therapeutic efficacy, positioning GW26 CMs as a promising platform for multimodal cancer therapies.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "41616891",
+  "title": "Sulfatase-responsive phase-separating peptide coacervates target stress granules to reverse sorafenib resistance in hepatocellular carcinoma.",
+  "journal": "Acta Biomater",
+  "year": "2026",
+  "score": 5.3,
+  "abstract": "Acquired drug resistance in hepatocellular carcinoma (HCC) hinders the clinical therapeutic efficacy of various drugs, but efficient intervention strategies remain scarce. In this study, we reported a coacervate-fusion strategy for inhibiting membraneless organelle stress granules (SGs) via stimuli-induced peptide droplets to reverse sorafenib resistance (SFR) in HCC. SGs are coacervated from translation-stalled mRNAs and RNA-binding proteins, including Ras-GAP SH3 domain-binding proteins (G3BPs), and play a critical role in SFR. The peptide droplets YsF-LSG are formed by liquid-liquid separation (LLPS) of the sulfatase-responsive peptides YsF and YsF-FGDF containing the G3BP ligand. Characterizations in solution reveal that, upon exposure to arylsulfatase A (ARSA), the peptides YsF and YsF-FGDF undergo LLPS and form agglomerate droplets YsF-LSG. Investigations of HCC-SFR cells confirm that the YsF-LSG mixtures are efficiently internalized via clathrin-mediated endocytosis, experience ARSA-responsive hydrolysis in lysosomes and lysosomal escape, and undergo in situ LLPS into droplets. Notably, in situ-formed coacervates YsF-LSG recruit G3BP2 and target SGs with high tumor permeability. YsF-LSG coacervates enhance sorafenib-triggered apoptosis by relieving SGs-mediated inhibition of p38-Caspase-3 signaling and thus reversing SFR of HCC cells. Further investigations in HCC cell-derived xenograft (CDX) models confirm that YsF-LSG peptide coacervates significantly reverse SFR through SGs-targeting and apoptosis-restoring mechanisms. Critically, the combination of the YsF-LSG peptide coacervates with sorafenib more effectively inhibits HCC-SFR growth and has a stronger antitumor effect accompanied by good biosafety. This study highlights the reversal of HCC-SFR via fusion between internal and external coacervates, offering a new approach for overcoming cancer drug resistance. STATEMENT OF SIGNIFICANCE: Design and application of peptide-based coacervates targeting SGs to overcome drug resistance have rarely been studied. Combining the advantages of in situ formulation of coacervate peptide droplets with SGs-targeting property, we developed YsF-LSG peptide mixtures that target SGs through in situ sulfatase-responsive LLPS into droplets for reversing the SFR of HCC. YsF-LSG peptide mixtures present high tumor-permeability and SGs-coalescence potential, undergo CME-involved uptake, experience ARSA sulfatase-responsivity and lysosomal escape, and exhibit potent tumor-killing advantage in HCC-SFR cells and CDX mice model. YsF-LSG peptide mixtures reverse SFR of HCC through G3BP2-recruited, SGs-targeting and apoptosis-restored mechanisms. This provides a new strategy for developing enzyme-induced LLPS peptide coacervates with drug resistance-reversal capacity.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "41886264",
+  "title": "Facile synthesis of redox-responsive peptide coacervates for cytosolic protein delivery.",
+  "journal": "Org Biomol Chem",
+  "year": "2026",
+  "score": 5.3,
+  "abstract": "Histidine-rich peptide (HBpep) coacervates are promising intracellular delivery vehicles due to their excellent cellular uptake. However, cargo release usually relies on redox-responsive motifs linked to lysine side chains via multi-step and complex organic reactions. Here, we report a new design that directly introduces a disulfide bond into the phase-separating peptide backbone to simplify synthesis. This disulfide bond is cleaved in the reducing cytosol, producing two short peptide fragments that trigger coacervate disassembly and cargo release. A series of peptide derivatives were synthesized, and peptide derivative 6 showed optimal delivery performance, efficiently delivering eGFP and various other proteins into multiple cell lines. This strategy not only simplifies synthesis but also provides a more convenient and cost-effective disassembly mechanism for coacervate-based biomolecule delivery.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "42126794",
+  "title": "Oligopeptides/DNA Coacervate Droplets as Macromolecular Delivery Microcarriers.",
+  "journal": "Adv Sci (Weinh)",
+  "year": "2026",
+  "score": 5.3,
+  "abstract": "Macromolecular therapeutics demonstrate significant advantages and potential for treating diverse diseases. However, their intrinsic physicochemical properties often hinder the selection of suitable carriers for efficient intracellular delivery. Here, we develop coacervates formed via liquid-liquid phase separation of oligopeptides and DNA as macromolecular carriers for cellular membrane translocation. These materials enable the efficient recruitment and release of biomacromolecules, including proteins and enzymes. Notably, our experimental data suggest that their uptake may not be entirely identical to classical endocytic pathways and instead involves cholesterol-dependent lipid raft interactions, indicating a mechanism that may be distinct from canonical clathrin-mediated endocytosis. Upon reaching the cytoplasm, the DNA component of the coacervates is degraded by intracellular DNA-processing enzymes, leading to coacervate disassembly and subsequent release of the therapeutic macromolecules. Together, these coacervates establish a generalizable platform for intracellular delivery of macromolecular therapeutics, integrating membrane translocation with programmable cytosolic release.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "39214144",
+  "title": "Cellular Uptake of Phase-Separating Peptide Coacervates.",
+  "journal": "Adv Sci (Weinh)",
+  "year": "2024",
+  "score": 4.3,
+  "abstract": "Peptide coacervates self-assembling via liquid-liquid phase separation are appealing intracellular delivery vehicles of macromolecular therapeutics (proteins, DNA, mRNA) owing to their non-cytotoxicity, high encapsulation capacity, and efficient cellular uptake. However, the mechanisms by which these viscoelastic droplets cross the cellular membranes remain unknown. Here, using multimodal imaging, data analytics, and biochemical inhibition assays, we identify the key steps by which droplets enter the cell. We find that the uptake follows a non-canonical pathway and instead integrates essential features of macropinocytosis and phagocytosis, namely active remodeling of the actin cytoskeleton and appearance of filopodia-like protrusions. Experiments using giant unilamellar vesicles show that the coacervates attach to the bounding membrane in a charge- and cholesterol-dependent manner but do not breach the lipid bilayer barrier. Cell uptake in the presence of small molecule inhibitors - interfering with actin and tubulin polymerization - confirm the active role of cytoskeleton remodeling, most prominently evident in electron microscopy imaging. These findings suggest a peculiar internalization mechanism for viscoelastic, glassy coacervate droplets combining features of non-specific uptake of fluids by macropinocytosis and particulate uptake of phagocytosis. The broad implications of this study will enable to enhance the efficacy and utility of coacervate-based strategies for intracellular delivery of macromolecular therapeutics.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "39651133",
+  "title": "Delivery of Peptide Coacervates to Form Stable Interaction Hubs in Cells.",
+  "journal": "bioRxiv",
+  "year": "2024",
+  "score": 4.3,
+  "abstract": "Cells contain membrane-bound and membraneless organelles that operate as spatially distinct biochemical niches. However, these subcellular reaction centers lose fidelity with aging and as a result of disease. A grand challenge for biomedicine is restoring or augmenting cellular functionalities. Although commonly tackled by gene replacement therapy, an excited new strategy is the delivery of protein-based materials that can directly interact with and alter biological networks inside a cell. In this study we sought to develop long-lasting materials capable of cellular uptake and incorporation, akin to an artificial organelle or intracellular interaction hub. Drawing inspiration from protein-based membranelles organelles, we developed a new delivery method to transplant micron size peptide-based compartments into living cells. We determined conditions to form large stable coacervates that are efficiently taken up by a variety of useful cell types and demonstrate their intracellular stability over time. We developed tools to enhance the extent and spatial organization of cargo loading into these coacervates, including co-assembly of nanobodies that selectively bind to targets of interest. Combining them together, we demonstrate successful targeting of GFP protein inside cells. These results represent an important first step toward the development of deliverable synthetic organelles that can be fabricated in vitro and taken up by cells for applications in cell engineering and regenerative medicine.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "40304302",
+  "title": "Engineered Peptide Coacervates Enable Efficient Intracellular Delivery of the MYC Inhibitor omoMYC.",
+  "journal": "Mol Pharm",
+  "year": "2025",
+  "score": 4.3,
+  "abstract": "Intracellular delivery is a bottleneck in the development of therapeutic peptides and proteins. Here, we demonstrate the efficient delivery of omoMYC, the first MYC inhibitor in clinical trials, using HBpep-SP, an engineered peptide forming liquid-liquid phase-separated coacervates. HBpep-SP coacervates facilitate efficient cellular uptake and intracellular delivery of the omoMYC peptide at concentrations lower than those required for spontaneous uptake. Strikingly, omoMYC coacervates result in reduced proliferation and apoptosis induction in the low c-MYC expressing cell lines HEK293 and SH-SY5Y cells, but not in HeLa and SK-N-BE(2) cells with high c-MYC/MYCN expression, respectively, suggesting that endogenous MYC/N levels may impact the effects of omoMYC. Importantly, our approach bypasses the need for cell penetration-enhancing chemical modifications, offering a novel strategy for the investigation of peptide drug mechanisms in therapeutic development.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "40401326",
+  "title": "Biomimetic Coacervates Protocells for Dual Delivery Pathways and Apoptosis/Pyroptosis Based Drug-Free Therapeutics.",
+  "journal": "Small",
+  "year": "2025",
+  "score": 4.3,
+  "abstract": "Current drug delivery still faces the challenge of limited capacity of loading cargos and the risk of undesired drug leakage before reaching the target sites, limiting its therapeutic efficacy. As an alternative, liquid-liquid phase separation-based coacervates protocells may facilitate cellular uptake and improve organelle-targeted delivery efficiency. Here, a drug-free protocell system is proposed by using peptide-polyphenol network shells wrapped nucleic acid coacervates (NC@PPNs), which can specifically and sequentially target breast cancer cells and their organelles. The rapid cellular uptake behaviors of NC@PPNs are found through both endocytosis and cholesterol-dependent pathways. NC@PPNs may induce decreasing mitochondrial membrane potential, increasing intracellular ROS levels, and decreasing ATP levels, eventually inhibiting cell migration and apoptosis by mitochondria dysfunction. Interestingly, NC@PPNs can also induce endoplasmic reticulum swelling and trigger pyroptosis pathways. The cell death mechanism is evidenced by RNA sequencing analysis. Eventually, the dual cell death routines by NC@PPNs enhance the in vivo anti-tumor efficacy. This strategy may open a new avenue in the field of drug-free tumor therapy by nanoscale coacervates.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "40587246",
+  "title": "Polyethylene-Glycol-Conjugated Peptide Coacervates with Tunable Size for Intracellular mRNA Delivery.",
+  "journal": "ACS Nano",
+  "year": "2025",
+  "score": 4.3,
+  "abstract": "Coacervate microdroplets (CMs), formed through liquid-liquid phase separation (LLPS) of biomacromolecules, hold significant potential for biomedical applications such as intracellular delivery vehicles or enhanced microcatalytic reactors. However, their micrometer size and tendency to coalesce are sometimes deemed unsuitable for those applications. Here, we introduce a strategy to control the size and stability of peptide-based coacervates derived from histidine-rich beak peptides (HBpep) by conjugating the peptides with poly(ethylene glycol) (PEG) and preparing mixtures of PEGylated and non-PEGylated HBpep. PEGylation introduces steric hindrance, stabilizing the coacervates in the nanoscale size range with controlled size distribution depending on the PEGylated-to-non-PEGylated peptide ratio, but initially affects cellular uptake and cargo recruitment of the resultant coacervate nanodroplets (CNs). By incorporating positively charged residues into the peptide sequence, mRNA recruitment and intracellular delivery abilities of CNs are restored. Furthermore, PEG-stabilized CNs exhibit improved cellular uptake and mRNA transfection at the physiological temperature of 37 &#xb0;C. This approach expands the molecular design of LLPS-based delivery systems with potential for targeted in vivo applications and also highlights opportunities for adapting coacervate-based technologies in catalysis and bioreactors.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "41311961",
+  "title": "Phase-Separated Coacervates of Low-Molecular-Weight Compounds for Cytosolic Delivery and Disease Treatment.",
+  "journal": "JACS Au",
+  "year": "2025",
+  "score": 4.3,
+  "abstract": "Liquid-liquid phase separation (LLPS)-driven coacervate droplets, formed by the self-assembly of phase-separating molecules, have emerged as a new platform for the intracellular delivery of macromolecular therapeutics such as antibodies, plasmids, and mRNA. Their appeal lies in their high loading capacity, low cytotoxicity, and high cellular uptake efficiency. Beyond traditional polymer and protein systems, recent advances have demonstrated that low-molecular-weight compounds, including peptides and small molecules, can also form functional coacervates. In this perspective, we will discuss and elucidate the possible mechanisms underlying coacervate cellular uptake and highlight their applications in macromolecular delivery and disease therapy. We also provide our perspective on future research directions and translational opportunities. By critically evaluating these aspects, we aim to bridge fundamental insights with translational potential while providing a promising strategy in disease treatment.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "41629306",
+  "title": "Delivery of peptide coacervates to form stable interaction hubs in cells.",
+  "journal": "Nat Commun",
+  "year": "2026",
+  "score": 4.3,
+  "abstract": "Cells contain membrane-bound and membraneless organelles that operate as spatially distinct biochemical niches. However, these reaction centers lose fidelity due to aging or diseases. A grand challenge for biomedicine is restoring or augmenting cellular functionalities. An excited strategy is the delivery of protein-based materials that can directly interact with cellular biological networks. In this study, we sought to develop long-lasting materials capable of cellular uptake, akin to intracellular interaction hubs. We develop a delivery method to efficiently transplant stable micron-size peptide-based compartments into living cells. By loading coacervates with nanobodies and bioPROTACs, we demonstrate successful target sequestration of natively expressed GFP to our synthetic hubs, and function as bioreactors to selectively degrade GFP inside human cells. These results represent an important step toward the development of synthetic organelles that can be fabricated in vitro and taken up by cells for applications in cell engineering and regenerative medicine.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "42687065",
+  "title": "αB-crystallin elastin-like polypeptides for sustained ocular drug delivery.",
+  "journal": "Drug Deliv Transl Res",
+  "year": "2026",
+  "score": 3.2,
+  "abstract": "The unfolded protein response (UPR) has been mechanistically implicated in multiple ocular disorders, including age-related macular degeneration (AMD). Therapeutic intervention using an &#x3b1;B-crystallin-derived 'mini-cry' chaperone peptide has potential to restore proteostasis; however, its low molecular weight results in rapid ocular clearance. To prolong mini-cry's ocular effects, our team linked it with elastin-like polypeptides (ELPs). ELPs are thermoresponsive polymers that phase-separate into microscale coacervates. Provided ELPs do not interfere with biological activity, cry-ELPs could prolong intraocular retention and improve therapeutic effect. This study compares two cry-ELPs (cry-SI and cry-V96) designed to phase-separate following intravitreal administration. First, chaperone activity was assessed using tau protein aggregation assays, demonstrating that cry-V96 exhibited superior inhibition of tau seeding and fibril disaggregation. Second, modulation of the UPR was assessed in human retinal pigment epithelium cells using tunicamycin-induced stress. Both constructs suppressed PERK/ATF-4/CHOP signaling, with cry-V96 showing the most robust attenuation of ER stress. Third, cellular uptake and subcellular localization were analyzed by biochemical fractionation and Western blotting, revealing enhanced cellular uptake and association and stress-dependent nuclear localization of cry-ELPs, compared to controls. Fourth, the lead construct, cry-V96, was evaluated in vivo in rabbit eyes, where it formed a sustained intravitreal depot, exhibited prolonged retention, and showed no evidence of ocular toxicity by fluorescence imaging and optical coherence tomography (OCT). Finally, proteomic profiling using liquid chromatography-tandem mass spectrometry (LC-MS/MS) identified 59 proteins selectively enriched by cry-V96, implicating pathways involved in proteostasis, intracellular trafficking, and stress adaptation. Collectively, these findings establish cry-ELPs as multifunctional molecules that combine potent chaperone activity with sustained ocular delivery, providing a promising strategy for targeting UPR dysregulation in AMD and related degenerative diseases.",
+  "source_queries": [
+   "peptide coacervate intracellular trafficking",
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "3348959",
+  "title": "Ceroid accumulation by murine peritoneal macrophages exposed to artificial lipoproteins: ultrastructural observations.",
+  "journal": "Br J Exp Pathol",
+  "year": "1988",
+  "score": 2.6,
+  "abstract": "Murine resident peritoneal macrophages were maintained in cell culture in a medium containing 10% lipoprotein-deficient fetal calf serum to which various artificial lipoprotein particles (coacervates of lipid and bovine serum albumin) had been added. The uptake and intracellular fate of these particles was studied by electron microscopy. The appearance of material accumulating within the cells varied according to the nature of the lipid component of the ingested particles. Lipids which are readily oxidised (cholesteryl linoleate, cholesteryl arachidonate, trilinolein) were associated with the formation of ceroid within membrane-bound structures. Less readily oxidized lipids (cholesteryl oleate, triolein) were not associated with ceroid accumulation but instead the cells contained numerous nonmembrane-bound lipid inclusions. The appearances of the ceroid within the murine peritoneal macrophages are similar to those of ceroid in macrophages in human atherosclerotic lesions.",
+  "source_queries": [
+   "coacervate endocytosis intracellular fate"
+  ]
+ },
+ {
+  "pmid": "39832748",
+  "title": "Phase-separating Pt(IV)-graft-glycopeptides sequentially sensing pH and redox for deep tumor penetration and targeting chemotherapy.",
+  "journal": "J Control Release",
+  "year": "2025",
+  "score": 2.3,
+  "abstract": "Active-targeting nanomedicines have been widely employed in cancer treatment for increasing therapeutic index. However, the limited permeability caused by the binding site barrier (BSB) and size hindrances compromises their clinical antitumor efficacy in patients. Herein, learning from the liquid-liquid phase separation (LLPS) of bio-macromolecules, we report phase-separating glycopeptides (HEP) from polyhistidine (PHis) grafted hyaluronic acid (HA), which can sense the tumor extracellular pH and concomitantly overcome size and BSB dilemmas for enhanced tumor penetration. HEP aggregates into nanodroplets in solution at neutral pH. Upon reaching the acidic extracellular environment of tumors, the pH-responsive PHis triggers a phase separation, converting the coacervate nanodroplets into monomeric glycopeptides. This enables HEP conjugated with the platinum prodrug (HEPPt) to deeply penetrate into tumors by overcoming the BSB effect arising from the interaction between nanodroplets and cluster of differentiation 44 (CD44), as well as resolving the size challenges. Moreover, HEPPt in monomeric states exhibits promoted cellular uptake after pH-triggered phase separation, attributed to the transmembrane effect of exposed PHis. Subsequently, the rapid release of Pt(II), triggered by tumor intracellular reducing environment, exerts excellent antitumor activity. The phase-separating glycopeptides represent a promising platform for improving tumor penetration and intracellular delivery of therapeutic agents.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "38905721",
+  "title": "Finding ways into the cytosol: Peptide-mediated approaches for delivering proteins into cells.",
+  "journal": "Curr Opin Chem Biol",
+  "year": "2024",
+  "score": 1.6,
+  "abstract": "The delivery of functional proteins, including antibodies, into cells opens up many opportunities to regulate cellular events, with significant implications for studies in chemical biology and therapeutics. The inside of cells is isolated from the outside by the cell membrane. The hydrophilic nature of proteins prevents direct permeation of proteins through the cell membrane by passive diffusion. Therefore, delivery routes using endocytic uptake followed by endosomal escape have been explored. Alternatively, delivery concepts using transient permeabilization of cell membranes or effective promotion of endocytic uptake and endosomal escape using modified membrane-lytic peptides have been reported in recent years. Non-canonical protein delivery concepts, such as the use of liquid droplets or coacervates, have also been proposed. This review highlights some of the topics in peptide-mediated intracellular protein delivery.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "32329496",
+  "title": "Self-assembly and intracellular delivery of DNA by a truncated fragment derived from the Trojan peptide Penetratin.",
+  "journal": "Soft Matter",
+  "year": "2020",
+  "score": 1.3,
+  "abstract": "Penetratin is a short Trojan peptide that attracts great interest in biomedical research for its capacity to translocate biological membranes. Herein, we study in detail both self-assembly and intracellular delivery of DNA by the heptamer KIWFQNR, a truncated peptide derived from Penetratin. This shortened sequence possesses a unique design with bolaamphiphilic characteristics that preserves the longest noncationic amino acid portion found in Penetratin. These features convey amphipathicity to assist self-assembly and make it a suitable model for exploring the role of hydrophobic residues for peptide interaction and cell uptake. We show that the fragment forms peptiplexes (i.e., peptide-DNA complexes), and aggregates into long nanofibers with clear &#x3b2;-sheet signature. The supramolecular structure of nanofibers is likely composed of DNA cores surrounded by a peptide shell to which the double helix behaves as a template and induces fibrillization. A nucleation and growth mechanism proceeding through liquid-liquid phase separation of coacervates is proposed for describing the self-assembly of peptiplexes. We also demonstrate that peptiplexes deliver double-stranded 200 bp DNA into HeLa cells, indicating its potential for preparing non-viral vectors for oligonucleotides through noncovalent strategies. Since the main structural features of native Penetratin are conserved in this simpler fragment, our findings also highlight the role of uncharged amino acids for structuration, and thus for the ability of Penetratin to cross cell membranes.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "37027309",
+  "title": "Enzymatic Regulation of Protein-Protein Interactions in Artificial Cells.",
+  "journal": "Adv Mater",
+  "year": "2023",
+  "score": 1.3,
+  "abstract": "Membraneless organelles are important for spatial organization of proteins and regulation of intracellular processes. Proteins can be recruited to these condensates by specific protein-protein or protein-nucleic acid interactions, which are often regulated by post-translational modifications. However, the mechanisms behind these dynamic, affinity-based protein recruitment events are not well understood. Here, a coacervate system that incorporates the 14-3-3 scaffold protein to study enzymatically regulated recruitment of 14-3-3-binding proteins is presented, which mostly bind in a phosphorylation-dependent manner. Synthetic coacervates are efficiently loaded with 14-3-3, and phosphorylated binding partners, such as the c-Raf pS233/pS259 peptide (c-Raf), show 14-3-3-dependent sequestration with up to 161-fold increase in local concentration. The c-Raf domain is fused to green fluorescent protein (GFP-c-Raf) to demonstrate recruitment of proteins. In situ phosphorylation of GFP-c-Raf by a kinase leads to enzymatically regulated uptake. The introduction of a phosphatase into coacervates preloaded with the phosphorylated 14-3-3-GFP-c-Raf complex results in a significant cargo efflux mediated by dephosphorylation. Finally, the general applicability of this platform to study protein-protein interactions is demonstrated by the phosphorylation-dependent and 14-3-3-mediated active reconstitution of a split-luciferase inside artificial cells. This work presents an approach to study dynamically regulated protein recruitment in condensates, using native interaction domains.",
+  "source_queries": [
+   "peptide coacervate cellular uptake intracellular"
+  ]
+ },
+ {
+  "pmid": "14154484",
+  "title": "THE FATE OF DNA-CONTAINING PARTICLES PHAGOCYTIZED BY MAMMALIAN CELLS.",
+  "journal": "J Cell Biol",
+  "year": "1964",
+  "score": 1.0,
+  "abstract": "Particulate DNA protein coacervates were digested immediately after being phagocytized by L strain fibroblasts in suspension culture. Enlargement of the phagocytotic vacuoles occurred simultaneously with a loss of the electron opacity of the phagocytized particles. Cytochemical reactions positive for non-specific esterase, acid phosphatase, and nucleoside phosphatase in the phagocytotic vacuoles provided additional evidence for the probability of complete hydrolysis of the phagocytized nucleoprotein.",
+  "source_queries": [
+   "coacervate endocytosis intracellular fate"
+  ]
+ },
+ {
+  "pmid": "39596274",
+  "title": "Manganese Exposure Enhances the Release of Misfolded α-Synuclein via Exosomes by Impairing Endosomal Trafficking and Protein Degradation Mechanisms.",
+  "journal": "Int J Mol Sci",
+  "year": "2024",
+  "score": 16.8,
+  "abstract": "Excessive exposure to manganese (Mn) increases the risk of chronic neurological diseases, including Parkinson's disease (PD) and other related Parkinsonisms. Aggregated &#x3b1;-synuclein (&#x3b1;Syn), a hallmark of PD, can spread to neighboring cells by exosomal release from neurons. We previously discovered that Mn enhances its spread, triggering neuroinflammatory and neurodegenerative processes. To better understand the Mn-induced release of exosomal &#x3b1;Syn, we examined the effect of Mn on endosomal trafficking and misfolded protein degradation. Exposing MN9D dopaminergic neuronal cells stably expressing human wild-type (WT) &#x3b1;Syn to 300 &#x3bc;M Mn for 24 h significantly suppressed protein and mRNA expression of Rab11a, thereby downregulating endosomal recycling, forcing late endosomes to mature into multivesicular bodies (MVBs). Ectopic expression of WT Rab11a significantly mitigated exosome release, whereas ectopic mutant Rab11a (S25N) increased it. Our in vitro and in vivo studies reveal that Mn exposure upregulated (1) mRNA and protein levels of endosomal Rab27a, which mediates the fusion of MVBs with the plasma membrane; and (2) expression of the autophagosomal markers Beclin-1 and p62, but downregulated the lysosomal marker LAMP2, thereby impairing autophagolysosome formation as confirmed by LysoTracker, cathepsin, and acridine orange assays. Our novel findings demonstrate that Mn promotes the exosomal release of misfolded &#x3b1;Syn by impairing endosomal trafficking and protein degradation.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "29198173",
+  "title": "Autophagy inhibition promotes SNCA/alpha-synuclein release and transfer via extracellular vesicles with a hybrid autophagosome-exosome-like phenotype.",
+  "journal": "Autophagy",
+  "year": "2018",
+  "score": 15.8,
+  "abstract": "The autophagy-lysosome pathway (ALP) regulates intracellular homeostasis of the cytosolic protein SNCA/alpha-synuclein and is impaired in synucleinopathies, including Parkinson disease and dementia with Lewy bodies (DLB). Emerging evidence suggests that ALP influences SNCA release, but the underlying cellular mechanisms are not well understood. Several studies identified SNCA in exosome/extracellular vesicle (EV) fractions. EVs are generated in the multivesicular body compartment and either released upon its fusion with the plasma membrane, or cleared via the ALP. We therefore hypothesized that inhibiting ALP clearance 1) enhances SNCA release via EVs by increasing extracellular shuttling of multivesicular body contents, 2) alters EV biochemical profile, and 3) promotes SNCA cell-to-cell transfer. Indeed, ALP inhibition increased the ratio of extra- to intracellular SNCA and upregulated SNCA association with EVs in neuronal cells. Ultrastructural analysis revealed a widespread, fused multivesicular body-autophagosome compartment. Biochemical characterization revealed the presence of autophagosome-related proteins, such as LC3-II and SQSTM1. This distinct \"autophagosome-exosome-like\" profile was also identified in human cerebrospinal fluid (CSF) EVs. After a single intracortical injection of SNCA-containing EVs derived from CSF into mice, human SNCA colocalized with endosome and neuronal markers. Prominent SNCA immunoreactivity and a higher number of neuronal SNCA inclusions were observed after DLB patient CSF EV injections. In summary, this study provides compelling evidence that a) ALP inhibition increases SNCA in neuronal EVs, b) distinct ALP components are present in EVs, and c) CSF EVs transfer SNCA from cell to cell in vivo. Thus, macroautophagy/autophagy may regulate EV protein composition and consequently progression in synucleinopathies.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "24225533",
+  "title": "Lysosomal NEU1 deficiency affects amyloid precursor protein levels and amyloid-β secretion via deregulated lysosomal exocytosis.",
+  "journal": "Nat Commun",
+  "year": "2013",
+  "score": 15.2,
+  "abstract": "Alzheimer's disease (AD) belongs to a category of adult neurodegenerative conditions, which are associated with intracellular and extracellular accumulation of neurotoxic protein aggregates. Understanding how these aggregates are formed, secreted and propagated by neurons has been the subject of intensive research, but so far no preventive or curative therapy for AD is available, and clinical trials have been largely unsuccessful. Here we show that deficiency of the lysosomal sialidase NEU1 leads to the spontaneous occurrence of an AD-like amyloidogenic process in mice. This involves two consecutive events linked to NEU1 loss-of-function--accumulation and amyloidogenic processing of an oversialylated amyloid precursor protein in lysosomes, and extracellular release of A&#x3b2; peptides by excessive lysosomal exocytosis. Furthermore, cerebral injection of NEU1 in an established AD mouse model substantially reduces &#x3b2;-amyloid plaques. Our findings identify an additional pathway for the secretion of A&#x3b2; and define NEU1 as a potential therapeutic molecule for AD.",
+  "source_queries": [
+   "lysosome exocytosis amyloid aggregates"
+  ]
+ },
+ {
+  "pmid": "28124989",
+  "title": "Prelysosomal Compartments in the Unconventional Secretion of Amyloidogenic Seeds.",
+  "journal": "Int J Mol Sci",
+  "year": "2017",
+  "score": 14.7,
+  "abstract": "A mechanistic link between neuron-to-neuron transmission of secreted amyloid and propagation of protein malconformation cytopathology and disease has recently been uncovered in animal models. An enormous interest in the unconventional secretion of amyloids from neurons has followed. Amphisomes and late endosomes are the penultimate maturation products of the autophagosomal and endosomal pathways, respectively, and normally fuse with lysosomes for degradation. However, under conditions of perturbed membrane trafficking and/or lysosomal deficiency, prelysosomal compartments may instead fuse with the plasma membrane to release any contained amyloid. After a brief introduction to the endosomal and autophagosomal pathways, we discuss the evidence for autophagosomal secretion (exophagy) of amyloids, with a comparative emphasis on A&#x3b2;1-42 and &#x3b1;-synuclein, as luminal and cytosolic amyloids, respectively. The ESCRT-mediated import of cytosolic amyloid into late endosomal exosomes, a known vehicle of transmission of macromolecules between cells, is also reviewed. Finally, mechanisms of lysosomal dysfunction, deficiency, and exocytosis are exemplified in the context of genetically identified risk factors, mainly for Parkinson's disease. Exocytosis of prelysosomal or lysosomal organelles is a last resort for clearance of cytotoxic material and alleviates cytopathy. However, they also represent a vehicle for the concentration, posttranslational modification, and secretion of amyloid seeds.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "27550960",
+  "title": "Tunneling nanotubes spread fibrillar α-synuclein by intercellular trafficking of lysosomes.",
+  "journal": "EMBO J",
+  "year": "2016",
+  "score": 14.2,
+  "abstract": "Synucleinopathies such as Parkinson's disease are characterized by the pathological deposition of misfolded &#x3b1;-synuclein aggregates into inclusions throughout the central and peripheral nervous system. Mounting evidence suggests that intercellular propagation of &#x3b1;-synuclein aggregates may contribute to the neuropathology; however, the mechanism by which spread occurs is not fully understood. By using quantitative fluorescence microscopy with co-cultured neurons, here we show that &#x3b1;-synuclein fibrils efficiently transfer from donor to acceptor cells through tunneling nanotubes (TNTs) inside lysosomal vesicles. Following transfer through TNTs, &#x3b1;-synuclein fibrils are able to seed soluble &#x3b1;-synuclein aggregation in the cytosol of acceptor cells. We propose that donor cells overloaded with &#x3b1;-synuclein aggregates in lysosomes dispose of this material by hijacking TNT-mediated intercellular trafficking. Our findings thus reveal a possible novel role of TNTs and lysosomes in the progression of synucleinopathies.",
+  "source_queries": [
+   "fibril tunneling nanotubes transfer",
+   "tunneling nanotube amyloid fibril",
+   "intercellular transfer amyloid aggregates"
+  ]
+ },
+ {
+  "pmid": "26769968",
+  "title": "Stimulating the Release of Exosomes Increases the Intercellular Transfer of Prions.",
+  "journal": "J Biol Chem",
+  "year": "2016",
+  "score": 14.0,
+  "abstract": "Exosomes are small extracellular vesicles released by cells and play important roles in intercellular communication and pathogen transfer. Exosomes have been implicated in several neurodegenerative diseases, including prion disease and Alzheimer disease. Prion disease arises upon misfolding of the normal cellular prion protein, PrP(C), into the disease-associated isoform, PrP(Sc). The disease has a unique transmissible etiology, and exosomes represent a novel and efficient method for prion transmission. The precise mechanism by which prions are transmitted from cell to cell remains to be fully elucidated, although three hypotheses have been proposed: direct cell-cell contact, tunneling nanotubes, and exosomes. Given the reported presence of exosomes in biological fluids and in the lipid and nucleic acid contents of exosomes, these vesicles represent an ideal mechanism for encapsulating prions and potential cofactors to facilitate prion transmission. This study investigates the relationship between exosome release and intercellular prion dissemination. Stimulation of exosome release through treatment with an ionophore, monensin, revealed a corresponding increase in intercellular transfer of prion infectivity. Conversely, inhibition of exosome release using GW4869 to target the neutral sphingomyelinase pathway induced a decrease in intercellular prion transmission. Further examination of the effect of monensin on PrP conversion revealed that monensin also alters the conformational stability of PrP(C), leading to increased generation of proteinase K-resistant prion protein. The findings presented here provide support for a positive relationship between exosome release and intercellular transfer of prion infectivity, highlighting an integral role for exosomes in facilitating the unique transmissible nature of prions.",
+  "source_queries": [
+   "tunneling nanotube prion transfer"
+  ]
+ },
+ {
+  "pmid": "33404982",
+  "title": "Exosome Release Is Modulated by the Mitochondrial-Lysosomal Crosstalk in Parkinson's Disease Stress Conditions.",
+  "journal": "Mol Neurobiol",
+  "year": "2021",
+  "score": 13.9,
+  "abstract": "Parkinson's disease (PD) is a neurodegenerative disorder characterized by the progressive loss of dopaminergic neurons in the substantia nigra (SN) pars compacta region of the brain. The main pathological hallmark involves cytoplasmic inclusions of &#x3b1;-synuclein and mitochondrial dysfunction, which is observed in other part of the central nervous system other than SN suggesting the spread of pathogenesis to bystander neurons. The inter-neuronal communication through exosomes may play an important role in the spread of the disease; however, the mechanisms are not well elucidated. Mitochondria and its role in inter-organellar crosstalk with multivesicular body (MVB) and lysosome and its role in modulation of exosome release in PD is not well understood. In the current study, we investigated the mitochondria-lysosome crosstalk modulating the exosome release in neuronal and glial cells. We observed that PD stress showed enhanced release of exosomes in dopaminergic neurons and glial cells. The PD stress condition in these cells showed fragmented network and mitochondrial dysfunction which further leads to functional deficit of lysosomes and hence inhibition of autophagy flux. Neuronal and glial cells treated with rapamycin showed enhanced autophagy and inhibited the exosomal release. The results here suggest that maintenance of mitochondrial function is important for the lysosomal function and hence exosomal release which is important for the pathogenesis of PD.",
+  "source_queries": [
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "34283825",
+  "title": "α-Synuclein fibrils subvert lysosome structure and function for the propagation of protein misfolding between cells through tunneling nanotubes.",
+  "journal": "PLoS Biol",
+  "year": "2021",
+  "score": 13.9,
+  "abstract": "The accumulation of &#x3b1;-synuclein (&#x3b1;-syn) aggregates in specific brain regions is a hallmark of synucleinopathies including Parkinson disease (PD). &#x3b1;-Syn aggregates propagate in a \"prion-like\" manner and can be transferred inside lysosomes to recipient cells through tunneling nanotubes (TNTs). However, how lysosomes participate in the spreading of &#x3b1;-syn aggregates is unclear. Here, by using super-resolution (SR) and electron microscopy (EM), we find that &#x3b1;-syn fibrils affect the morphology of lysosomes and impair their function in neuronal cells. In addition, we demonstrate that &#x3b1;-syn fibrils induce peripheral redistribution of lysosomes, likely mediated by transcription factor EB (TFEB), increasing the efficiency of &#x3b1;-syn fibrils' transfer to neighboring cells. We also show that lysosomal membrane permeabilization (LMP) allows the seeding of soluble &#x3b1;-syn in cells that have taken up &#x3b1;-syn fibrils from the culture medium, and, more importantly, in healthy cells in coculture, following lysosome-mediated transfer of the fibrils. Moreover, we demonstrate that seeding occurs mainly at lysosomes in both donor and acceptor cells, after uptake of &#x3b1;-syn fibrils from the medium and following their transfer, respectively. Finally, by using a heterotypic coculture system, we determine the origin and nature of the lysosomes transferred between cells, and we show that donor cells bearing &#x3b1;-syn fibrils transfer damaged lysosomes to acceptor cells, while also receiving healthy lysosomes from them. These findings thus contribute to the elucidation of the mechanism by which &#x3b1;-syn fibrils spread through TNTs, while also revealing the crucial role of lysosomes, working as a Trojan horse for both seeding and propagation of disease pathology.",
+  "source_queries": [
+   "fibril tunneling nanotubes transfer",
+   "tunneling nanotube prion transfer"
+  ]
+ },
+ {
+  "pmid": "36092812",
+  "title": "Slingshot homolog-1 mediates the secretion of small extracellular vesicles containing misfolded proteins by regulating autophagy cargo receptors and actin dynamics.",
+  "journal": "Front Aging Neurosci",
+  "year": "2022",
+  "score": 13.8,
+  "abstract": "Increasing evidence indicates that the accumulation misfolded proteins in Alzheimer's disease (AD) arises from clearance defects in the autophagy-lysosome pathway. Misfolded proteins such as A&#x3b2; and tau are secreted in small extracellular vesicles (i.e., exosomes) and are propagated from cell to cell in part through secreted small extracellular vesicles (sEVs). Recent studies suggest that autophagic activity and exosome secretion are coregulated events, and multiple autophagy-related proteins are found in sEVs, including the cargo receptors Sqstm1/p62 and optineurin. However, whether and how autophagy cargo receptors per se regulate the secretion of sEVs is unknown. Moreover, despite the prominent role of actin dynamics in secretory vesicle release, its role in EV secretion is unknown. In this study, we leveraged the dual axes of Slingshot Homolog-1 (SSH1), which inhibits Sqstm1/p62-mediated autophagy and activates cofilin-mediated actin dynamics, to study the regulation of sEV secretion. Here we show that cargo receptors Sqstm1/p62 and optineurin inhibit sEV secretion, an activity that requires their ability to bind ubiquitinated cargo. Conversely, SSH1 increases sEV secretion by dephosphorylating Sqstm1/p62 at pSer403, the phospho-residue that allows Sqstm1/p62 to bind ubiquitinated cargo. In addition, increasing actin dynamics through the SSH1-cofilin activation pathway also increases sEV secretion, which is mimicked by latrunculin B treatment. Finally, A&#x3b2;42 oligomers and mutant tau increase sEV secretion and are physically associated with secreted sEVs. These findings suggest that increasing cargo receptor engagement with autophagic cargo and reducing actin dynamics (i.e., SSH1 inhibition) represents an attractive strategy to promote misfolded protein degradation while reducing sEV-mediated cell to cell spread of pathology.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "21303699",
+  "title": "Lysosomal dysfunction increases exosome-mediated alpha-synuclein release and transmission.",
+  "journal": "Neurobiol Dis",
+  "year": "2011",
+  "score": 13.6,
+  "abstract": "Alpha-synuclein aggregation plays a central role in Parkinson's disease pathology. Direct transmission of alpha-synuclein from pathologically affected to healthy unaffected neurons may be important in the anatomical spread of the disease through the nervous system. We have demonstrated that exosomes released from alpha-synuclein over-expressing SH-SY5Y cells contained alpha-synuclein and these exosomes were capable of efficiently transferring alpha-synuclein protein to normal SH-SY5Y cells. Moreover, the incubation of cells with ammonium chloride or bafilomycin A1 to produce the lysosomal dysfunction recently reported in Parkinson's disease led to an increase in the release of alpha-synuclein in exosomes and a concomitant increase in alpha-synuclein transmission to recipient cells. This study clearly demonstrates the importance of exosomes in both the release of alpha synuclein and its transmission between cells and suggests that factors associated with PD pathology accelerate this process. These mechanisms may play an important role in PD pathology and provide a suitable target for therapeutic intervention.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons",
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "23592792",
+  "title": "Mutant copper-zinc superoxide dismutase (SOD1) induces protein secretion pathway alterations and exosome release in astrocytes: implications for disease spreading and motor neuron pathology in amyotrophic lateral sclerosis.",
+  "journal": "J Biol Chem",
+  "year": "2013",
+  "score": 12.9,
+  "abstract": "Amyotrophic lateral sclerosis is the most common motor neuron disease and is still incurable. The mechanisms leading to the selective motor neuron vulnerability are still not known. The interplay between motor neurons and astrocytes is crucial in the outcome of the disease. We show that mutant copper-zinc superoxide dismutase (SOD1) overexpression in primary astrocyte cultures is associated with decreased levels of proteins involved in secretory pathways. This is linked to a general reduction of total secreted proteins, except for specific enrichment in a number of proteins in the media, such as mutant SOD1 and valosin-containing protein (VCP)/p97. Because there was also an increase in exosome release, we can deduce that astrocytes expressing mutant SOD1 activate unconventional secretory pathways, possibly as a protective mechanism. This may help limit the formation of intracellular aggregates and overcome mutant SOD1 toxicity. We also found that astrocyte-derived exosomes efficiently transfer mutant SOD1 to spinal neurons and induce selective motor neuron death. We conclude that the expression of mutant SOD1 has a substantial impact on astrocyte protein secretion pathways, contributing to motor neuron pathology and disease spread.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "30288631",
+  "title": "Secretion and Uptake of α-Synuclein Via Extracellular Vesicles in Cultured Cells.",
+  "journal": "Cell Mol Neurobiol",
+  "year": "2018",
+  "score": 12.9,
+  "abstract": "In Parkinson's disease and other Lewy body disorders, the propagation of pathology has been accredited to the spreading of extracellular &#x3b1;-synuclein (&#x3b1;-syn). Although the pathogenic mechanisms are not fully understood, cell-to-cell transfer of &#x3b1;-syn via exosomes and other extracellular vesicles (EVs) has been reported. Here, we investigated whether altered molecular properties of &#x3b1;-syn can influence the distribution and secretion of &#x3b1;-syn in human neuroblastoma cells. Different &#x3b1;-syn variants, including &#x3b1;-syn:hemi-Venus and disease-causing mutants, were overexpressed and EVs were isolated from the conditioned medium. Of the secreted &#x3b1;-syn, 0.1-2% was associated with vesicles. The major part of EV &#x3b1;-syn was attached to the outer membrane of vesicles, whereas a smaller fraction was found in their lumen. For &#x3b1;-syn expressed with N-terminal hemi-Venus, the relative levels associated with EVs were higher than for WT &#x3b1;-syn. Moreover, such EV-associated &#x3b1;-syn:hemi-Venus species were internalized in recipient cells to a higher degree than the corresponding free-floating forms. Among the disease-causing mutants, A53T &#x3b1;-syn displayed an increased association with EVs. Taken together, our data suggest that &#x3b1;-syn species with presumably lost physiological functions or altered aggregation properties may shift the cellular processing towards vesicular secretion. Our findings thus lend further support to the tenet that EVs can mediate spreading of harmful &#x3b1;-syn species and thereby contribute to the pathology in &#x3b1;-synucleinopathies.",
+  "source_queries": [
+   "alpha-synuclein exosome transfer"
+  ]
+ },
+ {
+  "pmid": "31225476",
+  "title": "Endolysosomal dysfunction and exosome secretion: implications for neurodegenerative disorders.",
+  "journal": "Cell Stress",
+  "year": "2018",
+  "score": 12.9,
+  "abstract": "Growing evidence suggests that endolysosomal and autophagic defects are key pathogenic processes in various neurodegenerative disorders, including Alzheimer's disease (AD), Parkinson's disease (PD), frontotemporal dementia (FTD) and amyotrophic lateral sclerosis (ALS). The causal relationship between these defects and neurodegeneration is supported by human genetic studies identifying disease mutations in genes controlling endolysosomal function and autophagy. The canonical view is that defects in these processes lead to impaired lysosomal clearance of proteins prone to form toxic oligomeric assemblies and/or aggregates, ultimately resulting in cellular pathologies that define these disorders. Because lysosomes mediate the clearance of a large number of lipids, lipid storage is frequently associated with compromised endolysosomal and autophagic function. However, an emerging notion, supported by our recent study on class III phosphatidylinositol 3-kinase (PI3K) Vps34, is that neuronal endolysosomal and autophagic dysfunction can manifest itself with the occurrence of physically damaged endomembranes and with the release of exosomes enriched for Amyloid Precursor Protein COOH-terminal fragments (APP-CTFs) as well as atypical phospholipid bis(monoacylglycero)phosphate (BMP). Here, we summarize our recent findings and their potential implications in the context of lysosomal biology, lipid signaling and neurodegenerative diseases.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "33161049",
+  "title": "From inflammasome to Parkinson's disease: Does the NLRP3 inflammasome facilitate exosome secretion and exosomal alpha-synuclein transmission in Parkinson's disease?",
+  "journal": "Exp Neurol",
+  "year": "2021",
+  "score": 12.6,
+  "abstract": "A pivotal neuropathological manifestation of synucleinopathies, like Parkinson's disease (PD), is the aggregation of &#x3b1;-synuclein. In a recent cell-to-cell transmission model of &#x3b1;-synuclein, &#x3b1;-synuclein propagation was demonstrated to resemble that of prion proteins in the central nervous system. Furthermore, exosomes, as biomolecule carriers, have been shown to transmit &#x3b1;-synuclein from neuron to neuron. However, the mechanisms underlying exosomal &#x3b1;-synuclein transmission have not been well understood. The NLR family pyrin domain containing 3 protein (NLRP3) inflammasome activation in microglia, and the subsequent release of proinflammatory cytokines, are two crucial pathological events involved in neuroinflammation and PD progression. Research has revealed that the NLRP3 inflammasome may facilitate the secretion of extracellular vesicles, as well as exosomal transmission of proteins like aggregated &#x3b1;-synuclein. However, only a few reports have evaluated these pathogenic mechanisms. Herein we evaluate for the first time the current evidence for the involvement of the NLRP3 inflammasome in microvesicle generation by microglial cells, and the various mechanisms regarding the production, shedding, and content of exosomes in relation to &#x3b1;-synuclein transmission from neuron to neuron. Furthermore, we propose a model of microglial NLRP3 inflammasome-dependent exosome secretion and exosomal &#x3b1;-synuclein transmission in PD. This knowledge may lead to the identification of novel potential targets for drug development and stimulate further research in PD.",
+  "source_queries": [
+   "aggregate exosome release neurons",
+   "exosome alpha-synuclein release neurons"
+  ]
+ },
+ {
+  "pmid": "30481490",
+  "title": "Intracellular metalloprotease activity controls intraneuronal Aβ aggregation and limits secretion of Aβ via exosomes.",
+  "journal": "FASEB J",
+  "year": "2019",
+  "score": 12.5,
+  "abstract": "Accumulating evidence suggests that the abnormal aggregation of amyloid-&#x3b2; (&#x391;&#x3b2;) peptide in Alzheimer's disease (AD) begins intraneuronally, within vesicles of the endosomal-lysosomal pathway where A&#x3b2; is both generated and degraded. Metalloproteases, including endothelin-converting enzyme (ECE)-1 and -2, reside within these vesicles and normally limit the accumulation of intraneuronally produced A&#x3b2;. In this study, we determined whether disruption of A&#x3b2; catabolism could trigger A&#x3b2; aggregation within neurons and increase the amount of A&#x3b2; associated with exosomes, small extracellular vesicles derived from endosomal multivesicular bodies. Using cultured cell lines, primary neurons, and organotypic brain slices from an AD mouse model, we found that pharmacological inhibition of the ECE family of metalloproteases increased intracellular and extracellular A&#x3b2; levels and promoted the intracellular formation of A&#x3b2; oligomers, a process that did not require internalization of secreted A&#x3b2;. In vivo, the accumulation of intraneuronal A&#x3b2; aggregates was accompanied by increased levels of both extracellular and exosome-associated A&#x3b2;, including oligomeric species. Neuronal exosomes were found to contain both ECE-1 and -2 activities, suggesting that multivesicular bodies are intracellular sites of A&#x3b2; degradation by these enzymes. ECE dysfunction could lead to the accumulation of intraneuronal A&#x3b2; aggregates and their subsequent release into the extracellular space via exosomes.-Pacheco-Quinto, J., Clausen, D., P&#xe9;rez-Gonz&#xe1;lez, R., Peng, H., Meszaros, A., Eckman, C. B., Levy, E., Eckman, E. A. Intracellular metalloprotease activity controls intraneuronal A&#x3b2; aggregation and limits secretion of A&#x3b2; via exosomes.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "31891813",
+  "title": "Endosomal dysfunction impacts extracellular vesicle release: Central role in Aβ pathology.",
+  "journal": "Ageing Res Rev",
+  "year": "2020",
+  "score": 11.9,
+  "abstract": "Alzheimer's Disease (AD) is characterized by progressive loss of cognitive abilities; senile plaques represent the major histopathological findings. Amyloid precursor protein (APP) processing machinery, and its product amyloid-beta (A&#x3b2;) peptide, have been found in extracellular vesicles (EVs), specifically exosomes, which allows for A&#x3b2; peptide aggregation and subsequent senile plaques deposition. We review the APP processing imbalance in EVs, autophagic and endosomal pathways in AD. Increased intraluminal vesicle (ILV) production and exosome release appear to counteract the endosomal dysfunction of APP processing; however, this process results in elevated amyloidogenic processing of APP and augmented senile plaque deposition. Several players related to APP processing and dysfunctional endosomal-lysosomal-exosomal (and other EVs) pathway are described, and the interconnected systems are discussed. The components Arc, p75, Rab11 and retromer complex emerge as candidates for key convergent mechanisms that lead to increased EVs loaded with APP machinery and A&#x3b2; levels, in atrophy and damage of basal forebrain cholinergic neurons in AD.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "32061493",
+  "title": "Melatonin affects the release of exosomes and tau-content in in vitro amyloid-beta toxicity model.",
+  "journal": "J Clin Neurosci",
+  "year": "2020",
+  "score": 11.9,
+  "abstract": "Recent studies have been revealed that oxidative damage is the main cause of aging and age-related neurodegenerative diseases like Alzheimer's disease (AD). Melatonin is secreted from the pineal gland and its secretion has been found to be altered in AD. In the last decade the role of exosomes in spreading toxic proteins and inducing the propagation of diseases like AD has been discussed. However, it is not known how melatonin affects the amount of exosomes released from the cells and the content of the exosomes. Herein, we investigated the possible role of melatonin treatment in the releasing of exosomes and exosomal tau content in an in vitro A&#x3b2; toxicity model. SH-SY5Y cell line was used. The optimum concentration of A&#x3b2; was determined by cell viability and cell proliferation tests. Melatonin (100&#x202f;&#xb5;M) was applied before and after A&#x3b2; application. Total exosomes isolated from cell culture media were immunoprecipitated. The amount of released exosomes and their tau content were analyzed by Western blots. Our data demonstrated for the first time that melatonin treatment clearly affected the amount of released exosomes. It would decrease the amyloid beta load and toxicity by inhibiting exosome release. We also demonstated that melatonin also affected the level of tau carried by exosomes depending on whether melatonin was applied before or after A&#x3b2; application. It is considered that the effect of melatonin in the release of exosomes and exosomal tau content would contribute the development of therapeutic strategies in AD and related disorders.",
+  "source_queries": [
+   "exosomal release tau amyloid"
+  ]
+ },
+ {
+  "pmid": "28086931",
+  "title": "The release and trans-synaptic transmission of Tau via exosomes.",
+  "journal": "Mol Neurodegener",
+  "year": "2017",
+  "score": 11.6,
+  "abstract": "Tau pathology in AD spreads in a hierarchical pattern, whereby it first appears in the entorhinal cortex, then spreads to the hippocampus and later to the surrounding areas. Based on this sequential appearance, AD can be classified into six stages (\"Braak stages\"). The mechanisms and agents underlying the progression of Tau pathology are a matter of debate. Emerging evidence indicates that the propagation of Tau pathology may be due to the transmission of Tau protein, but the underlying pathways and Tau species are not well understood. In this study we investigated the question of Tau spreading via small extracellular vesicles called exosomes. Exosomes from different sources were analyzed by biochemical methods and electron microscopy (EM) and cryo-EM. Microfluidic devices that allow the culture of cell populations in different compartments were used to investigate the spreading of Tau. We show that Tau protein is released by cultured primary neurons or by N2a cells overexpressing different Tau constructs via exosomes. Neuron-derived exosomal Tau is hypo-phosphorylated, compared with cytosolic Tau. Depolarization of neurons promotes release of Tau-containing exosomes, highlighting the importance of neuronal activity. Using microfluidic devices we show that exosomes mediate trans-neuronal transfer of Tau depending on synaptic connectivity. Tau spreading is achieved by direct transmission of exosomes between neurons. In organotypic hippocampal slices, Tau-containing exosomes in conditioned medium are taken up by neurons and microglia, not astrocytes. In N2a cells, Tau assemblies are released via exosomes. They can induce inclusions of other Tau molecules in N2a cells expressing mutant human Tau. We also studied exosomes from cerebrospinal fluid in AD and control subjects containing monomeric and oligomeric Tau. Split-luciferase complementation reveals that exosomes from CSF can promote Tau aggregation in cultured cells. Our study demonstrates that exosomes contribute to trans-synaptic Tau transmission, and thus offer new approches to control the spreading of pathology in AD and other tauopathies.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ },
+ {
+  "pmid": "28724527",
+  "title": "The spread of prion-like proteins by lysosomes and tunneling nanotubes: Implications for neurodegenerative diseases.",
+  "journal": "J Cell Biol",
+  "year": "2017",
+  "score": 11.2,
+  "abstract": "Progression of pathology in neurodegenerative diseases is hypothesized to be a non-cell-autonomous process that may be mediated by the productive spreading of prion-like protein aggregates from a \"donor cell\" that is the source of misfolded aggregates to an \"acceptor cell\" in which misfolding is propagated by conversion of the normal protein. Although the proteins involved in the various diseases are unrelated, common pathways appear to be used for their intercellular propagation and spreading. Here, we summarize recent evidence of the molecular mechanisms relevant for the intercellular trafficking of protein aggregates involved in prion, Alzheimer's, Huntington's, and Parkinson's diseases. We focus in particular on the common roles that lysosomes and tunneling nanotubes play in the formation and spreading of prion-like assemblies.",
+  "source_queries": [
+   "prion intercellular spread nanotube"
+  ]
+ },
+ {
+  "pmid": "22610588",
+  "title": "Exosomes: vesicular carriers for intercellular communication in neurodegenerative disorders.",
+  "journal": "Cell Tissue Res",
+  "year": "2013",
+  "score": 10.9,
+  "abstract": "The intercellular transfer of misfolded proteins has received increasing attention in various neurodegenerative diseases characterized by the aggregation of specific proteins, as observed in Alzheimer's, Parkinson's and Huntington's disease. One hypothesis holds that intercellular dissemination of these aggregates within the central nervous system results in the seeded assembly of the cognate soluble protein in target cells, similar to that proposed for transmissible prion diseases. The molecular mechanisms underlying the intercellular transfer of these proteinaceous aggregates are poorly understood. Various transfer modes of misfolded proteins including continuous cell-cell contacts such as nanotubes, unconventional secretion or microvesicle/exosome-associated dissemination have been suggested. Cells can release proteins, lipids and nucleic acids by vesicular exocytosis pathways destined for horizontal transfer. Encapsulation into microvesicular/exosomal vehicles not only protects these molecules from degradation and dilution in the extracellular space but also facilitates delivery over large distances, e.g. within the blood flow or interstitial fluid. Specific surface ligands might allow the highly efficient and targeted uptake of these vesicles by recipient cells. In this review, we focus on the cell biology and function of neuronal microvesicles/exosomes and discuss the evidence for pathogenic intercellular protein transfer mediated by vesicular carriers.",
+  "source_queries": [
+   "aggregate exosome release neurons"
+  ]
+ }
+]

@@ -1,0 +1,335 @@
+{
+ "chunk": 3,
+ "included": [
+  {
+   "pmid": "24550511",
+   "title": "Intercellular propagated misfolding of wild-type Cu/Zn superoxide dismutase occurs via exosome-dependent and -independent mechanisms.",
+   "journal": "Proc Natl Acad Sci U S A",
+   "year": "2014",
+   "object_type": "фибрилла",
+   "object_detail": "неправильно свёрнутые (misfolded) агрегаты мутантного SOD1 и эндогенного человеческого дикого типа SOD1 (HuWtSOD1)",
+   "cell_model": "NSC-34 (моторно-нейрональная линия), HEK293, первичные спинальные клетки мыши",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "межклеточный перенос другими путями"
+   ],
+   "confirmation": [
+    "Г"
+   ],
+   "inhibitors_targets": "siRNA против HuWtSOD1; антитела, специфичные для неправильно свёрнутого SOD1; ультрацентрифугирование частиц-переносчиков",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "другие клеточные модели (NSC-34, HEK293, первичные клетки мыши); независимость группы в аннотации не указана",
+   "quote": "protein aggregates released from dying cells and taken up by macropinocytosis, and exosomes secreted from living cells",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "25996400",
+   "title": "Prion aggregates transfer through tunneling nanotubes in endocytic vesicles.",
+   "journal": "Prion",
+   "year": "2015",
+   "object_type": "фибрилла",
+   "object_detail": "инфекционный прион PrPSc (неправильно свёрнутый прионный белок)",
+   "cell_model": "CAD-клетки (нейрональная линия), инфицированные прионом",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "эндосомально-лизосомальная маршрутизация",
+    "межклеточный перенос через TNT"
+   ],
+   "confirmation": [
+    "В"
+   ],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "продолжение работ той же группы по TNT (в аннотации: «we have previously identified TNTs»); независимость не указана",
+   "quote": "Here we investigate further the details of this mechanism and show that PrP(Sc) travels within TNTs in endolysosomal vesicles.",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "35858558",
+   "title": "Rapid macropinocytic transfer of α-synuclein to lysosomes.",
+   "journal": "Cell Rep",
+   "year": "2022",
+   "object_type": "фибрилла",
+   "object_detail": "преформированные фибриллы α-синуклеина (α-syn PFF), меченые иммуноголотом",
+   "cell_model": "в аннотации не указано",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "эндосомально-лизосомальная маршрутизация",
+    "межклеточный перенос другими путями"
+   ],
+   "confirmation": [
+    "И",
+    "В"
+   ],
+   "inhibitors_targets": "ингибиторы макропиноцитоза (macropinocytic inhibitors); конкретная мишень в аннотации не уточнена",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "в аннотации не указано",
+   "quote": "Immunogold-labeled PFFs are seen at the highly curved inward edge of membrane ruffles, in newly formed macropinosomes, in multivesicular bodies and in lysosomes",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "32355963",
+   "title": "Microglial exosomes facilitate α-synuclein transmission in Parkinson's disease.",
+   "journal": "Brain",
+   "year": "2020",
+   "object_type": "фибрилла",
+   "object_detail": "преформированные фибриллы α-синуклеина (PFF), поглощённые микроглией; α-syn в составе микроглиальных экзосом",
+   "cell_model": "микроглия и нейроны-получатели (вид/линии в аннотации не указаны); дополнительно модели мышей и ЭКВ пациентов с PD",
+   "processes": [
+    "эндосомально-лизосомальная маршрутизация",
+    "межклеточный перенос другими путями"
+   ],
+   "confirmation": [
+    "И"
+   ],
+   "inhibitors_targets": "ингибирование синтеза экзосом в микроглии (мишень в аннотации не уточнена); механизм PELI1 → деградация LAMP2",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "другая клеточная линия: микроглия вместо нейронов; группа в аннотации не указана",
+   "quote": "exosomes containing &#x3b1;-synuclein released by microglia are fully capable of inducing protein aggregation in the recipient neurons",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "24603074",
+   "title": "Parkinson's disease-linked human PARK9/ATP13A2 maintains zinc homeostasis and promotes α-Synuclein externalization via exosomes.",
+   "journal": "Hum Mol Genet",
+   "year": "2014",
+   "object_type": "фибрилла",
+   "object_detail": "α-синуклеин, выводимый из клетки в экзосомах (стадия агрегации в аннотации не указана)",
+   "cell_model": "первичные нейроны, нейросферы пациента с гетерозиготной мутацией ATP13A2(-/-), клетки с кнокдауном ATP13A2",
+   "processes": [
+    "внутриклеточная локализация и перемещение",
+    "эндосомально-лизосомальная маршрутизация",
+    "другие описанные процессы"
+   ],
+   "confirmation": [
+    "Г"
+   ],
+   "inhibitors_targets": "ATP13A2/PARK9 (цинковый насос): кнокдаун и повышенная экспрессия; локализация в мультивезикулярных тельцах (MVB)",
+   "evidence_level": "косвенное",
+   "route_overlap": true,
+   "lab_independence": "другая модель: нейросферы пациента с ATP13A2(-/-) и первичные нейроны; группа не указана",
+   "quote": "Elevated ATP13A2 expression reduced intracellular &#x3b1;-Synuclein levels and increased &#x3b1;-Synuclein externalization in exosomes >3-fold",
+   "exclude_reason": null
+  },
+  {
+   "pmid": "22057275",
+   "title": "Exosome-associated tau is secreted in tauopathy models and is selectively phosphorylated in cerebrospinal fluid in early Alzheimer disease.",
+   "journal": "J Biol Chem",
+   "year": "2012",
+   "object_type": "фибрилла",
+   "object_detail": "фосфорилированный tau, ассоциированный с экзосомами, секретируемый таупатической клеточной линией M1C (стадия агрегации в аннотации не указана)",
+   "cell_model": "клеточная линия M1C (таупатическая модель)",
+   "processes": [
+    "другие описанные процессы"
+   ],
+   "confirmation": [],
+   "inhibitors_targets": "в аннотации не указаны",
+   "evidence_level": "косвенное",
+   "route_overlap": false,
+   "lab_independence": "в аннотации не указано",
+   "quote": "we show that much of the tau secreted by M1C cells occurs via exosomal release",
+   "exclude_reason": null
+  }
+ ],
+ "excluded": [
+  {
+   "pmid": "40313118",
+   "title": "Brain-derived extracellular vesicles: A promising avenue for Parkinson's disease pathogenesis, diagnosis, and treatment.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "12892998",
+   "title": "Role of PKC-dependent pathways in HNE-induced cell protein transport and secretion.",
+   "reason": "нет амилоидного объекта (транспорт прокатепсина D, продукция Aβ, секреция MCP-1)"
+  },
+  {
+   "pmid": "22514537",
+   "title": "Multifaceted roles of tunneling nanotubes in intercellular communication.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "22654762",
+   "title": "Emerging role of neuronal exosomes in the central nervous system.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "23356290",
+   "title": "Exosomes as a novel way of interneuronal communication.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "26993503",
+   "title": "α-Synuclein in Extracellular Vesicles: Functional Implications and Diagnostic Opportunities.",
+   "reason": "обзор (в том числе про биомаркеры)"
+  },
+  {
+   "pmid": "27638615",
+   "title": "Port-to-port delivery: Mobilization of toxic sphingolipids via extracellular vesicles.",
+   "reason": "эссе/рабочая гипотеза, эксперимента по судьбе объекта нет"
+  },
+  {
+   "pmid": "31312118",
+   "title": "Propagation of Tau via Extracellular Vesicles.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "34403739",
+   "title": "Amyloid-β induced membrane damage instigates tunneling nanotube-like conduits by p21-activated kinase dependent actin remodulation.",
+   "reason": "объект — только олигомеры Aβ (oAβ), фибриллы не показаны"
+  },
+  {
+   "pmid": "35596947",
+   "title": "Parkinson's Disease Derived Exosomes Aggravate Neuropathology in SNCA*A53T Mice.",
+   "reason": "работа преимущественно in vivo на мышах, клеточная модель и стадия агрегатов в аннотации не показаны"
+  },
+  {
+   "pmid": "24470444",
+   "title": "Transferrin receptor (TfR) trafficking determines brain uptake of TfR antibody affinity variants.",
+   "reason": "объект — антитела/рецептор трансферрина, не амилоидные фибриллы"
+  },
+  {
+   "pmid": "26172304",
+   "title": "Exposure to ALS-FTD-CSF generates TDP-43 aggregates in glioblastoma cells through exosomes and TNTs-like structure.",
+   "reason": "объект — TDP-43, не относится к амилоидным фибриллам"
+  },
+  {
+   "pmid": "31450727",
+   "title": "Emerging Role of Genetic Alterations Affecting Exosome Biology in Neurodegenerative Diseases.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "33485881",
+   "title": "Potential of extracellular vesicles in the Parkinson's disease - Pathological mediators and biomarkers.",
+   "reason": "обзор (биомаркеры)"
+  },
+  {
+   "pmid": "27659705",
+   "title": "The role of extracellular vesicles in neurodegenerative diseases.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "28025780",
+   "title": "Exosomes in Parkinson's Disease.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "28214945",
+   "title": "Characterization of Tunneling Nanotubes in Wharton's jelly Mesenchymal Stem Cells. An Intercellular Exchange of Components between Neighboring Cells.",
+   "reason": "нет амилоидного объекта (общая характеристика TNT в мезенхимальных стволовых клетках)"
+  },
+  {
+   "pmid": "28323023",
+   "title": "Internalization, axonal transport and release of fibrillar forms of alpha-synuclein.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "31638080",
+   "title": "Extracellular vesicles in the diagnosis and treatment of central nervous system diseases.",
+   "reason": "обзор (диагностика/терапия)"
+  },
+  {
+   "pmid": "39159863",
+   "title": "Proteomics of plasma-derived extracellular vesicles reveals S100A8 as a novel biomarker for Alzheimer's disease: A preliminary study.",
+   "reason": "биомаркерная работа, судьба объекта в клетке не прослеживается"
+  },
+  {
+   "pmid": "41078024",
+   "title": "Moderate Chronic Treadmill Exercise Slows Dopaminergic Neuron Loss in a Rat Model of Parkinson's Disease and Alters RNA Content of Circulating Plasma Exosomes.",
+   "reason": "изучается эффект физической нагрузки и РНК экзосом, не судьба амилоидных объектов"
+  },
+  {
+   "pmid": "41813344",
+   "title": "Extracellular vesicles released in vitro from a Parkinson's disease-like model: a combined biochemical and spectroscopic approach as proof of concept for the diagnosis of neurodegenerative diseases.",
+   "reason": "диагностическая работа (proof-of-concept биомаркера), дальнейшая судьба объекта в клетке не прослеживается"
+  },
+  {
+   "pmid": "41941974",
+   "title": "Intelligent delivery of autophagy-targeting chimeric peptides by engineered exosomes for the degradation of α-synuclein.",
+   "reason": "терапевтическая доставка деградера; объект-мишень разрушается, судьба фибрилл как транспортируемого объекта не прослеживается"
+  },
+  {
+   "pmid": "31069800",
+   "title": "How is alpha-synuclein cleared from the cell?",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "42629126",
+   "title": "Glial control of extracellular α-synuclein propagation in LRRK2 Parkinson's disease.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "28289371",
+   "title": "Exosomes: Origins and Therapeutic Potential for Neurodegenerative Disease.",
+   "reason": "мини-обзор"
+  },
+  {
+   "pmid": "29305855",
+   "title": "Microglia-derived extracellular vesicles in Alzheimer's Disease: A double-edged sword.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "30635404",
+   "title": "CNS-derived extracellular vesicles from superoxide dismutase 1 (SOD1)(G93A) ALS mice originate from astrocytes and neurons and carry misfolded SOD1.",
+   "reason": "биохимическое исследование EV из тканей; клеточной модели и прослеживания судьбы объекта в клетке нет"
+  },
+  {
+   "pmid": "34462532",
+   "title": "Exosomal tau with seeding activity is released from Alzheimer's disease synapses, and seeding potential is associated with amyloid beta.",
+   "reason": "объект — в основном олигомеры tau, фибриллы не показаны (работа на синаптосомах)"
+  },
+  {
+   "pmid": "41061769",
+   "title": "Extracellular vesicle-based biosensors for Alzheimer's disease: A new frontier in precision diagnostics.",
+   "reason": "обзор (биосенсоры/диагностика)"
+  },
+  {
+   "pmid": "26224867",
+   "title": "C-Terminally Truncated Forms of Tau, But Not Full-Length Tau or Its C-Terminal Fragments, Are Released from Neurons Independently of Cell Death.",
+   "reason": "выделяемый tau преимущественно неагрегированный, фибриллы не показаны"
+  },
+  {
+   "pmid": "33603351",
+   "title": "Recent Advances on Extracellular Vesicles in Central Nervous System Diseases.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "35909452",
+   "title": "Mechanisms of tunneling nanotube-based propagation of neurodegenerative disease proteins.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "37396664",
+   "title": "The emerging double-edged sword role of exosomes in Alzheimer's disease.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "22563321",
+   "title": "Exosomes: vehicles for the transfer of toxic proteins associated with neurodegenerative diseases?",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "23740221",
+   "title": "Death or secretion? The demise of a plausible assumption about CSF-tau in Alzheimer Disease?",
+   "reason": "комментарий/обзор к предыдущей работе"
+  },
+  {
+   "pmid": "33530851",
+   "title": "The Two Faces of Exosomes in Parkinson's Disease: From Pathology to Therapy.",
+   "reason": "обзор"
+  },
+  {
+   "pmid": "42948702",
+   "title": "Lysosomal membrane damage repair and acidification impairment restoration triggered by smart lipid nanoparticles for Alzheimer's disease treatment.",
+   "reason": "объект — липидные наночастицы/препарат, не амилоидные фибриллы"
+  },
+  {
+   "pmid": "22737239",
+   "title": "Alpha-synuclein cell-to-cell transfer and seeding in grafted dopaminergic neurons in vivo.",
+   "reason": "работа in vivo на крысах, клеточная модель (in vitro) в аннотации не показана"
+  }
+ ]
+}
